@@ -9,6 +9,7 @@
     "check": "node scripts/icons.mjs && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "node scripts/icons.mjs && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "dev": "vite dev",
+    "frames": "node scripts/frames.mjs",
     "icons": "node scripts/icons.mjs",
     "lint": "eslint --flag unstable_ts_config .",
     "lint:fix": "eslint --flag unstable_ts_config . --fix",

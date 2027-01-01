@@ -17,3 +17,6 @@ pnpm-debug.log*
 data/generated
 
 todo.md
+
+scripts/pasta.js
+scripts/frames.mjs

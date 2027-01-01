@@ -5,6 +5,7 @@ import { site } from '$lib/config/site'
 const links = {
   dap: { icon: 'lucide:globe', link: 'https://daplab.cs.columbia.edu/', text: 'DAP Lab' },
   github: { icon: 'lucide:github', link: 'https://github.com/Pasta-Lab', text: 'Pasta-Lab' },
+  lab: { icon: 'lucide:globe', link: 'https://pasta-lab.github.io', text: 'Pasta Lab' },
   tupl: { icon: 'lucide:globe', link: 'https://tupl.cs.tufts.edu/', text: 'TuPL' },
 }
 
@@ -17,29 +18,6 @@ const logo = {
 export const head: HeadConfig = {}
 
 export const header: HeaderConfig = {
-  affiliations: [
-    {
-      alt: 'Columbia University',
-      height: 26,
-      link: 'https://www.columbia.edu/',
-      src: '/assets/logos/columbia.svg',
-      width: 170,
-    },
-    {
-      alt: 'Tufts University',
-      height: 26,
-      link: 'https://www.tufts.edu/',
-      src: '/assets/logos/tufts.svg',
-      width: 60,
-    },
-    {
-      alt: 'UCLA',
-      height: 26,
-      link: 'https://www.ucla.edu/',
-      src: '/assets/logos/ucla.svg',
-      width: 79,
-    },
-  ],
   github: links.github.link,
   logo,
 }
@@ -63,7 +41,7 @@ export const footer: FooterConfig = {
     {
       heading: [{ text: 'Links' }],
       rows: [
-        { icon: links.github.icon, parts: [{ link: links.github.link, text: links.github.text }] },
+        { icon: links.lab.icon, parts: [{ link: links.lab.link, text: links.lab.text }] },
         { icon: links.dap.icon, parts: [{ link: links.dap.link, text: links.dap.text }] },
         { icon: links.tupl.icon, parts: [{ link: links.tupl.link, text: links.tupl.text }] },
       ],

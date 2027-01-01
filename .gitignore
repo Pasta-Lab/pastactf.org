@@ -1,0 +1,19 @@
+# build output
+build
+.svelte-kit
+
+# dependencies
+node_modules
+
+# env
+*.local
+
+# logs
+pnpm-debug.log*
+
+# macOS-specific files
+.DS_Store
+
+data/generated
+
+todo.md

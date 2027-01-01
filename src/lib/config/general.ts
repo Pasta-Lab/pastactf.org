@@ -11,7 +11,7 @@ const links = {
 const logo = {
   height: 26,
   src: '/assets/brand/mark-128.webp',
-  width: 19,
+  width: 21,
 }
 
 export const head: HeadConfig = {}

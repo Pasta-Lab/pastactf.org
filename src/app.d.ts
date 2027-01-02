@@ -1,6 +1,7 @@
 /// <reference types="@sveltejs/kit" />
 
 interface ImportMetaEnv extends Readonly<Record<string, string>> {
+  readonly URARA_SITE_REVISION?: string
   readonly URARA_SITE_DOMAIN?: string
   readonly URARA_SITE_PROTOCOL?: 'http://' | 'https://'
 }

@@ -1,4 +1,5 @@
 <script lang='ts'>
+  import Console from '$lib/components/console.svelte'
   import Footer from '$lib/components/footer.svelte'
   import Head from '$lib/components/head_static.svelte'
   import Header from '$lib/components/header.svelte'
@@ -25,3 +26,5 @@
 
   <Footer />
 </div>
+
+<Console />

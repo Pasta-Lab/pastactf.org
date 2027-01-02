@@ -13,3 +13,13 @@
 <div class='flex justify-center'>
   <pre aria-hidden='true' class='select-none font-mono text-[7px] leading-[1.2] sm:text-[10px] md:text-[13px]'>{@html html}</pre>
 </div>
+
+<style>
+  pre :global(.y) { color: #FFD56D }
+  pre :global(.g) { color: #88A077 }
+  pre :global(.o) { color: #E58051 }
+  @media (prefers-color-scheme: light) { :global(html:not([data-theme='dark'])) pre :global(.y) { color: #8A5E00 } :global(html:not([data-theme='dark'])) pre :global(.g) { color: #3D5635 } :global(html:not([data-theme='dark'])) pre :global(.o) { color: #9A3F14 } }
+  :global(html[data-theme='light']) pre :global(.y) { color: #8A5E00 }
+  :global(html[data-theme='light']) pre :global(.g) { color: #3D5635 }
+  :global(html[data-theme='light']) pre :global(.o) { color: #9A3F14 }
+</style>

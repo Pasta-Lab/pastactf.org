@@ -2,2847 +2,2815 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          #<span style="color:#E58051">##########</span>                                   
-                          #<span style="color:#E58051">##########</span>                                   
-                           #<span style="color:#E58051">#######</span>                                     
-                           *#<span style="color:#E58051">####</span>                                       
-                            #<span style="color:#E58051">##</span>                                         
-                             ##!   <span style="color:#FFD56D">#==!*!;;</span>                             
-                             <span style="color:#FFD56D">###**##*!=!*==</span>                             
-                  <span style="color:#88A077">****</span>  <span style="color:#FFD56D">########***##*==*!~=</span>                            
-                 <span style="color:#88A077">#***</span><span style="color:#FFD56D">*##*########***##*=!*!;;</span>                           
-                <span style="color:#88A077">####.</span><span style="color:#FFD56D">**##*#######***##*!=!*;=</span>                           
-               <span style="color:#88A077">####..</span><span style="color:#FFD56D">**###*#######***##*==*!:=</span>              <span style="color:#E58051">!!</span>          
-             <span style="color:#88A077">#####..</span>  <span style="color:#FFD56D">*!##*########***##*=!*!;:</span>          <span style="color:#E58051">###!!!</span>         
-             <span style="color:#88A077">####!!!!</span>  <span style="color:#FFD56D">**##*########**##*!=!!==</span>         <span style="color:#E58051">#####!!!</span>        
-              <span style="color:#88A077">##!!!!!!</span>  <span style="color:#FFD56D">*###*#######***##*!=*!~;</span>         <span style="color:#E58051">######!!</span>       
-                <span style="color:#88A077">#!!!!!!</span> <span style="color:#FFD56D">*!##**#######***##*=!*!;:</span>         <span style="color:#E58051">######!!!</span>     
-                 <span style="color:#88A077">#!!!!!!</span> <span style="color:#FFD56D">**##*########**##*!=!!;=</span>          <span style="color:#E58051">######!!!</span>    
-                  <span style="color:#88A077">##!...</span>  <span style="color:#FFD56D">**##*#######***##*==*!:;</span>          <span style="color:#E58051">######!!!</span>   
-                   <span style="color:#88A077">.</span>      <span style="color:#FFD56D">!*###*#######***##*=!*!;~</span>           <span style="color:#E58051">######!**</span> 
-                           <span style="color:#FFD56D">*!##*########**##*!=!!;=</span>            <span style="color:#E58051">######*.</span> 
-                            <span style="color:#FFD56D">**##*#######***##*==*!~;</span>        <span style="color:#E58051">#########.</span>  
-                             <span style="color:#FFD56D">**##*#######***##*=!*==</span>     <span style="color:#E58051">#########.</span>     
-                             <span style="color:#FFD56D">!=##*########**##*!=!!</span>    <span style="color:#E58051">#######..</span>        
-                              <span style="color:#FFD56D">**##*#######***##*=</span>     <span style="color:#E58051">######.</span>           
-                               <span style="color:#FFD56D">**##*#######**</span>           <span style="color:#E58051">#.</span>              
-                                 <span style="color:#FFD56D">##**##</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                           #<span style="color:#E58051">#########</span>                                   
-                          !#<span style="color:#E58051">#########</span>                                   
-                           #<span style="color:#E58051">#######</span>                                     
-                            #<span style="color:#E58051">####</span>                                       
-                            *#<span style="color:#E58051">##</span>                                        
-                             ##*   <span style="color:#FFD56D">#==!*=;;</span>                             
-                             <span style="color:#FFD56D">###**##*==**;=</span>                             
-                  <span style="color:#88A077">*****</span><span style="color:#FFD56D">#*#######**##**=!*!~=</span>                            
-                 <span style="color:#88A077">#***</span><span style="color:#FFD56D">!##*########**##*!=**=;;</span>                           
-                <span style="color:#88A077">#####</span><span style="color:#FFD56D">*###*#######***##*==**:=</span>                           
-               <span style="color:#88A077">#####..</span><span style="color:#FFD56D">!##*########**##*!=!*!:;</span>                          
-              <span style="color:#88A077">#####..</span> <span style="color:#FFD56D">**##*########**##*!=**==:</span>          <span style="color:#E58051">##!!!</span>          
-              <span style="color:#88A077">###.!!!!</span> <span style="color:#FFD56D">**##*#######**###*==*!:=</span>        <span style="color:#E58051">#####!!!</span>         
-                <span style="color:#88A077">#!!!!!!</span> <span style="color:#FFD56D">!##*########**##*!=!*!;;</span>        <span style="color:#E58051">######!!!</span>       
-                 <span style="color:#88A077">#!!!!!!</span><span style="color:#FFD56D">*!##*########**##*!=**;=</span>         <span style="color:#E58051">######!!!</span>      
-                  <span style="color:#88A077">##!!!!.</span><span style="color:#FFD56D">**##*########*###*==*!~=</span>         <span style="color:#E58051">######!!!</span>     
-                   <span style="color:#88A077">##!!.</span>  <span style="color:#FFD56D">*##*########**##*!=**=;;</span>         <span style="color:#E58051">######!!!</span>    
-                          <span style="color:#FFD56D">*!##*########**##*==**:=</span>           <span style="color:#E58051">#####!!!*</span>  
-                           <span style="color:#FFD56D">**##*#######**###*=!*!:;</span>           <span style="color:#E58051">######**</span>  
-                            <span style="color:#FFD56D">*##*########**##*!=**==~</span>        <span style="color:#E58051">########..</span>  
-                            <span style="color:#FFD56D">!!##*########**##*==*!:=</span>     <span style="color:#E58051">###########</span>    
-                             <span style="color:#FFD56D">**##*#######**##*!=!*=</span>   <span style="color:#E58051">#########.</span>        
-                              <span style="color:#FFD56D">*##**#######**##*=!</span>    <span style="color:#E58051">#######.</span>           
-                              <span style="color:#FFD56D">==##*########*#</span>         <span style="color:#E58051">###..</span>             
-                                <span style="color:#FFD56D">*##*##</span>                                  
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                           #<span style="color:#E58051">#########</span>                                   
-                           #<span style="color:#E58051">#########</span>                                   
-                            #<span style="color:#E58051">######</span>                                     
-                            #<span style="color:#E58051">####</span>                                       
-                             #<span style="color:#E58051">##</span>                                        
-                             *#*  <span style="color:#FFD56D">**!=**==;</span>                             
-                            <span style="color:#FFD56D">*##**###*=!**;=~</span>                            
-                   <span style="color:#88A077">****</span><span style="color:#FFD56D">**#######**###!=!*!:=</span>                            
-                  <span style="color:#88A077">#**</span><span style="color:#FFD56D">*##*#######**###*!!**;=;</span>                           
-                 <span style="color:#88A077">####</span><span style="color:#FFD56D">**##*#######**###*=!**:=</span>                           
-                <span style="color:#88A077">####,,</span><span style="color:#FFD56D">*##*########*###*!=**=;=</span>                          
-               <span style="color:#88A077">####,,,</span><span style="color:#FFD56D">=!##*#######**###*=!**;=:</span>          <span style="color:#E58051">#!!!</span>           
-                <span style="color:#88A077">#!!!!!!</span><span style="color:#FFD56D">*##*########**###!=!*=:=</span>       <span style="color:#E58051">#####!!!!</span>         
-                 <span style="color:#88A077">#!!!!!!</span><span style="color:#FFD56D">*##*#######**###*!!**;=;</span>       <span style="color:#E58051">#####!!!!</span>        
-                  <span style="color:#88A077">#!!!!!</span><span style="color:#FFD56D">!*##*#######**###*=!*!:=</span>        <span style="color:#E58051">#####!!!!</span>       
-                   <span style="color:#88A077">#!!!!!</span><span style="color:#FFD56D">*##*########**###!=**==;</span>        <span style="color:#E58051">######!!!</span>      
-                    <span style="color:#88A077">#!!..</span> <span style="color:#FFD56D">!##*#######**###*=!**;=~</span>        <span style="color:#E58051">######!!!</span>     
-                          <span style="color:#FFD56D">!*##*#######**###*=!*!:=</span>         <span style="color:#E58051">######!!!</span>    
-                           <span style="color:#FFD56D">*##*########**###!=**;=;</span>         <span style="color:#E58051">######!***</span>  
-                            <span style="color:#FFD56D">=##*#######**###*=!*!:=</span>         <span style="color:#E58051">########,,</span>  
-                            <span style="color:#FFD56D">*###*#######**###!=**=;;</span>     <span style="color:#E58051">##########,</span>    
-                             <span style="color:#FFD56D">*##*#######**###*=!**:</span>   <span style="color:#E58051">#########,,</span>       
-                              <span style="color:#FFD56D">!##*#######**###!=*</span>    <span style="color:#E58051">#######,,</span>          
-                              <span style="color:#FFD56D">**#*########*##</span>        <span style="color:#E58051">####,,</span>             
-                                <span style="color:#FFD56D">##*##</span>                  <span style="color:#E58051">,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                            <span style="color:#E58051">#########</span>                                   
-                           *<span style="color:#E58051">#########</span>                                   
-                            #<span style="color:#E58051">######</span>                                     
-                            !#<span style="color:#E58051">####</span>                                      
-                             #<span style="color:#E58051">##</span>                                        
-                              ##= <span style="color:#FFD56D">*!!!**===</span>                             
-                            <span style="color:#FFD56D">###**###!=**!:=:</span>                            
-                    <span style="color:#88A077">**</span><span style="color:#FFD56D">**########*###*!!**!;=</span>                            
-                   <span style="color:#88A077">#*</span><span style="color:#FFD56D">*##*#######*####*=!**:=;</span>                           
-                  <span style="color:#88A077">####</span><span style="color:#FFD56D">##*########*###*!!**!:=</span>                           
-                 <span style="color:#88A077">####,</span><span style="color:#FFD56D">*##*#######**###*=!**;=;</span>                          
-                 <span style="color:#88A077">###,,,</span><span style="color:#FFD56D">*#*########**###!=**!:=:</span>          <span style="color:#E58051">****</span>           
-                 <span style="color:#88A077">#*****</span><span style="color:#FFD56D">*##*########*###*!!**===</span>      <span style="color:#E58051">#####****</span>          
-                  <span style="color:#88A077">##****</span><span style="color:#FFD56D">*##*#######*####!=**!:=:</span>      <span style="color:#E58051">#####****</span>         
-                   <span style="color:#88A077">#*****</span><span style="color:#FFD56D">*#*########*###*!!**=;=</span>       <span style="color:#E58051">#####****</span>        
-                    <span style="color:#88A077">#****</span><span style="color:#FFD56D">*##*#######**###*=!**:=;</span>       <span style="color:#E58051">#####****</span>       
-                     <span style="color:#88A077">#*..</span> <span style="color:#FFD56D">*#*########**##*!!**!;=</span>        <span style="color:#E58051">#####****</span>      
-                          <span style="color:#FFD56D">*##*########*###*!!**;=;</span>        <span style="color:#E58051">#####****</span>     
-                           <span style="color:#FFD56D">*##*#######**###!=**!:=-</span>        <span style="color:#E58051">#####*****</span>   
-                            <span style="color:#FFD56D">*#*########*###*!!**===</span>         <span style="color:#E58051">######**,</span>   
-                            <span style="color:#FFD56D">*##*#######**###*=!*!:=:</span>     <span style="color:#E58051">#########,,</span>    
-                             <span style="color:#FFD56D">!#**#######*###*!!**!=</span>   <span style="color:#E58051">##########,</span>       
-                             <span style="color:#FFD56D">!##*#######**###*=**</span>   <span style="color:#E58051">########,,</span>          
-                              <span style="color:#FFD56D">*##*#######*###</span>       <span style="color:#E58051">#####,,</span>             
-                                  <span style="color:#FFD56D">##</span>                 <span style="color:#E58051">#,,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                            #<span style="color:#E58051">########</span>                                   
-                            #<span style="color:#E58051">########</span>                                   
-                            *<span style="color:#E58051">######</span>                                     
-                             #<span style="color:#E58051">####</span>                                      
-                             !<span style="color:#E58051">##</span>-                                       
-                              ##* <span style="color:#FFD56D">**!*#*;==</span>                             
-                           <span style="color:#FFD56D">*###*####!!**!:!:</span>                            
-                     <span style="color:#88A077">*</span><span style="color:#FFD56D">**############*!*#*===</span>                            
-                    <span style="color:#88A077">#</span><span style="color:#FFD56D">!##*#######*####!!***:!;</span>                           
-                   <span style="color:#88A077">###</span><span style="color:#FFD56D">##*########*###*!***=;=:</span>                          
-                  <span style="color:#88A077">####</span><span style="color:#FFD56D">*##*#######*####*!***:!;</span>                          
-                  <span style="color:#88A077">###,,</span><span style="color:#FFD56D">*#*########*###*!!**=;!:</span>          <span style="color:#E58051">***</span>            
-                  <span style="color:#88A077">##***</span><span style="color:#FFD56D">=##*############*!***:=;</span>      <span style="color:#E58051">###*****</span>           
-                   <span style="color:#88A077">##***</span><span style="color:#FFD56D">*#*########*####!!**=;!:</span>    <span style="color:#E58051">######****</span>          
-                    <span style="color:#88A077">#****</span><span style="color:#FFD56D">##*############*!*#*;==</span>     <span style="color:#E58051">######****</span>         
-                     <span style="color:#88A077">#*..</span><span style="color:#FFD56D">*##########*####!!**!:!~</span>     <span style="color:#E58051">######****</span>        
-                      <span style="color:#88A077">#..</span> <span style="color:#FFD56D">*#*############*!*#*;==</span>       <span style="color:#E58051">#####****</span>       
-                          <span style="color:#FFD56D">*##*#######*####!!**!:!~</span>       <span style="color:#E58051">#####****</span>      
-                           <span style="color:#FFD56D">!#*########*###*!*#*;==</span>       <span style="color:#E58051">######****</span>     
-                           <span style="color:#FFD56D">!##*#######*####!!**!:!~</span>        <span style="color:#E58051">#####****</span>    
-                            <span style="color:#FFD56D">!#*########*###*!***===</span>      <span style="color:#E58051">#######,,,,</span>    
-                             <span style="color:#FFD56D">##*############!!***:!</span>   <span style="color:#E58051">###########*</span>      
-                             <span style="color:#FFD56D">*##########*###*!*#*</span>  <span style="color:#E58051">#########,,</span>          
-                              <span style="color:#FFD56D">##*############</span>      <span style="color:#E58051">######,,</span>             
-                                 <span style="color:#FFD56D">###</span>                <span style="color:#E58051">##,,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                            #<span style="color:#E58051">########</span>                                   
-                            *<span style="color:#E58051">########</span>                                   
-                             #<span style="color:#E58051">#####</span>                                     
-                             *<span style="color:#E58051">####</span>                                      
-                              #<span style="color:#E58051">##</span>                                       
-                              *##<span style="color:#FFD56D">***!*#*;=!:</span>                            
-                           <span style="color:#FFD56D">########*!!##=;!;</span>                            
-                      <span style="color:#FFD56D">**############!!*#*;=!:</span>                           
-                     <span style="color:#88A077">#</span><span style="color:#FFD56D">##############*!!##!;!:</span>                           
-                    <span style="color:#88A077">##</span><span style="color:#FFD56D">!#*############*!*#*;=!:</span>                          
-                   <span style="color:#88A077">####</span><span style="color:#FFD56D">##############*!!##!;!:</span>                          
-                   <span style="color:#88A077">###,</span><span style="color:#FFD56D">!#*############!!*#*;=!:</span>          <span style="color:#E58051">**</span>             
-                    <span style="color:#88A077">##**</span><span style="color:#FFD56D">##############*!!##!;!:</span>     <span style="color:#E58051">###*****</span>            
-                    <span style="color:#88A077">##**</span><span style="color:#FFD56D">!#*############*!*#*;=!;</span>   <span style="color:#E58051">#####*****</span>           
-                     <span style="color:#88A077">#***</span><span style="color:#FFD56D">##*###########*!!*#!;!:</span>    <span style="color:#E58051">#####*****</span>          
-                      <span style="color:#88A077">##.</span><span style="color:#FFD56D">!#*############*!*#*;=!:</span>    <span style="color:#E58051">#####*****</span>         
-                       <span style="color:#88A077">..</span> <span style="color:#FFD56D">##*############!!##!;!;</span>     <span style="color:#E58051">#####*****</span>        
-                          <span style="color:#FFD56D">*#*############*!*#*;=!;</span>     <span style="color:#E58051">#####*****</span>       
-                           <span style="color:#FFD56D">##############*!!##!;!;</span>      <span style="color:#E58051">#####*****</span>      
-                           <span style="color:#FFD56D">!#*############*!*#*;=!:</span>      <span style="color:#E58051">#####**###</span>     
-                            <span style="color:#FFD56D">*#*############!!##!;!;</span>     <span style="color:#E58051">#########,,</span>     
-                            <span style="color:#FFD56D">!#*############*!*#*;==</span>   <span style="color:#E58051">#########,,*</span>      
-                             <span style="color:#FFD56D">*#*############!!#*=</span>  <span style="color:#E58051">#########,,</span>          
-                             <span style="color:#FFD56D">!#*############!</span>     <span style="color:#E58051">#######,,</span>             
-                                 <span style="color:#FFD56D">#</span>                 <span style="color:#E58051">##,,,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                             #<span style="color:#E58051">*******</span>                                   
-                             $<span style="color:#E58051">*******</span>                                   
-                             #<span style="color:#E58051">*****</span>                                     
-                              #<span style="color:#E58051">***</span>                                      
-                              #<span style="color:#E58051">**</span>                                       
-                               ##<span style="color:#FFD56D">**!!##!;!!;</span>                            
-                          <span style="color:#FFD56D">*#$###$##*!*#*=;!=</span>                            
-                      <span style="color:#FFD56D">#*#$$#$###$###!*##!;!!;</span>                           
-                      <span style="color:#FFD56D">###$$##$##$$##*!*#*==!;</span>                           
-                     <span style="color:#88A077">**</span><span style="color:#FFD56D">#*#$$#$###$###!*##!;!=;</span>                          
-                    <span style="color:#88A077">***</span><span style="color:#FFD56D">#*#$$##$##$$##*!*#*==!:</span>                          
-                    <span style="color:#88A077">***</span><span style="color:#FFD56D">!#*#$$#$###$###!*##!;!=;</span>                         
-                     <span style="color:#88A077">***</span><span style="color:#FFD56D">###$$#####$$##*!*#*==!:</span>    <span style="color:#E58051">********</span>             
-                      <span style="color:#88A077">**</span><span style="color:#FFD56D">*#*#$$#$###$###!*##!;!=;</span>  <span style="color:#E58051">*********</span>             
-                      <span style="color:#88A077">***</span><span style="color:#FFD56D">###$$#####$$##*!*#*;!!~</span>   <span style="color:#E58051">*********</span>            
-                       <span style="color:#88A077">**</span><span style="color:#FFD56D">!#*#$##$###$###!*##!;!=;</span>   <span style="color:#E58051">*********</span>           
-                        <span style="color:#88A077">.</span> <span style="color:#FFD56D">#*#$$#####$$##*!*#*;!!~</span>    <span style="color:#E58051">*********</span>          
-                          <span style="color:#FFD56D">*#*#$##$###$###!*##=;!=:</span>   <span style="color:#E58051">**********</span>         
-                           <span style="color:#FFD56D">#*#$$#####$$##*!*#*;!!:</span>    <span style="color:#E58051">**********</span>        
-                           <span style="color:#FFD56D">*#*$$##$###$###!*##=;!=:</span>    <span style="color:#E58051">*********#</span>       
-                            <span style="color:#FFD56D">#*#$$#####$$##*!##!;!!;</span>     <span style="color:#E58051">*****###--</span>      
-                            <span style="color:#FFD56D">*#*$$##$###$##*!*#*=;!:</span>  <span style="color:#E58051">********----*</span>      
-                             <span style="color:#FFD56D">#*#$$#####$$##*!##!;</span> <span style="color:#E58051">************</span>          
-                             <span style="color:#FFD56D">*#*$$##$###$##*</span>     <span style="color:#E58051">********--</span>             
-                                                 <span style="color:#E58051">*****--</span>                
-                                                  <span style="color:#E58051">--</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                             #<span style="color:#E58051">*******</span>                                   
-                             *<span style="color:#E58051">*******</span>                                   
-                              #<span style="color:#E58051">****</span>                                     
-                              #<span style="color:#E58051">***</span>                                      
-                               #<span style="color:#E58051">*</span>~                                      
-                               #<span style="color:#FFD56D">**#!*##*;!!;</span>                            
-                         <span style="color:#FFD56D">**#$##$$##*!##*;=!;;</span>                           
-                      <span style="color:#FFD56D">#*#$##$##$$$#*!*##!;!=;</span>                           
-                      <span style="color:#FFD56D">*##$$#$###$$##*!##*;!!:~</span>                          
-                      <span style="color:#88A077">*</span><span style="color:#FFD56D">#*$$##$##$$##*!###!;!=;</span>                          
-                     <span style="color:#88A077">**</span><span style="color:#FFD56D">###$$#$###$$##**##*;!!~</span>                          
-                     <span style="color:#88A077">***</span><span style="color:#FFD56D">#*$$##$##$$##*!###==!=;</span>                         
-                      <span style="color:#88A077">**</span><span style="color:#FFD56D">#*#$$#$##$$$##**##*;!!:</span>   <span style="color:#E58051">*******</span>               
-                       <span style="color:#88A077">*</span><span style="color:#FFD56D">!#*$$#####$$##*!##*==!;;</span> <span style="color:#E58051">*********</span>              
-                       <span style="color:#88A077">**</span><span style="color:#FFD56D">#!#$##$##$$$#*!*##!;!=;</span> <span style="color:#E58051">**********</span>             
-                        <span style="color:#88A077">*</span><span style="color:#FFD56D">*##$$#$###$$##*!##*;=!::</span> <span style="color:#E58051">**********</span>            
-                          <span style="color:#FFD56D">#*$$##$##$$##*!*##!;!=;</span>  <span style="color:#E58051">**********</span>           
-                          <span style="color:#FFD56D">###$$#$###$$##*!##*;!!~</span>   <span style="color:#E58051">**********</span>          
-                           <span style="color:#FFD56D">#*$$##$##$$##*!###!=!=;</span>   <span style="color:#E58051">**********</span>         
-                           <span style="color:#FFD56D">###$$#$###$$##**##*;!!:</span>   <span style="color:#E58051">**********</span>         
-                            <span style="color:#FFD56D">#*$$##$##$$##*!##*==!=;</span>   <span style="color:#E58051">******#####</span>       
-                            <span style="color:#FFD56D">#*#$$#$##$$$##!*##*;!!;</span> <span style="color:#E58051">********-----</span>       
-                            <span style="color:#FFD56D">!##$$#$###$$##*!##*;!</span> <span style="color:#E58051">*********-**</span>          
-                             <span style="color:#FFD56D">#!#$##$##$$##*!</span>    <span style="color:#E58051">********---</span>             
-                                                <span style="color:#E58051">*****---</span>                
-                                                 <span style="color:#E58051">*--</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                              $<span style="color:#E58051">******</span>                                   
-                              $<span style="color:#E58051">******</span>                                   
-                              #<span style="color:#E58051">****</span>                                     
-                               <span style="color:#E58051">***</span>                                      
-                               $<span style="color:#E58051">*</span>*                                      
-                               !<span style="color:#FFD56D">*##**##!;!!:~</span>                           
-                         <span style="color:#FFD56D">*#$$#$*$##**##*;!*:;</span>                           
-                      <span style="color:#FFD56D">**#$##$##$$##**##*==*!;</span>                           
-                       <span style="color:#FFD56D">##$$#$##$$$##**##*;!!~;</span>                          
-                       <span style="color:#FFD56D">#*$$#$$##$$##**##*=!*=;</span>                          
-                       <span style="color:#FFD56D">#*#$$#$##$$$##**##!;!!::</span>                         
-                       <span style="color:#88A077">*</span><span style="color:#FFD56D">##$$#$##$$$##**##*;!*;;</span>                         
-                       <span style="color:#88A077">*</span><span style="color:#FFD56D">#!$$##$##$$##**##*==*!;</span>  <span style="color:#E58051">**#####</span>                
-                        <span style="color:#FFD56D">!##$$#$##$$$##**##*;!*:</span><span style="color:#E58051">****######</span>               
-                        <span style="color:#88A077">*</span><span style="color:#FFD56D">#*$$#$$##$$##**##*=!*=;</span><span style="color:#E58051">****######</span>              
-                         <span style="color:#FFD56D">**#$##$##$$$#**###!;*!:~</span><span style="color:#E58051">****#####</span>              
-                          <span style="color:#FFD56D">##$$#$##$$$##**##*;!*:;</span><span style="color:#E58051">*****#####</span>             
-                          <span style="color:#FFD56D">#!$$##$##$$##**###==*!;</span> <span style="color:#E58051">****######</span>            
-                           <span style="color:#FFD56D">##$$#$##$$$##**##*;!!:;</span> <span style="color:#E58051">****######</span>           
-                           <span style="color:#FFD56D">#*$$#$$##$$##**##*==*=;</span>  <span style="color:#E58051">****######</span>          
-                           <span style="color:#FFD56D">**#$##$##$$$##**##!;*!:~</span> <span style="color:#E58051">****#######</span>         
-                            <span style="color:#FFD56D">##$$#$##$$$##**##*;!*;;</span><span style="color:#E58051">*******##---</span>         
-                            <span style="color:#FFD56D">#!$$##$##$$##**##*=!*</span><span style="color:#E58051">********---##</span>          
-                            <span style="color:#FFD56D">!##$$#$##$$$##*#</span>  <span style="color:#E58051">*********---</span>              
-                                              <span style="color:#E58051">******---</span>                 
-                                               <span style="color:#E58051">**---</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                              *<span style="color:#E58051">******</span>                                   
-                              !<span style="color:#E58051">******</span>                                   
-                               $<span style="color:#E58051">****</span>                                    
-                               $<span style="color:#E58051">***</span>                                     
-                                <span style="color:#E58051">**</span>                                      
-                               <span style="color:#FFD56D">**#**###!=*!~;</span>                           
-                         <span style="color:#FFD56D">*#$$#$$$##*###!;!*;=</span>                           
-                       <span style="color:#FFD56D">#$$#$$#$$$##**##*=!*=;~</span>                          
-                       <span style="color:#FFD56D">##$$#$##$$##**###!=*!~;</span>                          
-                       <span style="color:#FFD56D">#*$$#$$#$$$##*###*;!*;=</span>                          
-                       <span style="color:#FFD56D">!*#$##$#$$$##**###==*!::</span>                         
-                        <span style="color:#FFD56D">##$$#$##$$$#**###!;*!:;</span>                         
-                        <span style="color:#FFD56D">#!$$#$$#$$$##**##*=!*;=</span> <span style="color:#E58051">#######</span>                 
-                         <span style="color:#FFD56D">##$##$#$$$##**###==*!</span><span style="color:#E58051">***######</span>                 
-                         <span style="color:#FFD56D">##$$#$##$$$#**###!;**</span><span style="color:#E58051">****######</span>                
-                         <span style="color:#FFD56D">#!$$#$$#$$$##**##*=!*=</span><span style="color:#E58051">****######</span>               
-                          <span style="color:#FFD56D">##$##$#$$$##**###!=*!~</span><span style="color:#E58051">****#####</span>               
-                          <span style="color:#FFD56D">##$$#$##$$$##*###!;!*;</span><span style="color:#E58051">****######</span>              
-                          <span style="color:#FFD56D">*!$$#$$#$$$##**##*=!*=;</span><span style="color:#E58051">****######</span>             
-                           <span style="color:#FFD56D">##$$#$##$$##**###!=*!~;</span><span style="color:#E58051">****######</span>            
-                           <span style="color:#FFD56D">#*$$#$$#$$$##*###!;!*;=</span><span style="color:#E58051">****#######</span>           
-                           <span style="color:#FFD56D">**$$#$$#$$$##**###==*!;</span><span style="color:#E58051">*****#####-</span>           
-                            <span style="color:#FFD56D">##$$#$##$$##**###!=*</span><span style="color:#E58051">*******-----#</span>           
-                            <span style="color:#FFD56D">#*$$#$$#$$$##*##</span> <span style="color:#E58051">***********--</span>              
-                                             <span style="color:#E58051">******----</span>                 
-                                              <span style="color:#E58051">**----</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                               $<span style="color:#E58051">*****</span>                                   
-                               $<span style="color:#E58051">*****</span>                                   
-                               #<span style="color:#E58051">****</span>                                    
-                                <span style="color:#E58051">***</span>                                     
-                                $<span style="color:#E58051">*</span>;                                     
-                               <span style="color:#FFD56D">*$#**$##==*!~=</span>                           
-                         <span style="color:#FFD56D">$#$$$$$$##*$##!=**;=</span>                           
-                       <span style="color:#FFD56D">#$$#$$#$$$##*###*=**!;;</span>                          
-                       <span style="color:#FFD56D">##$##$#$$$##**$##==*!~=</span>                          
-                       <span style="color:#FFD56D">**$$#$$$$$$##*$##!=**:=</span>                          
-                        <span style="color:#FFD56D">#$$#$$#$$$##*###!=**!;:</span>                         
-                        <span style="color:#FFD56D">##$##$#$$$##**$#*==*!~=</span>                         
-                        <span style="color:#FFD56D">**$$#$$$$$$##*$##!=**;=</span> <span style="color:#E58051">#####</span>                   
-                         <span style="color:#FFD56D">*$$#$$#$$$##*###!=**</span><span style="color:#E58051">***######</span>                  
-                         <span style="color:#FFD56D">##$#$$#$$$##**$#*==*</span><span style="color:#E58051">***######</span>                  
-                         <span style="color:#FFD56D">##$$#$$$$$$#**$##!=*</span><span style="color:#E58051">****######</span>                 
-                          <span style="color:#FFD56D">*$$#$$#$$$##*###!=**</span><span style="color:#E58051">****######</span>                
-                          <span style="color:#FFD56D">##$#$$#$$$##**$#*=!*!</span><span style="color:#E58051">***######</span>                
-                          <span style="color:#FFD56D">##$$#$$$$$$#**$##!=**</span><span style="color:#E58051">****######</span>               
-                          <span style="color:#FFD56D">=!$$#$$#$$$##*###!=**=</span><span style="color:#E58051">***#######</span>              
-                           <span style="color:#FFD56D">##$#$$#$$$##*#$#*=!*!</span><span style="color:#E58051">****######</span>              
-                           <span style="color:#FFD56D">##$$#$$$$$$#**$##!=**:</span><span style="color:#E58051">****######</span>             
-                           <span style="color:#FFD56D">**$$#$$$$$$##*###!=*</span><span style="color:#E58051">******-------</span>            
-                            <span style="color:#FFD56D">#$$#$$#$$$##*###</span><span style="color:#E58051">**********##-</span>               
-                                            <span style="color:#E58051">******----</span>                  
-                                            <span style="color:#E58051">***-----</span>                    
-                                             <span style="color:#E58051">-</span>                          
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                <span style="color:#E58051">*****</span>                                   
-                                <span style="color:#E58051">*****</span>                                   
-                                <span style="color:#E58051">****</span>                                    
-                                $<span style="color:#E58051">**</span>                                     
-                                *<span style="color:#E58051">*</span>#                                     
-                               <span style="color:#FFD56D">*##*#$#*=!*!~=</span>                           
-                        <span style="color:#FFD56D">*$#$$$$$$#*#$##==**:=~</span>                          
-                       <span style="color:#FFD56D">##$#$$$$$$##*$##!=**=;;</span>                          
-                       <span style="color:#FFD56D">*#$##$$$$$##*#$#*=!*!~=</span>                          
-                        <span style="color:#FFD56D">!$$#$$$$$##*#$#*=!*!:=</span>                          
-                        <span style="color:#FFD56D">#$$#$$$$$$#**$##!=**;=:</span>                         
-                        <span style="color:#FFD56D">##$#$$$$$$##*$$#*=**!;=</span>                         
-                        <span style="color:#FFD56D">!*$##$$$$$##*#$#*=!*!~=</span> <span style="color:#E58051">####</span>                    
-                         <span style="color:#FFD56D">*$$#$$$$$##*#$##=!</span><span style="color:#E58051">***######</span>                    
-                         <span style="color:#FFD56D">#$$#$$$$$$#**$##!=</span><span style="color:#E58051">***#######</span>                   
-                         <span style="color:#FFD56D">##$##$$$$$##*#$#*=*</span><span style="color:#E58051">***######</span>                   
-                          <span style="color:#FFD56D">*$$#$$$$$##*#$#*=!</span><span style="color:#E58051">****######</span>                  
-                          <span style="color:#FFD56D">*$$#$$$$$$#**$##!=*</span><span style="color:#E58051">***######</span>                  
-                          <span style="color:#FFD56D">##$#$$$$$$##*$$#*=*</span><span style="color:#E58051">****######</span>                 
-                          <span style="color:#FFD56D">*#$##$$$$$##*#$#*=!*</span><span style="color:#E58051">**########</span>                
-                           <span style="color:#FFD56D">!$$#$$$$$##*#$#*==*</span><span style="color:#E58051">****######</span>                
-                           <span style="color:#FFD56D">#$$#$$$$$$#**$##!=**</span><span style="color:#E58051">***##$#$$$</span>               
-                           <span style="color:#FFD56D">##$#$$$$$$##*#$#*=</span><span style="color:#E58051">******$$----</span>               
-                           <span style="color:#FFD56D">**$##$$$$$##*#$#</span><span style="color:#E58051">*******---###</span>                
-                                          <span style="color:#E58051">******------</span>                  
-                                           <span style="color:#E58051">***-----</span>                     
-                                           <span style="color:#E58051">---</span>                          
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                $<span style="color:#E58051">****</span>                                   
-                                $<span style="color:#E58051">****</span>                                   
-                                #<span style="color:#E58051">***</span>                                    
-                                 <span style="color:#E58051">**</span>                                     
-                                 <span style="color:#E58051">**</span>                                     
-                              <span style="color:#FFD56D">!!##*$$#*=*#*~=</span>                           
-                        <span style="color:#FFD56D">!$#$$$$$$#*$$##=!#*;=:</span>                          
-                        <span style="color:#FFD56D">#$#$$$$$$#*#$##!!**;==</span>                          
-                        <span style="color:#FFD56D">*$#$$$$$$###$##!=**=:=</span>                          
-                        <span style="color:#FFD56D">*$##$$$$$##*$$#*=*#!~=~</span>                         
-                        <span style="color:#FFD56D">#$$#$$$$$$#*$$##=!#*;=:</span>                         
-                        <span style="color:#FFD56D">*#$#$$$$$$#*#$##!!**;==</span>                         
-                         <span style="color:#FFD56D">#$#$$$$$$###$##!=**=:=</span> <span style="color:#E58051">##</span>                      
-                         <span style="color:#FFD56D">*$##$$$$$##*$$#*=</span><span style="color:#E58051">**#######</span>                     
-                         <span style="color:#FFD56D">#$##$$$$$##*$$##=</span><span style="color:#E58051">**#######</span>                     
-                         <span style="color:#FFD56D">*$$#$$$$$$#*#$##!</span><span style="color:#E58051">***######</span>                     
-                          <span style="color:#FFD56D">#$#$$$$$$###$##!=</span><span style="color:#E58051">**#######</span>                    
-                          <span style="color:#FFD56D">*$#$$$$$$###$##*=</span><span style="color:#E58051">***#######</span>                   
-                          <span style="color:#FFD56D">#$##$$$$$##*$$#*=</span><span style="color:#E58051">***#######</span>                   
-                          <span style="color:#FFD56D">#$$#$$$$$$#*#$##!!</span><span style="color:#E58051">***#######</span>                  
-                          <span style="color:#FFD56D">*#$#$$$$$$###$##!!</span><span style="color:#E58051">***#######</span>                  
-                           <span style="color:#FFD56D">#$#$$$$$$###$##*=*</span><span style="color:#E58051">***####$$$</span>                 
-                           <span style="color:#FFD56D">!$##$$$$$##*$$#*=</span><span style="color:#E58051">****$$$$$~~</span>                 
-                           <span style="color:#FFD56D">#$$#$$$$$$#*$$#</span><span style="color:#E58051">******~~~~~##</span>                 
-                                         <span style="color:#E58051">*****~~~~~~</span>                    
-                                         <span style="color:#E58051">***~~~~~~</span>                      
-                                          <span style="color:#E58051">~~~</span>                           
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                 <span style="color:#E58051">!!!!</span>                                   
-                                 <span style="color:#E58051">!!!!</span>                                   
-                                 <span style="color:#E58051">!!!</span>                                    
-                                 $<span style="color:#E58051">!!</span>                                    
-                                 #<span style="color:#E58051">!</span>!                                    
-                              <span style="color:#FFD56D">!$###$$#!!*#!:!</span>                           
-                        <span style="color:#FFD56D">!$#$$$$$###$$#*=*#*:=;</span>                          
-                        <span style="color:#FFD56D">#$*$$$$$$##$$##!!#*;==</span>                          
-                        <span style="color:#FFD56D">*$#$$$$$$##$$##!!#*=;=~</span>                         
-                        <span style="color:#FFD56D">#$#$$$$$$###$$#!!##!:!:</span>                         
-                        <span style="color:#FFD56D">*$##$$$$$###$$#!!*#!:!:</span>                         
-                         <span style="color:#FFD56D">$$#$$$$$###$$#*=*#*:=;</span>                         
-                         <span style="color:#FFD56D">#$*$$$$$$##$$#*!!#*;==</span>                         
-                         <span style="color:#FFD56D">*$*$$$$$$##$$##</span><span style="color:#E58051">!!$$$$$$$</span>                       
-                         <span style="color:#FFD56D">#$#$$$$$$###$$#</span><span style="color:#E58051">!!!$$$$$$</span>                       
-                         <span style="color:#FFD56D">*$##$$$$$###$$#</span><span style="color:#E58051">!!!$$$$$$$</span>                      
-                          <span style="color:#FFD56D">$$#$$$$$###$$#*</span><span style="color:#E58051">!!$$$$$$$</span>                      
-                          <span style="color:#FFD56D">#$#$$$$$###$$##</span><span style="color:#E58051">!!!$$$$$$</span>                      
-                          <span style="color:#FFD56D">#$*$$$$$$##$$##</span><span style="color:#E58051">!!!$$$$$$$</span>                     
-                          <span style="color:#FFD56D">*$#$$$$$$###$##!</span><span style="color:#E58051">!!$$$$$$$</span>                     
-                          <span style="color:#FFD56D">#$#$$$$$$###$$#!</span><span style="color:#E58051">!!!$$$$$$$</span>                    
-                          <span style="color:#FFD56D">*$##$$$$$###$$#*</span><span style="color:#E58051">!!!$$$$$$$</span>                    
-                           <span style="color:#FFD56D">$$#$$$$$###$$#*</span><span style="color:#E58051">!!!$$$$$$$$</span>                   
-                           <span style="color:#FFD56D">#$*$$$$$$##$$</span><span style="color:#E58051">!!!!!~~~~~~~~</span>                   
-                                        <span style="color:#E58051">!!!!!~~~~~~</span>                     
-                                        <span style="color:#E58051">!!~~~~~~~</span>                       
-                                        <span style="color:#E58051">!~~~~~</span>                          
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                 $<span style="color:#E58051">!!!</span>                                   
-                                 #<span style="color:#E58051">!!!</span>                                   
-                                 #<span style="color:#E58051">!!</span>                                    
-                                  <span style="color:#E58051">!!</span>                                    
-                                  <span style="color:#E58051">!</span>#                                    
-                              <span style="color:#FFD56D">!$$#$$##*!##*:!</span>                           
-                        <span style="color:#FFD56D">*$#$$$$$$##$$#*!*#*:!=~</span>                         
-                        <span style="color:#FFD56D">!$*$$$$$$##$$#*!*#*;==:</span>                         
-                        <span style="color:#FFD56D">*$*$$$$$$##$$#*!*#*;=!:</span>                         
-                         <span style="color:#FFD56D">$#$$$$$$$#$$##!!##=;!-</span>                         
-                         <span style="color:#FFD56D">$#$$$$$$$#$$##!!##!:!:</span>                         
-                         <span style="color:#FFD56D">$$#$$$$$$#$$##!!##!:!;</span>                         
-                         <span style="color:#FFD56D">#$#$$$$$$##$$#*!*#*:!=~</span>                        
-                         <span style="color:#FFD56D">#$#$$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">:</span>                        
-                         <span style="color:#FFD56D">*$*$$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">:</span>                        
-                         <span style="color:#FFD56D">*$*$$$$$$##$$#</span><span style="color:#E58051">!!$$$$$$$</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$$#$$#</span><span style="color:#E58051">!!$$$$$$$</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$$#$$#</span><span style="color:#E58051">!!$$$$$$$</span>                        
-                          <span style="color:#FFD56D">$##$$$$$$#$$#</span><span style="color:#E58051">!!!$$$$$$$</span>                       
-                          <span style="color:#FFD56D">#$#$$$$$$##$$#</span><span style="color:#E58051">!!$$$$$$$</span>                       
-                          <span style="color:#FFD56D">#$#$$$$$$##$$#</span><span style="color:#E58051">!!$$$$$$$</span>                       
-                          <span style="color:#FFD56D">*$*$$$$$$##$$#</span><span style="color:#E58051">!!$$$$$$$$</span>                      
-                          <span style="color:#FFD56D">*$*$$$$$$##$$#</span><span style="color:#E58051">!!$$$$$$$$</span>                      
-                           <span style="color:#FFD56D">$#$$$$$$##$$</span><span style="color:#E58051">!!!~~~~~~~~</span>                      
-                                      <span style="color:#E58051">!!!!!$~~~~~</span>                       
-                                      <span style="color:#E58051">!!~~~~~~~</span>                         
-                                       <span style="color:#E58051">~~~~~~~</span>                          
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                  <span style="color:#E58051">!!!</span>                                   
-                                  <span style="color:#E58051">!!!</span>                                   
-                                  <span style="color:#E58051">!!</span>                                    
-                                  $<span style="color:#E58051">!</span>:                                   
-                                  $<span style="color:#E58051">!</span>;                                   
-                              <span style="color:#FFD56D">$$##$$$#!!##!:!</span>                           
-                         <span style="color:#FFD56D">$*$$$$$##$$$#!!##*:!=:</span>                         
-                         <span style="color:#FFD56D">$*$$$$$##$$$#!!##*:!!:</span>                         
-                         <span style="color:#FFD56D">$*$$$$$##$$$$*!##*;=!:</span>                         
-                         <span style="color:#FFD56D">$#$$$$$###$$$*!*#*;=!-</span>                         
-                         <span style="color:#FFD56D">$#$$$$$$##$$$*!*#*;=!~</span>                         
-                         <span style="color:#FFD56D">##$$$$$$##$$$#!*#*=;!:-</span>                        
-                         <span style="color:#FFD56D">#$$$$$$$##$$$#!*##=;!;~</span>                        
-                         <span style="color:#FFD56D">#$$$$$$$##$$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">!=:</span>                        
-                         <span style="color:#FFD56D">#$#$$$$$##$$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">!=:</span>                        
-                         <span style="color:#FFD56D">*$#$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">!:</span>                        
-                          <span style="color:#FFD56D">$#$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">!:</span>                        
-                          <span style="color:#FFD56D">$*$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">!:</span>                        
-                          <span style="color:#FFD56D">$*$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">!~</span>                        
-                          <span style="color:#FFD56D">$*$$$$$###$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">:</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">;~</span>                       
-                          <span style="color:#FFD56D">##$$$$$$##$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">;:</span>                       
-                          <span style="color:#FFD56D">##$$$$$$##$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">=:</span>                       
-                           <span style="color:#FFD56D">$$$$$$$##$</span><span style="color:#E58051">!!~~~~~~~~~</span>                        
-                                     <span style="color:#E58051">!!!$$$-~~~</span>                         
-                                     <span style="color:#E58051">!~~~~~~~~</span>                          
-                                     <span style="color:#E58051">~~~~~~~</span>                            
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                  *<span style="color:#E58051">!!</span>                                   
-                                  *<span style="color:#E58051">!!</span>                                   
-                                  !<span style="color:#E58051">!</span>*                                   
-                                   <span style="color:#E58051">!</span>*                                   
-                                   <span style="color:#E58051">!</span>*                                   
-                             <span style="color:#FFD56D">!$$$#$$##!*##=;!</span>                           
-                         <span style="color:#FFD56D">$*$$$$$$#$$##!*##!:!!:</span>                         
-                         <span style="color:#FFD56D">$*$$$$$$#$$##!*##!:!!:</span>                         
-                         <span style="color:#FFD56D">$*$$$$$$#$$##!*##!;!!~</span>                         
-                         <span style="color:#FFD56D">$*$$$$$$#$$$#**##*;!!-</span>                         
-                         <span style="color:#FFD56D">#*$$$$$$#$$$#**##*;!!~~</span>                        
-                         <span style="color:#FFD56D">##$$$$$$#$$$#**##*;!!:~</span>                        
-                         <span style="color:#FFD56D">##$$$$$$#$$$#*!##*;=!::</span>                        
-                         <span style="color:#FFD56D">##$$$$$$#$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">==!;:</span>                        
-                         <span style="color:#FFD56D">##$$$$$$#$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">=;!;:</span>                        
-                         <span style="color:#FFD56D">##$$$$$$#$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">;!;;</span>                        
-                         <span style="color:#FFD56D">*#$$$$$$#$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">;!;;</span>                        
-                         <span style="color:#FFD56D">*$$$$$$$#$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">;!=;</span>                        
-                         <span style="color:#FFD56D">*$$$$$$$$$</span><span style="color:#E58051">!!$$$$$$$</span><span style="color:#FFD56D">;!=;</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$#$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">;!=:</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$#$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">:!!:</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$#$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!!~</span>                        
-                          <span style="color:#FFD56D">$#$$$$$$#$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!!~</span>                        
-                           <span style="color:#FFD56D">#$$$$$$#</span><span style="color:#E58051">!~~~~~~~~~</span>                           
-                                   <span style="color:#E58051">!!$$$$$$--</span>                           
-                                   <span style="color:#E58051">!~~~~~~~~</span>                            
-                                   <span style="color:#E58051">~~~~~~~~</span>                             
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">!!</span>                                   
-                                   <span style="color:#E58051">!!</span>                                   
-                                   <span style="color:#E58051">!!</span>                                   
-                                   <span style="color:#E58051">!!</span>-                                  
-                                   <span style="color:#E58051">!!</span>~                                  
-                            <span style="color:#FFD56D">!!$$$$$$#*!###!;!</span>                           
-                         <span style="color:#FFD56D">#*$$$$$$$$$#*!###!;!=:~</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$#*!###!;!!~~</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$#*!###!;!!-~</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$##!###!;!!-:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$##!*##!;!!-:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$##!*##!;!!-:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$$$$##!*##!;!!-:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">#!;!!~:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$</span><span style="color:#E58051">!$$$$$$$</span><span style="color:#FFD56D">#!;!!~:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$</span><span style="color:#E58051">!$$$$$$$,</span><span style="color:#FFD56D">!;!!~:</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!;!!:;</span>                        
-                         <span style="color:#FFD56D">#*$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!;!!:;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!;!!:;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!;!!;;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">!;!!;;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">*;=!;;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$</span><span style="color:#E58051">!$$$$$$$$</span><span style="color:#FFD56D">*;=!;;</span>                        
-                           <span style="color:#FFD56D">$$$$$$</span><span style="color:#E58051">~~~~~~~~~</span><span style="color:#FFD56D">*;=</span>                           
-                                 <span style="color:#E58051">!$$$$$$$$</span>                              
-                                  <span style="color:#E58051">~~~~~~~,</span>                              
-                                  <span style="color:#E58051">~~~~~~~</span>                               
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">,,</span>                                  
-                                    <span style="color:#E58051">,,</span>                                  
-                                    <span style="color:#E58051">,,</span>                                  
-                                    <span style="color:#E58051">,,</span>                                  
-                                   !<span style="color:#E58051">=,</span>                                  
-                            <span style="color:#FFD56D">!$$$$$$$$**#$#=!!</span>                           
-                          <span style="color:#FFD56D">#$$$$$$$$$$**#$#=;*!-;</span>                        
-                         <span style="color:#FFD56D">*#$$$$$$$$$$**#$#=;*!-;</span>                        
-                         <span style="color:#FFD56D">#*$$#$$$$$$$**#$#=;*!-;</span>                        
-                         <span style="color:#FFD56D">#*$$#$$$$$$$**#$#=;*!-;</span>                        
-                         <span style="color:#FFD56D">#*$$#$$$$$$$**#$#=;*!~;</span>                        
-                         <span style="color:#FFD56D">#*$$#$$$$$$$**#$#=;*!~;</span>                        
-                         <span style="color:#FFD56D">#*$$#$$$$$$$**#$*=;*!~;</span>                        
-                         <span style="color:#FFD56D">#*$$$$</span><span style="color:#E58051">=$$$$$$,</span><span style="color:#FFD56D">#$*==*!~;</span>                        
-                         <span style="color:#FFD56D">##$$$$</span><span style="color:#E58051">=$$$$$$,</span><span style="color:#FFD56D">$$*==*!~:</span>                        
-                         <span style="color:#FFD56D">##$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!~:</span>                        
-                         <span style="color:#FFD56D">##$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!~:</span>                        
-                         <span style="color:#FFD56D">##$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!~:</span>                        
-                         <span style="color:#FFD56D">$#$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!~:</span>                        
-                         <span style="color:#FFD56D">$#$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!::</span>                        
-                         <span style="color:#FFD56D">$#$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!::</span>                        
-                         <span style="color:#FFD56D">$$$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!::</span>                        
-                         <span style="color:#FFD56D">$$$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">$$*==*!::</span>                        
-                            <span style="color:#FFD56D">$$$</span><span style="color:#E58051">::::::::</span><span style="color:#FFD56D">$$*==*!</span>                          
-                               <span style="color:#E58051">$$$$$$$,</span>                                 
-                               <span style="color:#E58051">::::::::</span>                                 
-                                <span style="color:#E58051">:::::::</span>                                 
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">,,</span>~                                 
-                                    <span style="color:#E58051">,,</span>~                                 
-                                    $<span style="color:#E58051">,</span>-                                 
-                                    $<span style="color:#E58051">,</span>,                                 
-                                    $<span style="color:#E58051">,</span>                                  
-                            <span style="color:#FFD56D">!#$$$$$$#**$##=!</span>                            
-                          <span style="color:#FFD56D">#$$#$$$$$$#**$##==*!~;</span>                        
-                          <span style="color:#FFD56D">#$$#$$$$$$#**$##==*!~;</span>                        
-                          <span style="color:#FFD56D">#$$#$$$$$$#**$##==*!-;</span>                        
-                          <span style="color:#FFD56D">*$$#$$$$$$#*#$#*==*!~;</span>                        
-                         <span style="color:#FFD56D">**$$$$$$$$$#*#$#*;!*=~;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$$$$#*#$#*;!*=~;</span>                        
-                         <span style="color:#FFD56D">##$$$$$$$$##*#$#*;!*=:;</span>                        
-                         <span style="color:#FFD56D">#$$$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">#$#*;!*=::</span>                        
-                         <span style="color:#FFD56D">#$$$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">#$#!;!*;;:</span>                        
-                         <span style="color:#FFD56D">#$$$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">###!;!*;;~</span>                        
-                         <span style="color:#FFD56D">#$$$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">###!;!*;;~</span>                        
-                         <span style="color:#FFD56D">#$$#</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">$##!;**;;-</span>                        
-                         <span style="color:#FFD56D">#$$#</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">*###!;**:;</span>                         
-                         <span style="color:#FFD56D">#$$</span><span style="color:#E58051">$$$$$$$$,</span><span style="color:#FFD56D">*$##=;**:;</span>                         
-                         <span style="color:#FFD56D">#$$</span><span style="color:#E58051">$$$$$$$$,</span><span style="color:#FFD56D">*$##==**:;</span>                         
-                         <span style="color:#FFD56D">*$$</span><span style="color:#E58051">$$$$$$$$,</span><span style="color:#FFD56D">*$##==**:;</span>                         
-                         <span style="color:#FFD56D">*$$</span><span style="color:#E58051">@@@@@@@@,</span><span style="color:#FFD56D">*$##==**:=</span>                         
-                            <span style="color:#E58051">::::::::,,</span><span style="color:#FFD56D">$##==**~</span>                          
-                            <span style="color:#E58051">--$$$$$,,,</span>                                  
-                             <span style="color:#E58051">::::::::,</span>                                  
-                              <span style="color:#E58051">:::::::,</span>                                  
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">,,,</span>                                 
-                                    <span style="color:#E58051">,,,</span>                                 
-                                     <span style="color:#E58051">,,</span>                                 
-                                    #<span style="color:#E58051">,</span>!                                 
-                                    #<span style="color:#E58051">,</span>=                                 
-                            <span style="color:#FFD56D">!#$$$$$$#*#$#*=</span>                             
-                          <span style="color:#FFD56D">#$$#$$$$$$#*#$#*==*!~=</span>                        
-                          <span style="color:#FFD56D">#$$#$$$$$##*#$#*=!*!~=</span>                        
-                          <span style="color:#FFD56D">#$$#$$$$$##*$$#*=!*=~=</span>                        
-                          <span style="color:#FFD56D">*$$$$$$$$##*$$#!=**=~=</span>                        
-                          <span style="color:#FFD56D">#$$$$$$$$##*$$#!=**=:;</span>                        
-                          <span style="color:#FFD56D">#$$$$$$$$##*$$#!=**=:;</span>                        
-                         <span style="color:#FFD56D">#$$#$$$$$$##*$##!=**=;:</span>                        
-                         <span style="color:#FFD56D">#$$</span><span style="color:#E58051">$$$$$$$,</span><span style="color:#FFD56D">**$##!=**;;:</span>                        
-                         <span style="color:#FFD56D">#$</span><span style="color:#E58051">$$$$$$$$,</span><span style="color:#FFD56D">**$##==**;;:</span>                        
-                         <span style="color:#FFD56D">#$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">*#$#*==**:=-</span>                        
-                         <span style="color:#FFD56D">#$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">*#$#*==*!~=</span>                         
-                         <span style="color:#FFD56D">#$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">*$$#*=!*!~=</span>                         
-                         <span style="color:#FFD56D">#</span><span style="color:#E58051">$$$$$$$$,</span><span style="color:#FFD56D">#*$$#!=!*=~=</span>                         
-                         <span style="color:#FFD56D">#</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">#*$$#!=**=~=</span>                         
-                        <span style="color:#FFD56D">*$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">#*$$#!=**=:=</span>                         
-                        <span style="color:#FFD56D">#$</span><span style="color:#E58051">$$$$$$$,,</span><span style="color:#FFD56D">#*$##!=**=:;</span>                         
-                        <span style="color:#FFD56D">#</span><span style="color:#E58051">@@@@@@@@@,</span><span style="color:#FFD56D">**$##!=**=;:</span>                         
-                         <span style="color:#E58051">::::::::,,,</span><span style="color:#FFD56D">*$##!=**;;</span>                          
-                          <span style="color:#E58051">:::-$$$,,,</span>                                    
-                           <span style="color:#E58051">::::::::,</span>                                    
-                             <span style="color:#E58051">::::::,</span>                                    
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">---</span>!                                
-                                    <span style="color:#E58051">---</span>;                                
-                                     <span style="color:#E58051">--</span>:                                
-                                     <span style="color:#E58051">--</span>                                 
-                                     #<span style="color:#E58051">-</span>                                 
-                            <span style="color:#FFD56D">$#$$$$$$#*$$#*!</span>                             
-                          <span style="color:#FFD56D">*$$#$$$$$$#*$$#*=!*!~=~</span>                       
-                          <span style="color:#FFD56D">#$$$$$$$$$#*$$#*=!*!~=-</span>                       
-                          <span style="color:#FFD56D">#$$$$$$$$$#*$##*=**!~=-</span>                       
-                          <span style="color:#FFD56D">#$$$$$$$$$*#$##!=**=:=</span>                        
-                          <span style="color:#FFD56D">#$#$$$$$$$*#$##==**=;;</span>                        
-                          <span style="color:#FFD56D">#$#$$$$$$#*$$#*=!**;;;</span>                        
-                         <span style="color:#FFD56D">*$$#$$$$$$#*$$#*=!*!:=;</span>                        
-                         <span style="color:#FFD56D">#</span><span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">#*$$#*=!*!~=:</span>                        
-                         <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">#*$$#*=**!~=-</span>                        
-                         <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$##$##!=**!~=-</span>                        
-                         <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$*#$##!=**=:=</span>                         
-                        <span style="color:#E58051">@@@@@@@@--</span><span style="color:#FFD56D">$*#$##==**=;=</span>                         
-                        <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$#*#$#*=!**;;;</span>                         
-                        <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$#*$$#*=!*!:=;</span>                         
-                       <span style="color:#E58051">@@@@@@@@--</span><span style="color:#FFD56D">$#*$$#*=!*!~=:</span>                         
-                       <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$#*$$#*=**!~=~</span>                         
-                       <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$##$##!=**!~=~</span>                         
-                      <span style="color:#E58051">:::::::::---</span><span style="color:#FFD56D">*#$##!=**=:=</span>                          
-                        <span style="color:#E58051">::::-@-----</span>                                     
-                          <span style="color:#E58051">::::::---</span>                                     
-                           <span style="color:#E58051">:::::::</span>                                      
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">----</span>                                
-                                    <span style="color:#E58051">----</span>                                
-                                     <span style="color:#E58051">---</span>                                
-                                     <span style="color:#E58051">--</span>!                                
-                                     $<span style="color:#E58051">-</span>=                                
-                            <span style="color:#FFD56D">$#$$$$$###$$$*!</span>                             
-                           <span style="color:#FFD56D">$$#$$$$$###$$$*=*#*~=:</span>                       
-                           <span style="color:#FFD56D">$$$$$$$$###$$#!=*#!~=:</span>                       
-                          <span style="color:#FFD56D">#$$$$$$$$##$$$#!=*#=:=-</span>                       
-                          <span style="color:#FFD56D">*$#$$$$$$##$$$#!!#*;:=~</span>                       
-                          <span style="color:#FFD56D">#$#$$$$$###$$$*=!#*;==~</span>                       
-                          <span style="color:#FFD56D">$$$$$$$$###$$$*=*#*:=;</span>                        
-                          <span style="color:#FFD56D">$$$$$$$$###$$#!=*#!~=:</span>                        
-                        <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$###$$#!=*#=~=~</span>                        
-                        <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$##$$$#!=**=:=~</span>                        
-                       <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$###$$$#=!#*;;=~</span>                        
-                       <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$###$$$*=*#*:==</span>                         
-                      <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$###$$#!=*#!~=;</span>                         
-                      <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$$###$$#!=*#!~=:</span>                         
-                     <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$##$$$#!=**=:=,</span>                         
-                     <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$###$$$#=!#*;;=~</span>                         
-                     <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$$###$$$*=*#*:==-</span>                         
-                    <span style="color:#E58051">@@@@@@@----</span><span style="color:#FFD56D">$###$$#!=*#*:=;</span>                          
-                    <span style="color:#E58051">::::::::----</span><span style="color:#FFD56D">###$$#!=*#!~=:</span>                          
-                      <span style="color:#E58051">:::::::----</span>                                       
-                        <span style="color:#E58051">:::::::--</span>                                       
-                           <span style="color:#E58051">:::::-</span>                                       
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">----</span>!                               
-                                    <span style="color:#E58051">----</span>!                               
-                                     <span style="color:#E58051">---</span>;                               
-                                      <span style="color:#E58051">--</span>                                
-                                      <span style="color:#E58051">--</span>                                
-                            <span style="color:#FFD56D">$#$$$$$##!$$#!!</span>                             
-                           <span style="color:#FFD56D">#$#$$$$$##$$$#!=*#!:=!</span>                       
-                           <span style="color:#FFD56D">$$$$$$$$##$$##!!##!~!;</span>                       
-                           <span style="color:#FFD56D">$$$$$$$###$$##!!#*;:!~</span>                       
-                          <span style="color:#FFD56D">*$#$$$$$###$$#*=*#*;;=~</span>                       
-                          <span style="color:#FFD56D">#$#$$$$$###$$#!=*#!:==:</span>                       
-                          <span style="color:#FFD56D">$$$$$$$$##$$##!!*#!:=;~</span>                       
-                       <span style="color:#E58051">@@</span> <span style="color:#FFD56D">$$$$$$$$##$$##!!#*=:!:</span>                        
-                      <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$$###$$#*!*#*;:=-</span>                        
-                      <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$$##$$$#!=*#*:==:</span>                        
-                     <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$##$$##!=*#!:=;~</span>                        
-                     <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$$$##$$##!!#*=:!:</span>                         
-                    <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$###$$#*!!#*;:!~</span>                         
-                    <span style="color:#E58051">@@@@@@@--</span><span style="color:#FFD56D">$$$###$$#!=*#*;;=~</span>                         
-                   <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$##$$##!=*#!:==~</span>                         
-                   <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$##$$##!!##=~!;-</span>                         
-                  <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$###$$##!!#*;:!~</span>                          
-                  <span style="color:#E58051">::@@@@@----</span><span style="color:#FFD56D">$$###$$#*=*#*;;=~</span>                          
-                  <span style="color:#E58051">@@:::::------</span><span style="color:#FFD56D">##$$$#!=*#!:==:</span>                          
-                    <span style="color:#E58051">::::::------</span>                                        
-                       <span style="color:#E58051">:::::----</span>                                        
-                           <span style="color:#E58051">::::</span>                                         
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">-----</span>                               
-                                    <span style="color:#E58051">-----</span>,                              
-                                     <span style="color:#E58051">----</span>                               
-                                      <span style="color:#E58051">--</span>!                               
-                                      $<span style="color:#E58051">-</span>~                               
-                            <span style="color:#FFD56D">$#$$$$$$#$$##!</span>                              
-                           <span style="color:#FFD56D">*$$$$$$$##$$##!!##!:!!</span>                       
-                           <span style="color:#FFD56D">$$$$$$$$##$$#*!!##!:!=:</span>                      
-                           <span style="color:#FFD56D">$#$$$$$##$$$#*!*#*=;!:~</span>                      
-                           <span style="color:#FFD56D">$#$$$$$##$$##*!*#!:=!-</span>                       
-                          <span style="color:#FFD56D">$$$$$$$$##$$##!!##!:!=:</span>                       
-                          <span style="color:#FFD56D">$#$$$$$$##$$#*!!##=:!=:</span>                       
-                     <span style="color:#E58051">@@@@</span> <span style="color:#FFD56D">$#$$$$$$#$$$#*!*#*;;!:-</span>                       
-                     <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$$$##$$##!!*#!:=!~</span>                        
-                    <span style="color:#E58051">@@@@@@----</span><span style="color:#FFD56D">$$$##$$#*!!##!:!=:</span>                        
-                   <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$##$$$#*!*##=;!;~</span>                        
-                   <span style="color:#E58051">@@@@@@----</span><span style="color:#FFD56D">$$$##$$##*!*#*;;!~</span>                         
-                  <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$$##$$##!!##!:==~</span>                         
-                  <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$$$$$##$$#*!!##!:!=:</span>                         
-                 <span style="color:#E58051">@@@@@@@@--</span><span style="color:#FFD56D">$$$$##$$$#*!*#*=;!:~</span>                         
-                 <span style="color:#E58051">@@@@@@---</span><span style="color:#FFD56D">$$$$$##$$##!!*#!:=!~</span>                          
-                <span style="color:#E58051">@@@@@@@---</span><span style="color:#FFD56D">$$$$$##$$##!!##!:!=:</span>                          
-               <span style="color:#E58051">:::::@@------</span><span style="color:#FFD56D">$$##$$$#*!!##=:!=:</span>                          
-                 <span style="color:#E58051">-@@::--------</span><span style="color:#FFD56D">##$$$#*!*#*;;!:~</span>                          
-                   <span style="color:#E58051">:::::-------</span>                                         
-                      <span style="color:#E58051">::::----</span>                                          
-                           <span style="color:#E58051">::</span>                                           
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">~~~~~</span>#                              
-                                    <span style="color:#E58051">~~~~~</span>*                              
-                                     <span style="color:#E58051">~~~~</span>;                              
-                                      <span style="color:#E58051">~~~</span>                               
-                                      #<span style="color:#E58051">~</span>#                               
-                            <span style="color:#FFD56D">$#$$$$$##$$$#!</span>                              
-                            <span style="color:#FFD56D">$$$$$$$##$$##!*##!:!</span>                        
-                           <span style="color:#FFD56D">#$$$$$$##$$$#*!*##=:!=:</span>                      
-                           <span style="color:#FFD56D">$#$$$$$##$$$#!!##*;;!;:</span>                      
-                           <span style="color:#FFD56D">$$$$$$$##$$##!*##!:=!-~</span>                      
-                          <span style="color:#FFD56D">#$$$$$$##$$$#*!*##=:!=:</span>                       
-                          <span style="color:#FFD56D">$#$$$$$##$$$#!!##*;;!;:</span>                       
-                    <span style="color:#E58051">@@@@@</span> <span style="color:#FFD56D">$$$$$$$##$$$#!!##*:=!~:</span>                       
-                   <span style="color:#E58051">@@@@@@~~~</span><span style="color:#FFD56D">$$$$##$$$##!*##=:!=~</span>                        
-                  <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$##$$$#!!##*;;!;:</span>                        
-                  <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$##$$##!!##*;=!~:</span>                        
-                 <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$##$$$$#!*##!:!=~</span>                         
-                <span style="color:#E58051">@@@@@@@~~~</span><span style="color:#FFD56D">$$$$$##$$$#*!##*;;!;:</span>                         
-                <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$##$$##!!##*;=!::</span>                         
-               <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$##$$$##!*##!:!=-</span>                          
-              <span style="color:#E58051">@@@@@@@~~~</span><span style="color:#FFD56D">#$$$$$##$$$#*!*#*=:!=:</span>                          
-             <span style="color:#E58051">@@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$$##$$##!!##*;=!::</span>                          
-             <span style="color:#E58051">::::::~~~~~~~</span><span style="color:#FFD56D">$$$$#$$$##!*##!:!=--</span>                          
-                <span style="color:#E58051">:@@~~~~~~~~~~</span><span style="color:#FFD56D">##$$$#*!*#*=:!=:</span>                           
-                  <span style="color:#E58051">::::~~~~~~~</span>                                           
-                     <span style="color:#E58051">::::~~~~</span>                                           
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">~~~~~~</span>:                             
-                                    <span style="color:#E58051">~~~~~~</span>~                             
-                                     <span style="color:#E58051">~~~~</span>#                              
-                                      <span style="color:#E58051">~~~</span>!                              
-                                       <span style="color:#E58051">~~</span>                               
-                            <span style="color:#FFD56D">$*$$$$$#$$$#!</span>                               
-                            <span style="color:#FFD56D">$$$$$$$#$$$##!*##=:!</span>                        
-                            <span style="color:#FFD56D">$$$$$$##$$$#*!###;;!=:</span>                      
-                           <span style="color:#FFD56D">$#$$$$$#$$$##!!##*:=!;:</span>                      
-                           <span style="color:#FFD56D">$$$$$$$#$$$#*!*##=:!!~:</span>                      
-                          <span style="color:#FFD56D">##$$$$$#$$$##*!###;;!=~,</span>                      
-                          <span style="color:#FFD56D">$#$$$$$#$$$##!*##!:=!:;</span>                       
-                  <span style="color:#E58051">@@@@@@@</span> <span style="color:#FFD56D">$$$$$$##$$$#*!*##=:!!-:</span>                       
-                 <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$#$$$##*!##*;;!;:</span>                        
-                 <span style="color:#E58051">@@@@@@~~~</span><span style="color:#FFD56D">#$$$$$#$$$##!*##!:!!:;</span>                        
-                <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$##$$$#*!*##=:!!,:</span>                        
-               <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">*$$$$$#$$$##!!##*;;!;:</span>                         
-               <span style="color:#E58051">@@@@@~~~~</span><span style="color:#FFD56D">$#$$$$$#$$$##!*##!:!!~;</span>                         
-              <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$$##$$$#*!###=;!=-~</span>                         
-             <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$#$$$$$#$$$##!*##*;=!;:</span>                          
-            <span style="color:#E58051">@@@@@@~~~~</span> <span style="color:#FFD56D">$$$$$$$#$$$#*!*##=:!!-:</span>                          
-           <span style="color:#E58051">::@@@@@~~~~~</span><span style="color:#FFD56D">#$$$$$##$$##*!###;;!=~-</span>                          
-           <span style="color:#E58051">@@::::~~~~~~~~</span><span style="color:#FFD56D">$$$$#$$$##!*##!:=!::</span>                           
-               <span style="color:#E58051">::~~~~~~~~~~</span>  <span style="color:#FFD56D">#$$$#*!*##=:!!-:</span>                           
-                  <span style="color:#E58051">:::~~~~~~~</span>                                            
-                     <span style="color:#E58051">::~~~~</span>                                             
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">~~~~~~</span>#                             
-                                    <span style="color:#E58051">~~~~~~</span>*                             
-                                      <span style="color:#E58051">~~~~</span>:                             
-                                       <span style="color:#E58051">~~~</span>                              
-                                       $<span style="color:#E58051">~</span>!                              
-                            <span style="color:#FFD56D">##$$$$$#$$$$!</span>-                              
-                            <span style="color:#FFD56D">$$$$$$#$$$$#*!###=;!</span>                        
-                            <span style="color:#FFD56D">$$$$$$#$$$##!*##*==!=~-</span>                     
-                           <span style="color:#FFD56D">$#$$$$$#$$$#*!###!;!*;:</span>                      
-                           <span style="color:#FFD56D">$$$$$$#$$$##**$##=;!!~;</span>                      
-                          <span style="color:#FFD56D">##$$$$$#$$$##!*##!;=*;~~</span><span style="color:#88A077">~</span>                     
-                          <span style="color:#FFD56D">$$$$$$#$$$$#*!###!;!!:;</span><span style="color:#88A077">~~</span>                     
-                 <span style="color:#E58051">@@@@@~~</span>  <span style="color:#FFD56D">$$$$$$#$$$##!*##*;=!=-:</span><span style="color:#88A077">~</span>                      
-                <span style="color:#E58051">@@@@@@~~~</span><span style="color:#FFD56D">$#$$$$$#$$$#*!###!;!!;:-</span>                       
-               <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">$$$$$$#$$$##**$##=;!!~;</span><span style="color:#88A077">~</span>                       
-              <span style="color:#E58051">@@@@@@~~~~</span><span style="color:#FFD56D">##$$$$$#$$$##!*##!;=*;~~</span>                        
-             <span style="color:#E58051">@@@@@@~~~~~</span><span style="color:#FFD56D">$$$$$$#$$$##*!###!;!!;;</span>                         
-             <span style="color:#E58051">@@@@@@~~~~</span> <span style="color:#FFD56D">$$$$$$#$$$##!*##*;=!=-:</span>                         
-            <span style="color:#E58051">@@@@@@~~~~</span> <span style="color:#FFD56D">$#$$$$$#$$$#*!###!;!!;:</span>                          
-           <span style="color:#E58051">@@@@@@~~~~</span>  <span style="color:#FFD56D">$$$$$$#$$$##**$#*=;!!-;</span>                          
-          <span style="color:#E58051">@@@@@@~~~~</span>  <span style="color:#FFD56D">##$$$$$#$$$##!*##!;=*;:~</span>                          
-          <span style="color:#E58051">:::@@~~~~~~~</span><span style="color:#FFD56D">$$$$$$#$$$$#*!###!;!!:;</span>                           
-           <span style="color:#E58051">@@::~~~~~~~~~</span><span style="color:#FFD56D">$$$$#$$$##!*##*;=!=-:</span>                           
-               <span style="color:#E58051">::~~~~~~~~~~</span>  <span style="color:#FFD56D">$$$#*!###!;!!;:</span>                            
-                  <span style="color:#E58051">::~~~~~~~</span>                                             
-                     <span style="color:#E58051">::~~~</span>                                              
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">~~~~~~~</span>;                            
-                                    <span style="color:#E58051">~~~~~~~</span>~                            
-                                      <span style="color:#E58051">~~~~</span>#                             
-                                       <span style="color:#E58051">~~~</span>=                             
-                                       *<span style="color:#E58051">~</span>#                              
-                             <span style="color:#FFD56D">$$$$$$$$$$!!</span>=                              
-                            <span style="color:#FFD56D">#$$$$$$$$$$#**$#*;!!</span>                        
-                            <span style="color:#FFD56D">$$$$$$$$$$##**##*;=*!~:</span>                     
-                           <span style="color:#FFD56D">*$$$$$$$$$$#**$##=;!*;::</span>                     
-                           <span style="color:#FFD56D">$$$$$$$$$$$#**$#*;=*!-;</span><span style="color:#88A077">~</span>                     
-                           <span style="color:#FFD56D">#$$$$$$$$$#**$##!;!*;::</span><span style="color:#88A077">~~</span>                    
-                          <span style="color:#FFD56D">$$$$$$$$$$$#**$#*;;*!~;</span><span style="color:#88A077">~~~</span>                    
-                <span style="color:#E58051">@@@@@~~</span>   <span style="color:#FFD56D">#$$$$$$$$$##*$##*;=*=~;</span><span style="color:#88A077">~~</span>                     
-               <span style="color:#E58051">@@@@@~~~~</span> <span style="color:#FFD56D">$$$$$$$$$$$#**$#*=;!!:;,</span><span style="color:#88A077">~</span>                      
-              <span style="color:#E58051">@@@@@~~~~</span>  <span style="color:#FFD56D">$$$$$$$$$$##*$##*;=*!-;</span><span style="color:#88A077">~~</span>                      
-             <span style="color:#E58051">@@@@@~~~~~</span> <span style="color:#FFD56D">#$$$$$$$$$$#**$##=;!*::~</span><span style="color:#88A077">~</span>                       
-            <span style="color:#E58051">@@@@@~~~~~</span>  <span style="color:#FFD56D">$$$$$$$$$$##**##*;=*!-;</span>                         
-           <span style="color:#E58051">@@@@@@~~~~</span>  <span style="color:#FFD56D">*#$$$$$$$$$#**$##!;!*;::</span>                         
-          <span style="color:#E58051">@@@@@@~~~~</span>   <span style="color:#FFD56D">$$$$$$$$$$$#**$#*;=*!-;</span>                          
-         <span style="color:#E58051">@@@@@@~~~~</span>    <span style="color:#FFD56D">*$$$$$$$$$#**$##!;!*;::</span>                          
-        <span style="color:#E58051">@@@@@@~~~~~</span>   <span style="color:#FFD56D">$$$$$$$$$$$#**$#*;=!!~;</span>                           
-        <span style="color:#E58051">:::::~~~~~~~~</span> <span style="color:#FFD56D">$$$$$$$$$$#**$##*;=*=~:</span>                           
-           <span style="color:#E58051">@@:~~~~~~~~~</span> <span style="color:#FFD56D">$$$$$$$$#**$#*=;!!:;,</span>                           
-              <span style="color:#E58051">::~~~~~~~~~</span>    <span style="color:#FFD56D">$$##*$##*;=*!-;</span>                            
-                 <span style="color:#E58051">::~~~~~~</span>                                               
-                     <span style="color:#E58051">:~~</span>                                                
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">:::::::</span>#                            
-                                    <span style="color:#E58051">:::::::</span>*                            
-                                      <span style="color:#E58051">:::::</span>;                            
-                                       <span style="color:#E58051">:::</span>#                             
-                                        <span style="color:#E58051">::</span>;                             
-                             <span style="color:#FFD56D">$$$$$$$$$$!</span>##                              
-                             <span style="color:#FFD56D">$$$$$$$$$##*#$#*;!</span>                         
-                            <span style="color:#FFD56D">$$$$$$$$$$#**$##!;!*=!;</span>                     
-                            <span style="color:#FFD56D">#$$$$$$$$##*#$##==*!;:;</span>                     
-                           <span style="color:#FFD56D">$$$$$$$$$$#**$##!;!*!~;</span><span style="color:#88A077">::</span>                    
-                           <span style="color:#FFD56D">#$$$$$$$$##*#$##==*!;:;</span><span style="color:#88A077">:::</span>                   
-                          <span style="color:#FFD56D">$$$$$$$$$$#**$##!;!*!~;,</span><span style="color:#88A077">:::</span>                   
-              <span style="color:#E58051">@@@@@:::</span>    <span style="color:#FFD56D">#$$$$$$$$$#**$##=;*!;:;</span><span style="color:#88A077">@::</span>                    
-             <span style="color:#E58051">@@@@@:::::</span>  <span style="color:#FFD56D">$$$$$$$$$$##*$##*;!*!~;-</span><span style="color:#88A077">:::</span>                    
-             <span style="color:#E58051">@@@@:::::</span>   <span style="color:#FFD56D">*$$$$$$$$##**$##=;**;:;</span><span style="color:#88A077">:::</span>                     
-           <span style="color:#E58051">@@@@@@::::</span>   <span style="color:#FFD56D">$$$$$$$$$$##*$##*;=*!~;,</span><span style="color:#88A077">::</span>                      
-          <span style="color:#E58051">@@@@@@::::</span>    <span style="color:#FFD56D">*$$$$$$$$$#**$##=;**;:;</span> <span style="color:#88A077">~</span>                       
-          <span style="color:#E58051">@@@@@::::</span>    <span style="color:#FFD56D">#$$$$$$$$$##*$##*;=*!~;-</span>                         
-         <span style="color:#E58051">@@@@@:::::</span>    <span style="color:#FFD56D">#$$$$$$$$$#**$##=;!*;~;</span>                          
-       <span style="color:#E58051">@@@@@@:::::</span>    <span style="color:#FFD56D">#$$$$$$$$$##*$##*;=*!~;~</span>                          
-       <span style="color:#E58051">:@@@@:::::</span>     <span style="color:#FFD56D">$$$$$$$$$$#**$##=;!*;~;</span>                           
-       <span style="color:#E58051">@::::::::::::</span>  <span style="color:#FFD56D">#$$$$$$$$##*###*;=*!~;-</span>                           
-           <span style="color:#E58051">::::::::::::</span> <span style="color:#FFD56D">$$$$$$$#**$##!;!*;~;</span>                            
-              <span style="color:#E58051">::::::::::</span>     <span style="color:#FFD56D">$##*###*;=*!~;~</span>                            
-                 <span style="color:#E58051">:::::::</span>                                                
-                     <span style="color:#E58051">::</span>                                                 
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">::::::::</span>;                           
-                                    <span style="color:#E58051">::::::::</span>:                           
-                                      <span style="color:#E58051">:::::</span>#                            
-                                       <span style="color:#E58051">::::</span>:                            
-                                        <span style="color:#E58051">::</span>#                             
-                             <span style="color:#FFD56D">#$$$$$$$$!!</span>##:                             
-                             <span style="color:#FFD56D">$$$$$$$$$##*$$#!;</span>                          
-                            <span style="color:#FFD56D">#$$$$$$$$##**$##!;**=~!</span>                     
-                            <span style="color:#FFD56D">$$$$$$$$$#**$$#*==**::;</span><span style="color:#88A077">:</span>                    
-                           <span style="color:#FFD56D">#$$$$$$$$##**$##!;**=-=-</span><span style="color:#88A077">::</span>                   
-                           <span style="color:#FFD56D">$$$$$$$$$#**$$#*==**::;</span><span style="color:#88A077">::::</span>                  
-              <span style="color:#E58051">@@</span>          <span style="color:#FFD56D">$$$$$$$$$##**$##!;**=-=,</span><span style="color:#88A077">::::</span>                  
-             <span style="color:#E58051">@@@@@:::</span>     <span style="color:#FFD56D">$$$$$$$$$#**$$#!==**:;;</span><span style="color:#88A077">@@::</span>                   
-            <span style="color:#E58051">@@@@@:::::</span>   <span style="color:#FFD56D">$$$$$$$$$##*#$##!=**=~=,</span><span style="color:#88A077">@:::</span>                   
-           <span style="color:#E58051">@@@@@:::::</span>    <span style="color:#FFD56D">$$$$$$$$$#**$$#!=!*!:;;</span><span style="color:#88A077">@:::</span>                    
-          <span style="color:#E58051">@@@@@:::::</span>    <span style="color:#FFD56D">$$$$$$$$$##**$##=;**=~=,</span><span style="color:#88A077">:::</span>                     
-         <span style="color:#E58051">@@@@@:::::</span>     <span style="color:#FFD56D">$$$$$$$$$#**$$#!;!*!:;:</span> <span style="color:#88A077">~~</span>                      
-        <span style="color:#E58051">@@@@@@::::</span>     <span style="color:#FFD56D">$$$$$$$$$##*$$##!=**;~=-</span>                         
-       <span style="color:#E58051">@@@@@@::::</span>      <span style="color:#FFD56D">$$$$$$$$$#**$$#!;!*!:;:</span>                          
-      <span style="color:#E58051">@@@@@@::::</span>      <span style="color:#FFD56D">$$$$$$$$$##*$$##==**;~=-</span>                          
-     <span style="color:#E58051">:::@:::::::</span>      <span style="color:#FFD56D">$$$$$$$$$#**$$#!;!*!:;~</span>                           
-        <span style="color:#E58051">:::::::::::</span>   <span style="color:#FFD56D">$$$$$$$$##*$$##==**;~;,</span>                           
-           <span style="color:#E58051">:::::::::::</span>  <span style="color:#FFD56D">$$$$$$#**$$#!;!*!~=~</span>                            
-              <span style="color:#E58051">:::::::::</span>      <span style="color:#FFD56D">##*$$#*==**;~;-</span>                            
-                 <span style="color:#E58051">:::::</span>                 <span style="color:#FFD56D">!</span>                                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">::::::::</span>#                           
-                                    <span style="color:#E58051">::::::::</span>#                           
-                                      <span style="color:#E58051">::::::</span>:                           
-                                       <span style="color:#E58051">::::</span>*                            
-                                         <span style="color:#E58051">::</span>~                            
-                              <span style="color:#FFD56D">$$$$$$$$!</span> $$!                             
-                             <span style="color:#FFD56D">$$#$$$$$$#*!$##!!</span>                          
-                             <span style="color:#FFD56D">$$$$$$$$$#*$$##==**=:!</span><span style="color:#88A077">@</span>                    
-                            <span style="color:#FFD56D">$$#$$$$$$#*#$##!=!*!::=,</span><span style="color:#88A077">:</span>                   
-                           <span style="color:#FFD56D">#$$$$$$$$$#*$$#*==**!~=:</span><span style="color:#88A077">:::</span>                  
-                           <span style="color:#FFD56D">$$#$$$$$$#*$$##!=**!:;;~</span><span style="color:#88A077">::::</span>                 
-             <span style="color:#E58051">@@@</span>          <span style="color:#FFD56D">#$$$$$$$$##*$$#*=!**=:=:</span><span style="color:#88A077">:::::</span>                 
-            <span style="color:#E58051">@@@@@:::</span>      <span style="color:#FFD56D">$$$$$$$$$#*#$##!=**!~=;,</span><span style="color:#88A077">@@:::</span>                 
-           <span style="color:#E58051">@@@@::::::</span>    <span style="color:#FFD56D">#$$$$$$$$##*$$#!=!**;:=~</span><span style="color:#88A077">@@:::</span>                  
-          <span style="color:#E58051">@@@@:::::</span>      <span style="color:#FFD56D">$$$$$$$$$#*$$#*==**!~=:</span><span style="color:#88A077">@@:::</span>                   
-         <span style="color:#E58051">@@@@:::::</span>      <span style="color:#FFD56D">#$$$$$$$$##*$$#!=!**::=~</span><span style="color:#88A077">~:::</span>                    
-        <span style="color:#E58051">@@@@:::::</span>       <span style="color:#FFD56D">$$$$$$$$$#*$$#*==**!~=:</span> <span style="color:#88A077">~~:</span>                     
-       <span style="color:#E58051">@@@@:::::</span>       <span style="color:#FFD56D">#$#$$$$$$#*#$##!=!*!:;=-</span>                         
-      <span style="color:#E58051">@@@@:::::</span>        <span style="color:#FFD56D">$$$$$$$$$#*$$#*==**=~=~</span>                          
-    <span style="color:#E58051">:@@@@:::::</span>        <span style="color:#FFD56D">#$#$$$$$$#*#$##!=**!~=:-</span>                          
-     <span style="color:#E58051">:::::::::::</span>      <span style="color:#FFD56D">$$$$$$$$##*$$#!=!**=~=-</span>                           
-       <span style="color:#E58051">@:::::::::::</span>   <span style="color:#FFD56D">$#$$$$$$#*$$##!=**!~=:</span>                            
-           <span style="color:#E58051">:::::::::::</span>  <span style="color:#FFD56D">$$$$$##*$$#!=!**;:=~</span>                            
-              <span style="color:#E58051">::::::::</span>      <span style="color:#FFD56D">$#*$$##==**!~=:</span>                             
-                 <span style="color:#E58051">::::</span>                <span style="color:#FFD56D">*!:</span>                                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">;;;;;;;;;</span>                           
-                                    <span style="color:#E58051">;;;;;;;;;</span>:                          
-                                      <span style="color:#E58051">;;;;;;</span>*                           
-                                       <span style="color:#E58051">;;;;</span>#-                           
-                                         <span style="color:#E58051">;;</span>=                            
-                              <span style="color:#FFD56D">$$$$$$$$!</span> $$*                             
-                             <span style="color:#FFD56D">#$#$$$$$$#*$$#*!</span>                           
-                             <span style="color:#FFD56D">$$$$$$$$##*$$#*=!#*;;</span><span style="color:#88A077">@@@</span>                   
-                            <span style="color:#FFD56D">$$#$$$$$$#*$$#*==*#*:;=!</span><span style="color:#88A077">@;</span>                  
-                            <span style="color:#FFD56D">$#$$$$$$###$$#!=!#*;~=:</span><span style="color:#88A077">;;;;</span>                 
-                           <span style="color:#FFD56D">$$$$$$$$$#*$$#*==**!~;;~</span><span style="color:#88A077">:;;;;</span>                
-            <span style="color:#E58051">@@@@</span>          <span style="color:#FFD56D">#$#$$$$$$##$$$#!=!#*::=~</span><span style="color:#88A077">:::;;;</span>                
-           <span style="color:#E58051">@@@@;;;;;</span>      <span style="color:#FFD56D">$$$$$$$$##*$$#*=!**=~=;~</span><span style="color:#88A077">@@@@;;</span>                
-          <span style="color:#E58051">@@@@;;;;;</span>      <span style="color:#FFD56D">$$#$$$$$$#*$$$#==*#!:;=-</span><span style="color:#88A077">@@@;;;</span>                 
-         <span style="color:#E58051">@@@@;;;;;</span>       <span style="color:#FFD56D">$$$$$$$$###$$#*=!#*;~=:</span><span style="color:#88A077">@@@;;;</span>                  
-        <span style="color:#E58051">@@@@@;;;;</span>       <span style="color:#FFD56D">$$$$$$$$$#*$$#*==**!~=;~</span><span style="color:#88A077">@@;;;</span>                   
-       <span style="color:#E58051">@@@@;;;;;</span>        <span style="color:#FFD56D">$#$$$$$$##$$$#!=!#*:;=~</span> <span style="color:#88A077">~~;;</span>                    
-     <span style="color:#E58051">@@@@@;;;;;</span>        <span style="color:#FFD56D">$$$$$$$$##*$$#*=!**=~=;~</span>                         
-    <span style="color:#E58051">@@@@;;;;;;</span>        <span style="color:#FFD56D">*$#$$$$$$#*$$$#==***~;;~</span>                          
-    <span style="color:#E58051">:@@;;;;;;</span>         <span style="color:#FFD56D">$$$$$$$$##*$$#*=!#*=~=:</span>                           
-     <span style="color:#E58051">:;;;;;;;;;;</span>     <span style="color:#FFD56D">#$#$$$$$$#*$$#*==**!~=;~</span>                           
-        <span style="color:#E58051">;;;;;;;;;;;</span>   <span style="color:#FFD56D">$$$$$$$##$$$#!=!#*;;=,</span>                            
-           <span style="color:#E58051">;;;;;;;;;;</span>   <span style="color:#FFD56D">$$$$##*$$#*=!**=~=;-</span>                            
-              <span style="color:#E58051">;;;;;;;</span>       <span style="color:#FFD56D">##$$$#!=*#!~;=~</span>                             
-                 <span style="color:#E58051">;;;</span>                <span style="color:#FFD56D">**;</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">;;;;;;;;;</span>*                          
-                                    <span style="color:#E58051">;;;;;;;;;</span>!                          
-                                      <span style="color:#E58051">;;;;;;</span>#                           
-                                        <span style="color:#E58051">;;;;</span>=                           
-                                         <span style="color:#E58051">;;</span>*                            
-                              <span style="color:#FFD56D">$$$$$$$!</span>   $#~                            
-                             <span style="color:#FFD56D">*$$$$$$$##!$$#*!</span>                           
-                             <span style="color:#FFD56D">$#$$$$$$##$$$#!=*!*:!</span><span style="color:#88A077">@@@@</span>                  
-                            <span style="color:#FFD56D">#$$$$$$$###$$#*=!##=~==~</span><span style="color:#88A077">@@;</span>                 
-                            <span style="color:#FFD56D">$#$$$$$$##$$##!!*#*::=:~</span><span style="color:#88A077">;;;;</span>                
-                           <span style="color:#FFD56D">$$$$$$$$##$$$#!=*#*=~==~</span><span style="color:#88A077">::;;;;</span>               
-           <span style="color:#E58051">@@@@;</span>          <span style="color:#FFD56D">#$$$$$$$###$$##=!##!:==-,</span><span style="color:#88A077">:::;;;;</span>              
-          <span style="color:#E58051">@@@@;;;;;</span>       <span style="color:#FFD56D">$#$$$$$$##$$$#!=*#*::=;~</span><span style="color:#88A077">@@@@;;;</span>               
-         <span style="color:#E58051">@@@@;;;;;</span>       <span style="color:#FFD56D">$$$$$$$$##$$$#*=!#*=~==~</span><span style="color:#88A077">@@@@;;;</span>                
-        <span style="color:#E58051">@@@@;;;;;</span>        <span style="color:#FFD56D">$#$$$$$###$$##!=*#!:;=~~</span><span style="color:#88A077">@@@;;;</span>                 
-       <span style="color:#E58051">@@@;;;;;;</span>        <span style="color:#FFD56D">$$$$$$$$##$$$#!=*#*;:=;~</span><span style="color:#88A077">-@@;;;</span>                  
-      <span style="color:#E58051">@@@;;;;;;</span>        <span style="color:#FFD56D">*$$$$$$$###$$#*=!##=~==-</span> <span style="color:#88A077">--@;;</span>                   
-    <span style="color:#E58051">@@@@;;;;;;</span>         <span style="color:#FFD56D">$$$$$$$$##$$##!!*#*:;=:-</span>                         
-   <span style="color:#E58051">@@@@;;;;;</span>          <span style="color:#FFD56D">$$$$$$$$##$$$#!=*#*;:=;~</span>                          
-   <span style="color:#E58051">::;;;;;;;;</span>         <span style="color:#FFD56D">$#$$$$$###$$##=!##!~==,</span>                           
-     <span style="color:#E58051">;;;;;;;;;;;</span>     <span style="color:#FFD56D">$$$$$$$$##$$$#!=*#*::=:~</span>                           
-        <span style="color:#E58051">;;;;;;;;;;</span>    <span style="color:#FFD56D">#$$$$$###$$#*=*#*=~==~</span>                            
-           <span style="color:#E58051">:;;;;;;;;</span>    <span style="color:#FFD56D">$$$$##$$##!!##!:==,</span>                             
-              <span style="color:#E58051">;;;;;;</span>        <span style="color:#FFD56D">#$$$#!=*#*;:=:~</span>                             
-                                    <span style="color:#FFD56D">#=~==</span>                               
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">;;;;;;;;;</span>#                          
-                                    <span style="color:#E58051">;;;;;;;;;</span>#-                         
-                                      <span style="color:#E58051">;;;;;;;</span>=                          
-                                        <span style="color:#E58051">;;;;</span>*                           
-                                         <span style="color:#E58051">;;;</span>:                           
-                              <span style="color:#FFD56D">$$$$$$$!</span>   $#=                            
-                              <span style="color:#FFD56D">$$$$$$$##$$$#!</span>                            
-                             <span style="color:#FFD56D">$#$$$$$$##$$##!!*#!:!</span><span style="color:#88A077">@@@@@</span>                 
-                            <span style="color:#FFD56D">$$$$$$$$##$$$#!=*#*=:==!</span><span style="color:#88A077">@@@;</span>                
-                            <span style="color:#FFD56D">$#$$$$$##$$$#*!!##!:;!::</span><span style="color:#88A077">;;;;;</span>               
-                           <span style="color:#FFD56D">$#$$$$$$##$$##!!***;:!=-</span><span style="color:#88A077">:::;;;;</span>              
-           <span style="color:#E58051">@@@;;</span>          <span style="color:#FFD56D">#$$$$$$$##$$$#!=*#*=:==--</span> <span style="color:#88A077">:::;;;;</span>             
-          <span style="color:#E58051">@@@;;;;;</span>        <span style="color:#FFD56D">$#$$$$$##$$$#*!!##!:;!::</span> <span style="color:#88A077">@@@@:;;;</span>             
-        <span style="color:#E58051">@@@;;;;;;</span>        <span style="color:#FFD56D">$$$$$$$###$$##!!*#*;;!;-</span> <span style="color:#88A077">@@@@;;;</span>               
-       <span style="color:#E58051">@@@;;;;;;</span>         <span style="color:#FFD56D">$$$$$$$##$$$#!!*#*;:==--</span><span style="color:#88A077">@@@@;;;</span>                
-      <span style="color:#E58051">@@@;;;;;;</span>         <span style="color:#FFD56D">$#$$$$$###$$#*!!##!:=!~:</span><span style="color:#88A077">@@@@;;;</span>                 
-     <span style="color:#E58051">@@@;;;;;;</span>         <span style="color:#FFD56D">$$$$$$$$##$$##!!##*;:!;~</span>  <span style="color:#88A077">--;;;</span>                  
-   <span style="color:#E58051">@@@@;;;;;</span>           <span style="color:#FFD56D">$$$$$$$##$$$#!=*#*=:==,~</span>                         
-  <span style="color:#E58051">::@;;;;;;</span>           <span style="color:#FFD56D">$#$$$$$###$$#*!!##!:;!~:</span>                          
-   <span style="color:#E58051">:;;;;;;;;;</span>        <span style="color:#FFD56D">#$$$$$$$##$$##!!***;;!;~</span>                           
-     <span style="color:#E58051">;;;;;;;;;;;</span>     <span style="color:#FFD56D">$#$$$$$##$$$#!=*#*;:==,-</span>                           
-         <span style="color:#E58051">;;;;;;;;;;</span>   <span style="color:#FFD56D">$$$$$###$$#*!!##!:;=~~</span>                            
-            <span style="color:#E58051">;;;;;;;;</span>    <span style="color:#FFD56D">$$$##$$##!!*#*;;!::</span>                             
-               <span style="color:#E58051">;;;;</span>         <span style="color:#FFD56D">$$$#!=*#*=:==,,</span>                             
-                                   <span style="color:#FFD56D">*!:;=~</span>                               
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">;;;;;;;;;;</span>*                         
-                                    <span style="color:#E58051">;;;;;;;;;;</span>=                         
-                                      <span style="color:#E58051">;;;;;;;</span>#                          
-                                        <span style="color:#E58051">;;;;</span>#:                          
-                                          <span style="color:#E58051">;;</span>=                           
-                              <span style="color:#FFD56D">$$$$$$$!</span>   $##                            
-                              <span style="color:#FFD56D">$$$$$$$#!$$#*!</span>                            
-                             <span style="color:#FFD56D">$#$$$$$##$$$#*!*##=!</span>  <span style="color:#88A077">@@@@</span>                 
-                            <span style="color:#FFD56D">$$$$$$$$##$$##!!##*=:!=!</span><span style="color:#88A077">@@@;</span>                
-                            <span style="color:#FFD56D">$$$$$$$##$$##!!*##!:;!;:</span><span style="color:#88A077">:;;;;</span>               
-           <span style="color:#E58051">@@</span>              <span style="color:#FFD56D">$#$$$$$##$$$#*!*##!:;!=~~</span><span style="color:#88A077">::;;;;;</span>             
-          <span style="color:#E58051">@@@;;;</span>          <span style="color:#FFD56D">#$$$$$$$##$$#*!!##*;:!=,:</span>  <span style="color:#88A077">::;;;;;</span>            
-         <span style="color:#E58051">@@@;;;;;</span>         <span style="color:#FFD56D">$$$$$$$##$$##!!*##=:!!~:</span>  <span style="color:#88A077">@@@@;;;;</span>            
-        <span style="color:#E58051">@@;;;;;;</span>         <span style="color:#FFD56D">$#$$$$$##$$$#*!*##!:;!;:</span>  <span style="color:#88A077">@@@@;;;;</span>             
-      <span style="color:#E58051">@@@;;;;;;</span>         <span style="color:#FFD56D">$$$$$$$$##$$#*!!##!;;!=-~</span> <span style="color:#88A077">@@@@;;;;</span>              
-     <span style="color:#E58051">@@@;;;;;;</span>          <span style="color:#FFD56D">$$$$$$$##$$#*!!*#*=:!=~:</span> <span style="color:#88A077">@@@;;;;</span>                
-    <span style="color:#E58051">@@@;;;;;;</span>          <span style="color:#FFD56D">$#$$$$$##$$$#*!*##!:=!::</span>  <span style="color:#88A077">-@@;;;</span>                 
-  <span style="color:#E58051">@@@;;;;;;</span>           <span style="color:#FFD56D">*$$$$$$$##$$#*!*##!:;!=~-</span>      <span style="color:#88A077">-</span>                  
-  <span style="color:#E58051">:@;;;;;;</span>            <span style="color:#FFD56D">$$$$$$$##$$##!!##*=:!=-~</span>                          
-   <span style="color:#E58051">;;;;;;;;;;</span>        <span style="color:#FFD56D">$#$$$$$##$$$#*!*##!:!!::</span>                           
-      <span style="color:#E58051">;;;;;;;;;;</span>     <span style="color:#FFD56D">$$$$$$$##$$#*!*##!:;!;:</span>                            
-         <span style="color:#E58051">;;;;;;;;;;</span>   <span style="color:#FFD56D">$$$$$##$$#*!!##*;:!=,~</span>                            
-            <span style="color:#E58051">;;;;;;;</span>     <span style="color:#FFD56D">$$##$$##!!*##=:!!~:</span>                             
-               <span style="color:#E58051">;;</span>           <span style="color:#FFD56D">$$#*!*##!:=!::</span>                              
-                                  <span style="color:#FFD56D">#!:;!=</span>                                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">==========</span>#                         
-                                    <span style="color:#E58051">==========</span>#                         
-                                      <span style="color:#E58051">=======</span>#~                         
-                                        <span style="color:#E58051">=====</span>;                          
-                                          <span style="color:#E58051">==</span>#                           
-                              <span style="color:#FFD56D">#$$$$$!</span>    ###~                           
-                              <span style="color:#FFD56D">$$$$$$$#$$$#!</span>;                            
-                             <span style="color:#FFD56D">$$$$$$$##$$$#*!!#*;</span>    <span style="color:#88A077">@@@</span>                 
-                            <span style="color:#FFD56D">#$$$$$$##$$$#*!*##*;;!=~</span><span style="color:#88A077">@@@@=</span>               
-                            <span style="color:#FFD56D">$$$$$$$#$$$#*!!##*;:!!::-</span><span style="color:#88A077">@@===</span>              
-           <span style="color:#E58051">@;</span>              <span style="color:#FFD56D">$$$$$$$#$$$$*!!##*=:=!=~:</span><span style="color:#88A077">:::====</span>             
-          <span style="color:#E58051">@@===;</span>          <span style="color:#FFD56D">##$$$$$##$$$#!!###!:;!=-:</span>   <span style="color:#88A077">::=====</span>           
-        <span style="color:#E58051">@@@======</span>         <span style="color:#FFD56D">$$$$$$##$$$#*!*##*;;!=~:</span>    <span style="color:#88A077">@@:====</span>           
-       <span style="color:#E58051">@@======</span>          <span style="color:#FFD56D">$$$$$$$#$$$#*!!##*;:!!::-</span>  <span style="color:#88A077">@@@@====</span>            
-      <span style="color:#E58051">@@======</span>          <span style="color:#FFD56D">##$$$$$##$$$#!!##*!:=!;-:</span>  <span style="color:#88A077">@@@@====</span>             
-    <span style="color:#E58051">@@@======</span>           <span style="color:#FFD56D">$$$$$$##$$$**!*##!;;!=,:</span>  <span style="color:#88A077">@@@====</span>               
-   <span style="color:#E58051">@@@=====</span>            <span style="color:#FFD56D">$$$$$$$#$$$#*!!##*;;!=-:</span>   <span style="color:#88A077">--====</span>                
-  <span style="color:#E58051">@@======</span>            <span style="color:#FFD56D">$#$$$$$##$$$*!!##*;:=!::</span>       <span style="color:#88A077">-=</span>                 
-  <span style="color:#E58051">:========</span>           <span style="color:#FFD56D">$$$$$$##$$$#!!*##!:=!;-:</span>                          
-   <span style="color:#E58051">==========</span>        <span style="color:#FFD56D">$$$$$$$#$$$#*!*##*;=!=,:</span>                           
-       <span style="color:#E58051">=========</span>     <span style="color:#FFD56D">#$$$$$#$$$#*!!##*;;!=-:</span>                            
-          <span style="color:#E58051">========</span>    <span style="color:#FFD56D">$$$$##$$$*!!##*=:=!::,</span>                            
-            <span style="color:#E58051">======</span>      <span style="color:#FFD56D">$##$$$#*!*##!:=!;~~</span>                             
-                            <span style="color:#FFD56D">$#*!!##*;;!=,:</span>                              
-                                  <span style="color:#FFD56D">*;:!=-</span>                                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">==========</span>#                         
-                                    <span style="color:#E58051">==========</span>*=                        
-                                      <span style="color:#E58051">========</span>!                         
-                                        <span style="color:#E58051">=====</span>!                          
-                                          <span style="color:#E58051">==</span>#,                          
-                               <span style="color:#FFD56D">$$!$$!</span>     $#=                           
-                              <span style="color:#FFD56D">$$$$$$$#$$#!</span>#*                            
-                             <span style="color:#FFD56D">$$$$$$$#$$$##!*##!!</span>     <span style="color:#88A077">@@</span>                 
-                             <span style="color:#FFD56D">#$$$$$#$$$$#*!###=:=!;~!</span><span style="color:#88A077">@@@@=</span>              
-                            <span style="color:#FFD56D">$$$$$$##$$$#*!###*;;!!::~</span><span style="color:#88A077">@@@===</span>             
-          <span style="color:#E58051">@@;;</span>             <span style="color:#FFD56D">$$$$$$$#$$$#*!*##!;;!!:-:</span> <span style="color:#88A077">::=====</span>            
-         <span style="color:#E58051">@@=====</span>          <span style="color:#FFD56D">$#$$$$$#$$$##!!###;:!!;-:</span>   <span style="color:#88A077">::=====</span>           
-        <span style="color:#E58051">@@======</span>          <span style="color:#FFD56D">#$$$$$##$$##*!###!:=!=-;</span>     <span style="color:#88A077">@::====</span>          
-       <span style="color:#E58051">@=======</span>          <span style="color:#FFD56D">$$$$$$##$$$#*!*##!;;!!~:,</span>   <span style="color:#88A077">@@@@====</span>           
-     <span style="color:#E58051">@@======</span>           <span style="color:#FFD56D">#$$$$$$#$$$#*!*##*;:!!::-</span>   <span style="color:#88A077">@@@@====</span>            
-    <span style="color:#E58051">@@======</span>            <span style="color:#FFD56D">*$$$$$#$$$##!*###=:!!:~:</span>   <span style="color:#88A077">@@@====</span>              
-  <span style="color:#E58051">@@=======</span>            <span style="color:#FFD56D">$$$$$$##$$$#*!###=:=!=-;</span>   <span style="color:#88A077">--@====</span>               
-  <span style="color:#E58051">@======</span>             <span style="color:#FFD56D">$$$$$$$#$$$#*!*##!;;!!-;</span>       <span style="color:#88A077">-==</span>                
-  <span style="color:#E58051">=========</span>           <span style="color:#FFD56D">#$$$$$#$$$#*!*##*;;!!~:-</span>                          
-     <span style="color:#E58051">=========</span>       <span style="color:#FFD56D">$$$$$$##$$#*!!###;:!!;:~</span>                           
-       <span style="color:#E58051">=========</span>     <span style="color:#FFD56D">$$$$$##$$$#*!###=:!!;-:</span>                            
-          <span style="color:#E58051">========</span>    <span style="color:#FFD56D">$$$$#$$$#*!###!:=!=-;</span>                             
-             <span style="color:#E58051">====</span>       <span style="color:#FFD56D">$#$$$#*!###*;;!!~;.</span>                             
-                            <span style="color:#FFD56D">##!*##*;:!!~:-</span>                              
-                                 <span style="color:#FFD56D">*=:!!:</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">===========</span>                         
-                                    <span style="color:#E58051">===========</span>*                        
-                                      <span style="color:#E58051">========</span>#                         
-                                        <span style="color:#E58051">=====</span>*-                         
-                                          <span style="color:#E58051">==</span>#;                          
-                               <span style="color:#FFD56D">$$$$!!</span>     $#!                           
-                              <span style="color:#FFD56D">$$$$$$#$!$#!</span>##                            
-                             <span style="color:#FFD56D">#$$$$$#$$$$#*!###!</span>                         
-                             <span style="color:#FFD56D">#$$$$$#$$$#*!*##!=!!!;!</span><span style="color:#88A077">@@@@@@</span>              
-                            <span style="color:#FFD56D">$$$$$$#$$$##!*###=;=!!~:~</span><span style="color:#88A077">@@@====</span>            
-          <span style="color:#E58051">$$;;</span>             <span style="color:#FFD56D">$$$$$$#$$$##*!##*!;=!!;:;</span>  <span style="color:#88A077">::=====</span>           
-         <span style="color:#E58051">$===;==</span>          <span style="color:#FFD56D">#$$$$$##$$$#*!*##!;=!!;~;</span>    <span style="color:#88A077">::=====</span>          
-       <span style="color:#E58051">$$======</span>           <span style="color:#FFD56D">#$$$$$#$$$#*!*##*;;!!;-;,</span>     <span style="color:#88A077">::=====</span>         
-      <span style="color:#E58051">$$======</span>           <span style="color:#FFD56D">$$$$$$#$$$#*!*##!=;=!=-;-</span>    <span style="color:#88A077">$$$$=====</span>         
-     <span style="color:#E58051">$======</span>            <span style="color:#FFD56D">$$$$$$#$$$##!*###=;=!=-;~</span>    <span style="color:#88A077">$$$$====</span>           
-   <span style="color:#E58051">$$======</span>             <span style="color:#FFD56D">$$$$$$#$$$**!###!;=!!:::</span>    <span style="color:#88A077">$$$=====</span>            
-  <span style="color:#E58051">@$======</span>             <span style="color:#FFD56D">$$$$$$#$$$#*!###*;;!!;~:</span>    <span style="color:#88A077">--$====</span>              
-  <span style="color:#E58051">=======</span>             <span style="color:#FFD56D">$$$$$$#$$$#*!*##!=;!!;-;</span>       <span style="color:#88A077">-===</span>               
-  <span style="color:#E58051">==========</span>         <span style="color:#FFD56D">#$$$$$#$$$##!*###=;=!;-;,</span>                          
-      <span style="color:#E58051">========</span>       <span style="color:#FFD56D">#$$$$#$$$$#!!###=;=!=~;~</span>                           
-        <span style="color:#E58051">=========</span>    <span style="color:#FFD56D">$$$$$#$$$#*!*##!;=!!~;:</span>                            
-           <span style="color:#E58051">======</span>     <span style="color:#FFD56D">$$$#$$$#*!*##*;;!!::;</span>                             
-              <span style="color:#E58051">==</span>        <span style="color:#FFD56D">#$$$##!*##*=;!!;-:</span>                              
-                           <span style="color:#FFD56D">$#**###=;=!;-;</span>                               
-                                 <span style="color:#FFD56D">=;=!=-</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">===========</span>#                        
-                                    <span style="color:#E58051">===========</span>*                        
-                                      <span style="color:#E58051">========</span>#;                        
-                                        <span style="color:#E58051">=====</span>#=                         
-                                          <span style="color:#E58051">==</span>#!                          
-                               <span style="color:#FFD56D">#$$$!!</span>     $#*                           
-                              <span style="color:#FFD56D">$$$$$$#$$#!!</span>$#.                           
-                             <span style="color:#FFD56D">#$$$$$#$$$##**$#!!</span>                         
-                             <span style="color:#FFD56D">$$$$$$$$$#***$##*;=!!~!</span> <span style="color:#88A077">$$$$$=</span>             
-                            <span style="color:#FFD56D">#$$$$$#$$$#**###!=;!*!-;:</span><span style="color:#88A077">$$$$===</span>            
-          <span style="color:#E58051">$==;;</span>            <span style="color:#FFD56D">$$$$$$#$$$#**#$#*=;!*!~;:</span>  <span style="color:#88A077">::=====</span>           
-        <span style="color:#E58051">$$=====</span>            <span style="color:#FFD56D">$$$$$#$$$#***$#*!;=*!~:;</span>     <span style="color:#88A077">:======</span>         
-       <span style="color:#E58051">$=======</span>           <span style="color:#FFD56D">$$$$$$$$$##**$##!;=*!;~;-</span>      <span style="color:#88A077">::=====</span>        
-      <span style="color:#E58051">$======</span>            <span style="color:#FFD56D">*$$$$$#$$$***$#**;;!*;~;,</span>      <span style="color:#88A077">$$$=====</span>        
-    <span style="color:#E58051">$$======</span>            <span style="color:#FFD56D">$$$$$$#$$$#**###*;;!*=-;-</span>     <span style="color:#88A077">$$$$====</span>          
-   <span style="color:#E58051">$======</span>              <span style="color:#FFD56D">$$$$$#$$$#***$#*=;!*!-;:</span>     <span style="color:#88A077">$$$=====</span>           
-  <span style="color:#E58051">$======</span>              <span style="color:#FFD56D">$$$$$#$$$##**$##=;=*!-;:</span>     <span style="color:#88A077">$$$====</span>             
-  <span style="color:#E58051">=======</span>             <span style="color:#FFD56D">$$$$$$$$$##*#$#*!;=*!::;</span>       <span style="color:#88A077">$====</span>              
-    <span style="color:#E58051">========</span>         <span style="color:#FFD56D">$$$$$$#$$$#**$##*;=*!:~;,</span>                          
-      <span style="color:#E58051">========</span>       <span style="color:#FFD56D">$$$$$#$$$#**###*;;!*;-;.</span>                           
-         <span style="color:#E58051">========</span>    <span style="color:#FFD56D">$$$$#$$$#**###*=;**=-;-</span>                            
-           <span style="color:#E58051">======</span>     <span style="color:#FFD56D">$$$$$$#***$#*=;!*=-;~</span>                             
-                        <span style="color:#FFD56D">#$$##**$##!;!*!-;:</span>                              
-                           <span style="color:#FFD56D">#**$##!;=*!~::</span>                               
-                                  <span style="color:#FFD56D">=*!;</span>                                  
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>$                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>#;                       
-                                      <span style="color:#E58051">!!!!!!!!</span>#;                        
-                                        <span style="color:#E58051">!!!!!</span>#*                         
-                                          <span style="color:#E58051">!!</span>##                          
-                               <span style="color:#FFD56D">#$$$!!</span>     $$#.                          
-                              <span style="color:#FFD56D">$$$$$$$$$$!</span>*$#:                           
-                              <span style="color:#FFD56D">$$$$$$$$$#*!$##!!</span>                         
-                             <span style="color:#FFD56D">$$#$$$$$$##*#$#*!;!*=!!</span>  <span style="color:#88A077">$$$$$</span>             
-           <span style="color:#E58051">;</span>                <span style="color:#FFD56D">#$$$$$$$$#**#$#*!;=**;-!~</span> <span style="color:#88A077">$$$$!!!</span>           
-          <span style="color:#E58051">$!;;;</span>            <span style="color:#FFD56D">#$$$$$$$$$#**$##!==*!=-;;-</span>  <span style="color:#88A077">~~!!!!!</span>          
-        <span style="color:#E58051">$!!!!!!</span>            <span style="color:#FFD56D">$$$$$$$$$#**$$**=;**=~;;-</span>    <span style="color:#88A077">~~!!!!!</span>         
-       <span style="color:#E58051">$!!!!!!</span>            <span style="color:#FFD56D">$$$$$$$$$#**#$#!=;!*!~:;-</span>       <span style="color:#88A077">~!!!!!!</span>       
-      <span style="color:#E58051">$!!!!!!</span>            <span style="color:#FFD56D">#$#$$$$$$##*#$#*=;!*!:~;-</span>       <span style="color:#88A077">$$$!!!!!</span>       
-    <span style="color:#E58051">$!!!!!!</span>             <span style="color:#FFD56D">#$$$$$$$$$#**$##!;!*!:~;-</span>      <span style="color:#88A077">$$$$!!!!</span>         
-  <span style="color:#E58051">$$!!!!!!</span>              <span style="color:#FFD56D">$$$$$$$$$#**$#*!;=*!:~;~</span>      <span style="color:#88A077">$$$!!!!!</span>          
-  <span style="color:#E58051">!!!!!!!::</span>            <span style="color:#FFD56D">$$$$$$$$$#**###!;=**=-;~</span>     <span style="color:#88A077">$$$$!!!!</span>            
-  <span style="color:#E58051">!!!!!!!!:::</span>         <span style="color:#FFD56D">#$#$$$$$$#**#$#*==*!=-;:.</span>      <span style="color:#88A077">$$!!!!</span>             
-     <span style="color:#E58051">!!!!!!!!::</span>      <span style="color:#FFD56D">$$$$$$$$$##*#$#*=;!*=-;;-</span>          <span style="color:#88A077">!</span>               
-       <span style="color:#E58051">!!!!!!!!::</span>    <span style="color:#FFD56D">$$$$$$$$##**$#*=;!*!~;;-</span>                           
-          <span style="color:#E58051">!!!!!!!</span>    <span style="color:#FFD56D">$$$$$$$$#**$#*!;!*!~:;-</span>                            
-            <span style="color:#E58051">!!!!</span>      <span style="color:#FFD56D">$$$$$$#**$#*!;!*!::;,</span>                             
-                        <span style="color:#FFD56D">$$$#**$#**;=*!;~;-</span>                              
-                           <span style="color:#FFD56D">**#$**;=*!;~;~</span>                               
-                                  <span style="color:#FFD56D">**;-;:</span>                                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>$                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>#!                       
-                                      <span style="color:#E58051">!!!!!!!!</span>#!                        
-                                        <span style="color:#E58051">!!!!!</span>##.                        
-                                          <span style="color:#E58051">!!!</span>!-                         
-                               <span style="color:#FFD56D">#$#$!!!</span>    #$#~                          
-                               <span style="color:#FFD56D">$#$$$$$$!!!</span>$#;                           
-                              <span style="color:#FFD56D">$$$$$$$$$#*#$#!!!</span>                         
-                             <span style="color:#FFD56D">$$$$$$$$$#**$$#*==**!!!</span>   <span style="color:#88A077">$$$$$</span>            
-           <span style="color:#E58051">;;</span>               <span style="color:#FFD56D">$$$$$$$$$#*#$$#*=;**!;!!-</span> <span style="color:#88A077">$$$$$!!</span>           
-         <span style="color:#E58051">$!!;;;</span>            <span style="color:#FFD56D">#$#$$$$$$#**#$#!=;!**:-=;~</span>  <span style="color:#88A077">~~!!!!!</span>          
-        <span style="color:#E58051">$!!!!!;</span>            <span style="color:#FFD56D">$$$$$$$$##*#$##=;!*!;-;;~</span>     <span style="color:#88A077">~!!!!!!</span>        
-       <span style="color:#E58051">!!!!!!!</span>            <span style="color:#FFD56D">$$$$$$$$$#*#$#*!;=**;~;;~</span>       <span style="color:#88A077">~~!!!!!</span>       
-     <span style="color:#E58051">$!!!!!!</span>             <span style="color:#FFD56D">$$$$$$$$$#**$##!;=**=~;;,</span>        <span style="color:#88A077">$$~!!!!!</span>      
-    <span style="color:#E58051">$!!!!!!</span>             <span style="color:#FFD56D">#$#$$$$$$#**$$#*;=**=~:;,</span>       <span style="color:#88A077">$$$$!!!!!</span>       
-  <span style="color:#E58051">$!!!!!!</span>               <span style="color:#FFD56D">$#$$$$$$#*#$$#*=;**=::;,</span>       <span style="color:#88A077">$$$$!!!!</span>         
-  <span style="color:#E58051">!!!!!!!::</span>            <span style="color:#FFD56D">$$$$$$$$##*$$#*=;!*!::=~</span>      <span style="color:#88A077">$$$$!!!!!</span>          
-   <span style="color:#E58051">!!!!!!!!:::</span>        <span style="color:#FFD56D">$$$$$$$$##*#$#*=;!**::=~</span>       <span style="color:#88A077">$$!!!!!</span>            
-      <span style="color:#E58051">!!!!!!!:::</span>     <span style="color:#FFD56D">#$$$$$$$$#*#$##=;!**:~=:,</span>          <span style="color:#88A077">!!</span>              
-        <span style="color:#E58051">!!!!!!!!:</span>    <span style="color:#FFD56D">$#$$$$$$**#$##!;=**;~=:-</span>                           
-           <span style="color:#E58051">!!!!!!</span>    <span style="color:#FFD56D">$$$$$$$#**$##!;=**=~=;~</span>                            
-             <span style="color:#E58051">!!</span>       <span style="color:#FFD56D">$$$$$##*$##!;=**=~;:-</span>                             
-                        <span style="color:#FFD56D">$$##*$$#*==**=~;;~</span>                              
-                           <span style="color:#FFD56D">*$$#*=;**=~;;-</span>                               
-                                 <span style="color:#FFD56D">**=~:;</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>$                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>##                       
-                                      <span style="color:#E58051">!!!!!!!!</span>#*.                       
-                                        <span style="color:#E58051">!!!!!</span>$#~                        
-                                          <span style="color:#E58051">!!!</span>*:                         
-                               <span style="color:#FFD56D">#$$!!!!</span>     $#:                          
-                               <span style="color:#FFD56D">$#$$$$$$!!!</span>$#!                           
-                              <span style="color:#FFD56D">$$$$$$$$#*!!#!!$!</span>                         
-                             <span style="color:#FFD56D">$$$$$$$$#**#$##!!**!!!!</span>    <span style="color:#88A077">$$$$</span>            
-           <span style="color:#E58051">===</span>              <span style="color:#FFD56D">$$$$$$$$#**#$##!=!**!~:=,</span>  <span style="color:#88A077">$$$$$!</span>           
-         <span style="color:#E58051">$!!===</span>            <span style="color:#FFD56D">*$#$$$$$$**#$##!==**=::=:~</span>    <span style="color:#88A077">!!!!!!</span>         
-        <span style="color:#E58051">!!!!!!=</span>            <span style="color:#FFD56D">$#$$$$$$**#$##!==**!:~=;~</span>      <span style="color:#88A077">!!!!!!</span>        
-       <span style="color:#E58051">!!!!!!</span>             <span style="color:#FFD56D">$#$$$$$$#**$$#*==**=;~=;-</span>         <span style="color:#88A077">!!!!!</span>       
-     <span style="color:#E58051">$!!!!!!</span>             <span style="color:#FFD56D">$$$$$$$$#**$$#*!=***;~=;-</span>         <span style="color:#88A077">$$!!!!!!</span>     
-    <span style="color:#E58051">!!!!!!</span>              <span style="color:#FFD56D">$$$$$$$$#**#$#*!=!**=~=;.</span>        <span style="color:#88A077">$$$$!!!!!</span>      
-  <span style="color:#E58051">$!!!!!!:</span>             <span style="color:#FFD56D">#$#$$$$$#**#$##!=**!=~==,</span>       <span style="color:#88A077">$$$$!!!!!</span>        
-  <span style="color:#E58051">!!!!!!!:::</span>           <span style="color:#FFD56D">$#$$$$$#**#$##!=!**=~==,,</span>      <span style="color:#88A077">$$$!!!!!!</span>         
-    <span style="color:#E58051">!!!!!!!!:::</span>       <span style="color:#FFD56D">$$$$$$$$**#$#*!=!**=~;=--</span>       <span style="color:#88A077">$$$!!!!</span>           
-       <span style="color:#E58051">!!!!!!!:::</span>    <span style="color:#FFD56D">$$$$$$$$#**$##!==**=~:=-.</span>         <span style="color:#88A077">!!!!</span>             
-         <span style="color:#E58051">!!!!!!!:</span>    <span style="color:#FFD56D">$$$$$$$#**$##*==**=~:=~-</span>                           
-           <span style="color:#E58051">!!!!!!</span>    <span style="color:#FFD56D">#$$$$$#**$$#*==**!::=:-</span>                            
-                      <span style="color:#FFD56D">$$$$#**#$#*!=**!::=:~</span>                             
-                        <span style="color:#FFD56D">$$**#$##!=**!;:=:~</span>                              
-                           <span style="color:#FFD56D">#$##!=!*=;~=:~</span>                               
-                                 <span style="color:#FFD56D">**;~=:</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">!!!!!!!!!!!!!</span>                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>$#.                      
-                                      <span style="color:#E58051">!!!!!!!!</span>$*~                       
-                                        <span style="color:#E58051">!!!!!!</span>#;                        
-                                          <span style="color:#E58051">!!!</span>#=                         
-                               <span style="color:#FFD56D">#$$!!!!!</span>    $#;                          
-                               <span style="color:#FFD56D">$$$$$$$!!!!</span>$#*                           
-                              <span style="color:#FFD56D">$#$$$$$$#!$$!!!$!!</span>                        
-                             <span style="color:#FFD56D">$#$$$$$##*#$$**=!!!!!!!</span>     <span style="color:#88A077">$$$</span>            
-           <span style="color:#E58051">====</span>             <span style="color:#FFD56D">$$$$$$$$###$$#*==!**=!=;!,</span> <span style="color:#88A077">$$$$$$!</span>          
-          <span style="color:#E58051">!!===</span>            <span style="color:#FFD56D">#$$$$$$$#*#$$#*==**!=~;=;~</span>    <span style="color:#88A077">!!!!!!</span>         
-        <span style="color:#E58051">!!!!!!</span>             <span style="color:#FFD56D">$$$$$$$###$$#*!=!**=:;=:~</span>       <span style="color:#88A077">!!!!!</span>        
-       <span style="color:#E58051">!!!!!!</span>             <span style="color:#FFD56D">$#$$$$$##*$$#*!=!*!!:;=:~</span>         <span style="color:#88A077">!!!!!!</span>      
-     <span style="color:#E58051">!!!!!!!</span>             <span style="color:#FFD56D">$#$$$$$##*$$#*!=!**!::=;~</span>          <span style="color:#88A077">$$!!!!!</span>     
-   <span style="color:#E58051">$!!!!!!</span>              <span style="color:#FFD56D">$$$$$$$##*$$$**==**!::=;~</span>         <span style="color:#88A077">$$$$$!!!!</span>     
-  <span style="color:#E58051">!!!!!!!::</span>            <span style="color:#FFD56D">#$$$$$$$#*#$$**==**!::=;,</span>         <span style="color:#88A077">$$$$$!!!!</span>      
-  <span style="color:#E58051">!!!!!!!!:::</span>          <span style="color:#FFD56D">$$$$$$$###$$**==**!;:=;,</span>        <span style="color:#88A077">$$$!!!!!!</span>        
-     <span style="color:#E58051">!!!!!!!!::</span>       <span style="color:#FFD56D">$#$$$$$###$$**==**!;~=;,.</span>       <span style="color:#88A077">$$!!!!!!</span>          
-        <span style="color:#E58051">!!!!!!!::</span>    <span style="color:#FFD56D">$#$$$$$##*$$#*==**!;~=;.,</span>         <span style="color:#88A077">$!!!!</span>            
-          <span style="color:#E58051">!!!!!!:</span>    <span style="color:#FFD56D">$$$$$$##*$$#*==**!;~=;.-</span>                           
-            <span style="color:#E58051">!!!!</span>     <span style="color:#FFD56D">$$$$$##*$$#*!=**!;~=;,,</span>                            
-                      <span style="color:#FFD56D">$$$$#*$$#*!=!*!=~;=,-</span>                             
-                        <span style="color:#FFD56D">$###$#*!=!*!=~==--</span>                              
-                           <span style="color:#FFD56D">$$**=!**=~;=,-</span>                               
-                                 <span style="color:#FFD56D">*=~;=-</span>                                 
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">!!!!!!!!!!!!!</span>                        
-                                    <span style="color:#E58051">!!!!!!!!!!!</span>$*:                      
-                                      <span style="color:#E58051">!!!!!!!!!</span>*;                       
-                                        <span style="color:#E58051">!!!!!!</span>*=                        
-                                          <span style="color:#E58051">!!!</span>*=                         
-                               <span style="color:#FFD56D">$$$!!!!!</span>    $*=                          
-                              <span style="color:#FFD56D">*$$$$$$!!!!!</span>$#*                           
-                              <span style="color:#FFD56D">$$$$$$$#*!$$!!</span>.<span style="color:#FFD56D">!!!</span>                        
-                             <span style="color:#FFD56D">$#$$$$$#*#$$#*!!!!!!!!!</span>     <span style="color:#88A077">$$$</span>            
-           <span style="color:#E58051">!===</span>             <span style="color:#FFD56D">$#$$$$$#*#$$#*!=!##!::!;~,</span>  <span style="color:#88A077">$$$$$!</span>          
-         <span style="color:#E58051">$!!====</span>           <span style="color:#FFD56D">$#$$$$$#*##$#*!=!***:~==~~</span>    <span style="color:#88A077">$!!!!!</span>         
-        <span style="color:#E58051">!!!!!!</span>             <span style="color:#FFD56D">$$$$$$##*#$$**==##!;~==:~.</span>      <span style="color:#88A077">!!!!!!</span>       
-       <span style="color:#E58051">!!!!!!</span>             <span style="color:#FFD56D">$$$$$$$#*#$$**==***;~==:~</span>         <span style="color:#88A077">!!!!!!</span>      
-     <span style="color:#E58051">!!!!!!</span>              <span style="color:#FFD56D">$#$$$$$#*#$$*!!!*#!=~==~~</span>           <span style="color:#88A077">$!!!!!!</span>    
-    <span style="color:#E58051">!!!!!!</span>              <span style="color:#FFD56D">$#$$$$$#*#$$**!=*#*;~;=:~.</span>         <span style="color:#88A077">$$$$!!!!!</span>    
-   <span style="color:#E58051">!!!!!!:::</span>           <span style="color:#FFD56D">##$$$$$#*#$$#*!=***;~;=:~.</span>         <span style="color:#88A077">$$$$$!!!!</span>     
-    <span style="color:#E58051">!!!!!:!:::</span>         <span style="color:#FFD56D">$$$$$$#*#$$#*!=*#*=~;=:~,</span>        <span style="color:#88A077">$$$!!!!!!</span>       
-      <span style="color:#E58051">!!!!!!!:::</span>      <span style="color:#FFD56D">$$$$$$#**$$#*!=*#!=~;=:~</span>         <span style="color:#88A077">$$!!!!!!</span>         
-        <span style="color:#E58051">!!!!!!!::</span>    <span style="color:#FFD56D">$$$$$$$#*$$#*!=!#*=~;=;~</span>          <span style="color:#88A077">$$!!!!</span>           
-           <span style="color:#E58051">!!!!!:</span>    <span style="color:#FFD56D">#$$$$$#*#$#*!=!#*!~;=;~.</span>            <span style="color:#88A077">!!</span>             
-             <span style="color:#E58051">!!</span>      <span style="color:#FFD56D">$$$$$#*#$$**=!#*!::=:~</span>                             
-                      <span style="color:#FFD56D">$$$#*#$$**==#*!::=:-,</span>                             
-                        <span style="color:#FFD56D">#*#$$**==#*!:;=;~.</span>                              
-                           <span style="color:#FFD56D">$**!***!::=;-,</span>                               
-                                <span style="color:#FFD56D">**::=;</span>                                  
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*************</span>                        
-                                    <span style="color:#E58051">***********</span>$*;                      
-                                      <span style="color:#E58051">*********</span>*=                       
-                                        <span style="color:#E58051">******</span>*!                        
-                                          <span style="color:#E58051">***</span>*!                         
-                               <span style="color:#FFD56D">##!!!!!!!</span>   $*!                          
-                              <span style="color:#FFD56D">#$$$$$$!!!!!</span>$#*,                          
-                              <span style="color:#FFD56D">$$$$$$$#!$!!!</span>=,<span style="color:#FFD56D">!!!</span>                        
-                             <span style="color:#FFD56D">$$$$$$$##$$$#!!*!!!$!!!</span>      <span style="color:#88A077">$$</span>            
-           <span style="color:#E58051">*====</span>            <span style="color:#FFD56D">$$$$$$$###$##!=!##*;!==!!</span>   <span style="color:#88A077">$$$$**</span>          
-         <span style="color:#E58051">****===</span>           <span style="color:#FFD56D">$#$$$$$###$$##==*#*;:;==~~,</span>   <span style="color:#88A077">$$****;</span>        
-        <span style="color:#E58051">******</span>             <span style="color:#FFD56D">$$$$$$###$$#*!=*#*=::==~~</span>       <span style="color:#88A077">******</span>       
-       <span style="color:#E58051">******</span>             <span style="color:#FFD56D">$$$$$$###$$##!=*##=:;==-:</span>         <span style="color:#88A077">******</span>      
-     <span style="color:#E58051">******</span>              <span style="color:#FFD56D">$$$$$$$##$$#*!!*#*!:;=;~:</span>            <span style="color:#88A077">*****;</span>    
-   <span style="color:#E58051">$******;</span>             <span style="color:#FFD56D">$$$$$$$##$$##!=*#*!;:==~:</span>           <span style="color:#88A077">###******</span>   
-   <span style="color:#E58051">*******;;;</span>          <span style="color:#FFD56D">##$$$$$##$$##!=*##=;:==~:</span>           <span style="color:#88A077">###*#****</span>    
-     <span style="color:#E58051">*******;;;</span>       <span style="color:#FFD56D">##$$$$$###$##!=!##!;:==~:</span>          <span style="color:#88A077">###******</span>      
-        <span style="color:#E58051">******;;;</span>     <span style="color:#FFD56D">$$$$$$###$$#*=!##*;:==~:</span>         <span style="color:#88A077">####*****</span>        
-          <span style="color:#E58051">******;;</span>   <span style="color:#FFD56D">$$$$$$###$$#*=!##*;:==~:,</span>         <span style="color:#88A077">#*#****</span>          
-            <span style="color:#E58051">*****</span>    <span style="color:#FFD56D">$$$$$###$$##=!##*;:==~~</span>             <span style="color:#88A077">***</span>            
-                     <span style="color:#FFD56D">$$$$$##$$#*=!##*;:==~:</span>                             
-                      <span style="color:#FFD56D">$$$##$$#*!!##*;:==~~</span>                              
-                        <span style="color:#FFD56D">##$$#!!=*#=;:==~:</span>                               
-                           <span style="color:#FFD56D">##==#**;:==~~</span>                                
-                                <span style="color:#FFD56D">*;:==~</span>                                  
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">**************</span>                       
-                                    <span style="color:#E58051">************</span>*;                      
-                                      <span style="color:#E58051">*********</span>*!                       
-                                        <span style="color:#E58051">******</span>**                        
-                                          <span style="color:#E58051">***</span>*;                         
-                               <span style="color:#FFD56D">$$*******</span>   $**                          
-                              <span style="color:#FFD56D">##$$$$**:***</span>$#*-                          
-                              <span style="color:#FFD56D">$$$$$$#*$$**</span>#*-<span style="color:#FFD56D">****</span>                       
-             <span style="color:#E58051">=</span>               <span style="color:#FFD56D">$$$$$$###$$#*!!***$$***</span>                    
-           <span style="color:#E58051">*====</span>            <span style="color:#FFD56D">$$$$$$###$$#!!!!#*!:;****,</span>   <span style="color:#88A077">$$$$*</span>          
-          <span style="color:#E58051">****==</span>           <span style="color:#FFD56D">$$$$$$$##$$#*!!*#*!=:;!;-:</span>    <span style="color:#88A077">$$$***;</span>        
-        <span style="color:#E58051">******</span>            <span style="color:#FFD56D">**$$$$$##$$#*!!!#**;:=!;,:-</span>      <span style="color:#88A077">******</span>       
-       <span style="color:#E58051">******</span>             <span style="color:#FFD56D">#$$$$$##$$#*!!*#*!=:;!;-:,</span>        <span style="color:#88A077">******</span>      
-     <span style="color:#E58051">******</span>              <span style="color:#FFD56D">$$$$$$###$#**!!#**=:;=;-:.</span>           <span style="color:#88A077">******</span>    
-    <span style="color:#E58051">******;;</span>            <span style="color:#FFD56D">$$$$$$###$##*!!#*==:;!;,:.</span>           <span style="color:#88A077">##*******</span>  
-    <span style="color:#E58051">*******;;;</span>         <span style="color:#FFD56D">$$$$$$###$$#!!*#*!=:=!;,:.</span>           <span style="color:#88A077">###*#****</span>   
-       <span style="color:#E58051">******;;;</span>      <span style="color:#FFD56D">*#$$$$###$$#!!!#**=:=!;,:</span>           <span style="color:#88A077">###******</span>     
-         <span style="color:#E58051">******;;;</span>    <span style="color:#FFD56D">#$$$$$##$$#*!!#**=:;!;,:</span>          <span style="color:#88A077">###******</span>       
-           <span style="color:#E58051">******;</span>   <span style="color:#FFD56D">$$$$$$##$$#*!!#**=:=!;,:</span>          <span style="color:#88A077">##*#****</span>         
-            <span style="color:#E58051">*****</span>    <span style="color:#FFD56D">$$$$$##$$#*!!#**=:;!;,:</span>            <span style="color:#88A077">*****</span>           
-                     <span style="color:#FFD56D">$$$$##$$#*!!##*=:;!;-:</span>                             
-                      <span style="color:#FFD56D">$$###$#*!!*#!=:;!;,:</span>                              
-                        <span style="color:#FFD56D">##$#*!!##*=:=!;,:</span>                               
-                           <span style="color:#FFD56D">*!!!#*=:;=;,:</span>                                
-                                <span style="color:#FFD56D">=:=!;-</span>                                  
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">**************</span>                       
-                                    <span style="color:#E58051">************</span>#=                      
-                                      <span style="color:#E58051">*********</span>#!                       
-                                        <span style="color:#E58051">******</span>#*                        
-                                          <span style="color:#E58051">***</span>#!                         
-                               <span style="color:#FFD56D">#$********</span>  $##                          
-                              <span style="color:#FFD56D">#$$$$$**:***</span>$#!-                          
-                              <span style="color:#FFD56D">#$$$$###$***</span>##-<span style="color:#FFD56D">****</span>                       
-             <span style="color:#E58051">==</span>              <span style="color:#FFD56D">$$$$$###$$#*!*****$$***</span>                    
-           <span style="color:#E58051">**====</span>           <span style="color:#FFD56D">$$$$$$##$$$**!!#**;*=*****</span>   <span style="color:#88A077">$$$$*</span>          
-          <span style="color:#E58051">*****=</span>           <span style="color:#FFD56D">#$$$$$###$$*!!*#**!:;!!:**,</span>   <span style="color:#88A077">$$$***;</span>        
-        <span style="color:#E58051">******</span>            <span style="color:#FFD56D">#$$$$$###$$**!!##*=;;!!;,:.</span>      <span style="color:#88A077">******</span>       
-       <span style="color:#E58051">******</span>             <span style="color:#FFD56D">#$$$$###$$#!!*#**!:;!!:-:</span>         <span style="color:#88A077">******</span>      
-     <span style="color:#E58051">******</span>              <span style="color:#FFD56D">#$$$$###$$#*!!#**=;;!!:-:</span>            <span style="color:#88A077">******</span>    
-    <span style="color:#E58051">******;;;</span>           <span style="color:#FFD56D">$$$$$$##$$#*!!##!!;;!!;-:</span>              <span style="color:#88A077">******</span>   
-      <span style="color:#E58051">******;;;</span>        <span style="color:#FFD56D">#$$$$$##$$#*!!##*!;;!=;-:</span>             <span style="color:#88A077">###******</span>  
-        <span style="color:#E58051">******;;;</span>      <span style="color:#FFD56D">$$$$$##$$#***##*!;;!!;-:</span>           <span style="color:#88A077">####******</span>    
-         <span style="color:#E58051">******;;;</span>    <span style="color:#FFD56D">#$$$$##$$#**!*#*!;;!=;-:</span>          <span style="color:#88A077">###*******</span>      
-            <span style="color:#E58051">*****;</span>   <span style="color:#FFD56D">$$$$$###$#**!*#*!:;!=;-:</span>           <span style="color:#88A077">##******</span>        
-              <span style="color:#E58051">**</span>     <span style="color:#FFD56D">$$$$###$$*!!*#*!;;!!;-:</span>            <span style="color:#88A077">#*****</span>          
-                     <span style="color:#FFD56D">$$$###$$**!*#*!;;!!:~:</span>               <span style="color:#88A077">**</span>            
-                      <span style="color:#FFD56D">$$##$$**!*#*!;;!!:-:</span>                              
-                        <span style="color:#FFD56D">#$$#*!*#*!;;!!:~:</span>                               
-                           <span style="color:#FFD56D">*!!#*!;:!!:~:</span>                                
-                                  <span style="color:#FFD56D">!!:</span>                                   
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">**************</span>                       
-                                    <span style="color:#E58051">************</span>*=                      
-                                      <span style="color:#E58051">*********</span>*;                       
-                                        <span style="color:#E58051">******</span>#*                        
-                                          <span style="color:#E58051">***</span>#*                         
-                               <span style="color:#FFD56D">#$********</span>  $#*-                         
-                              <span style="color:#FFD56D">#$$#$***:***</span>$#*-                          
-                              <span style="color:#FFD56D">$$$$$#*$***</span>$#*-<span style="color:#FFD56D">****</span>                       
-             <span style="color:#E58051">===</span>             <span style="color:#FFD56D">#$$$$##$$$*******$$$***</span>                    
-           <span style="color:#E58051">*=====</span>           <span style="color:#FFD56D">#$$$$###$$**!!##*=*=******</span>    <span style="color:#88A077">####</span>          
-          <span style="color:#E58051">*****=</span>           <span style="color:#FFD56D">#$$#$###$$#*!*##**;:!!=~::-</span>    <span style="color:#88A077">###**</span>         
-         <span style="color:#E58051">*****</span>             <span style="color:#FFD56D">$$#$$##$$#*!!##*!;:=!=~~:,</span>      <span style="color:#88A077">******</span>       
-       <span style="color:#E58051">******</span>             <span style="color:#FFD56D">#$$$$##$$#*!*##**;:=!=~::,</span>        <span style="color:#88A077">******</span>      
-     <span style="color:#E58051">******;;</span>            <span style="color:#FFD56D">#$$$$##$$#*!!##*!;:=!=~~:,</span>           <span style="color:#88A077">******</span>    
-     <span style="color:#E58051">******;;;</span>          <span style="color:#FFD56D">#$$$$##$$#*!!##**;:=!=~~:,</span>             <span style="color:#88A077">******=</span>  
-       <span style="color:#E58051">******;;;</span>       <span style="color:#FFD56D">#$$$$##$$#*!!##**;:=!=~~:</span>              <span style="color:#88A077">##******</span>  
-         <span style="color:#E58051">******;;;</span>     <span style="color:#FFD56D">$$#$###$$*!!*#**;:=!=~~:</span>            <span style="color:#88A077">###********</span>  
-           <span style="color:#E58051">*****;;;</span>   <span style="color:#FFD56D">$$#$###$$*!!*##*;:=!=~::</span>           <span style="color:#88A077">###*******</span>     
-            <span style="color:#E58051">*****;</span>   <span style="color:#FFD56D">*$$$$##$$#!!*##*;:=!=~::</span>           <span style="color:#88A077">##*******</span>       
-              <span style="color:#E58051">**</span>     <span style="color:#FFD56D">$$$$##$$#*!*#**;:=!=~::</span>            <span style="color:#88A077">#******</span>         
-                     <span style="color:#FFD56D">$$$##$$#*!!##*=:!!=-:~</span>              <span style="color:#88A077">****</span>           
-                      <span style="color:#FFD56D">$##$$#*!*##!=:=!=~::</span>                              
-                        <span style="color:#FFD56D">$$#*!!##*=:!!=-:~</span>                               
-                           <span style="color:#FFD56D">!*##!=:===~:~</span>                                
-                                  <span style="color:#FFD56D">!=-</span>                                   
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">**************</span>                       
-                                    <span style="color:#E58051">***********</span>$*=                      
-                                      <span style="color:#E58051">*********</span>*;                       
-                                        <span style="color:#E58051">******</span>#*.                       
-                                          <span style="color:#E58051">***</span>**                         
-                               <span style="color:#FFD56D">#*********</span>  $#;,                         
-                              <span style="color:#FFD56D">#$$#$**~:***</span>$#*,                          
-                              <span style="color:#FFD56D">$$#$##$***=</span>$$*:<span style="color:#FFD56D">****</span>                       
-             <span style="color:#E58051">!!!!</span>            <span style="color:#FFD56D">$$#$###$$*******#$$$***</span>                    
-           <span style="color:#E58051">**!!!!!</span>          <span style="color:#FFD56D">#$#$$##$$#*!!##*!;;*******</span>     <span style="color:#88A077">###</span>          
-          <span style="color:#E58051">******</span>           <span style="color:#FFD56D">#$$$$##$$#*!!##**=;!!!:**~*</span>    <span style="color:#88A077">###**;</span>        
-         <span style="color:#E58051">*****</span>             <span style="color:#FFD56D">$$$$##$$#*!!##**=;=!!:-:;-</span>     <span style="color:#88A077">*******</span>       
-       <span style="color:#E58051">******</span>             <span style="color:#FFD56D">$$#$##$$#*!!###*=;!!!;-::-</span>        <span style="color:#88A077">******</span>      
-      <span style="color:#E58051">******;;</span>           <span style="color:#FFD56D">$$#$##$$$**!!##!=;=!!;-::,</span>          <span style="color:#88A077">******;</span>    
-      <span style="color:#E58051">******;;;</span>         <span style="color:#FFD56D">#$#$###$$**!*##*=;=!!:-::,</span>             <span style="color:#88A077">******!</span>  
-        <span style="color:#E58051">*****;;;;</span>      <span style="color:#FFD56D">*$$$$##$$#*!*##*=;=!!:-:~,</span>             <span style="color:#88A077">##*******</span> 
-          <span style="color:#E58051">*****;;;;</span>    <span style="color:#FFD56D">$$$$##$$#*!*##*=;=!!;-:~</span>             <span style="color:#88A077">####*******</span> 
-            <span style="color:#E58051">*****;;</span>   <span style="color:#FFD56D">$$#$##$$#*!!##*=;=!!:-:~</span>            <span style="color:#88A077">###*******</span>    
-             <span style="color:#E58051">****;</span>   <span style="color:#FFD56D">#$#$##$$#*!!##*=;;!!:-;~</span>           <span style="color:#88A077">###*#*****</span>      
-                     <span style="color:#FFD56D">$#$##$$#*!!##*!;;!!:-;~</span>            <span style="color:#88A077">#*#*****</span>        
-                     <span style="color:#FFD56D">$$###$#*!!##*!;=!=;-;~</span>              <span style="color:#88A077">****</span>           
-                      <span style="color:#FFD56D">$##$$**!##*=;;!!:-;~</span>                              
-                        <span style="color:#FFD56D">$$*!!##*!;;!!;-;~</span>                               
-                           <span style="color:#FFD56D">!##*!;!!!:-;-</span>                                
-                                  <span style="color:#FFD56D">!:</span>                                    
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*************</span>                        
-                                    <span style="color:#E58051">***********</span>$*=                      
-                                      <span style="color:#E58051">********</span>$*=                       
-                                        <span style="color:#E58051">******</span>*!                        
-                                          <span style="color:#E58051">***</span>#*                         
-                               <span style="color:#FFD56D">#**********</span> $#!-                         
-                               <span style="color:#FFD56D">$#$***~:;**</span>$#*,                          
-                              <span style="color:#FFD56D">$$$$##$***=</span>$#=~<span style="color:#FFD56D">*****</span>                      
-             <span style="color:#E58051">!!!!!</span>           <span style="color:#FFD56D">$$#$##$$#******##$$#***</span>                    
-            <span style="color:#E58051">**!!!!!</span>         <span style="color:#FFD56D">#$#$##$$##*!#***;*********</span>      <span style="color:#88A077">##</span>          
-          <span style="color:#E58051">******.</span>          <span style="color:#FFD56D">#$#$##$$#**!###*=;=**=~:*--</span>    <span style="color:#88A077">###**</span>         
-         <span style="color:#E58051">******.</span>           <span style="color:#FFD56D">$##$##$$#*!*##*=;;!!=:-;:-</span>     <span style="color:#88A077">#*****=</span>       
-        <span style="color:#E58051">*****..</span>           <span style="color:#FFD56D">$$$$##$$#*!*##*=;=!!=:~;:-</span>        <span style="color:#88A077">******</span>      
-       <span style="color:#E58051">*****.==</span>          <span style="color:#FFD56D">$$#$##$$#*!!##*!;;!!=:~;:-</span>          <span style="color:#88A077">*****==</span>    
-        <span style="color:#E58051">*****===</span>        <span style="color:#FFD56D">#$#$##$$#*!!##*!;;!!=:~;:-</span>            <span style="color:#88A077">*******</span>   
-         <span style="color:#E58051">*****====</span>      <span style="color:#FFD56D">$#$##$$#*!!##*=;;!!=:~;:,</span>               <span style="color:#88A077">******!</span> 
-           <span style="color:#E58051">*****====</span>   <span style="color:#FFD56D">$#$##$$#*!!##*=;;!!!:~;:,</span>             <span style="color:#88A077">**********</span> 
-             <span style="color:#E58051">*****==</span>  <span style="color:#FFD56D">$$$$##$$#*!##*==;!!=:~;-</span>             <span style="color:#88A077">***********</span>  
-               <span style="color:#E58051">***</span>   <span style="color:#FFD56D">#$$$##$$**!##**=;!!=:~;~</span>            <span style="color:#88A077">**********</span>     
-                     <span style="color:#FFD56D">$#$##$$#**##**;;=!=~:;,</span>            <span style="color:#88A077">*********</span>       
-                      <span style="color:#FFD56D">$##$$#*!##*!=;!!=~:;-</span>             <span style="color:#88A077">******</span>          
-                      <span style="color:#FFD56D">##$$#*!##**=;=!=~:;,</span>                <span style="color:#88A077">**</span>            
-                        <span style="color:#FFD56D">$#*!##*==;!!=~:;,</span>                               
-                           <span style="color:#FFD56D">*#*!=;!!=~:;</span>                                 
-                                 <span style="color:#FFD56D">!=~</span>                                    
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*************</span>                        
-                                    <span style="color:#E58051">***********</span>$!;                      
-                                      <span style="color:#E58051">********</span>$!=                       
-                                        <span style="color:#E58051">*****</span>$!;                        
-                                          <span style="color:#E58051">***</span>*!                         
-                               <span style="color:#FFD56D">#**********</span> $*!.                         
-                              <span style="color:#FFD56D">#$#****~:;**</span>$#!-                          
-                              <span style="color:#FFD56D">$#$#*$***;=</span>$#!~<span style="color:#FFD56D">*****</span>                      
-              <span style="color:#E58051">!!!!!</span>          <span style="color:#FFD56D">$$$###$#******</span>~<span style="color:#FFD56D">###$#***</span>                    
-            <span style="color:#E58051">**!!!!!</span>         <span style="color:#FFD56D">##$$##$$#*!****=**********</span>      <span style="color:#88A077">##</span>          
-           <span style="color:#E58051">*****..</span>         <span style="color:#FFD56D">#$####$$#*!*##*!;;=*=:*;;*-</span>    <span style="color:#88A077">##***</span>         
-          <span style="color:#E58051">*****..</span>          <span style="color:#FFD56D">$#$##$$#*!*##*!=;!*!;-:;~~</span>     <span style="color:#88A077">******=</span>       
-        <span style="color:#E58051">******.</span>           <span style="color:#FFD56D">$#$##$$#***##*!;;=*!;~:;~~</span>       <span style="color:#88A077">******=</span>      
-        <span style="color:#E58051">****.===</span>         <span style="color:#FFD56D">$#$##$$#**!##**;;!*==-:;-~</span>         <span style="color:#88A077">*****===</span>    
-         <span style="color:#E58051">*****====</span>      <span style="color:#FFD56D">#$$###$$**!##**=;!*!;-:;--</span>            <span style="color:#88A077">******=</span>   
-           <span style="color:#E58051">****====</span>     <span style="color:#FFD56D">$#$##$$#*!##*!=;!*!;-;;--</span>              <span style="color:#88A077">******=!</span> 
-            <span style="color:#E58051">*****===</span>   <span style="color:#FFD56D">$#$##$$#*!##*!=;!*!;-;;,,</span>              <span style="color:#88A077">*********</span> 
-              <span style="color:#E58051">****==</span>  <span style="color:#FFD56D">$#$##$$#*!##**!;=!!;-;;-,</span>             <span style="color:#88A077">***********</span> 
-               <span style="color:#E58051">**</span>    <span style="color:#FFD56D">#$$##$$#*!*#**;;=*=;-;;,.</span>            <span style="color:#88A077">**********</span>    
-                     <span style="color:#FFD56D">$$$#$$#*!*##*!;=*!;-;;.</span>            <span style="color:#88A077">**********</span>      
-                      <span style="color:#FFD56D">$##$#***#**!;=!!;-;;-</span>             <span style="color:#88A077">*******</span>         
-                      <span style="color:#FFD56D">##$#*!!##*!;=*!;-;;-</span>               <span style="color:#88A077">****</span>           
-                        <span style="color:#FFD56D">$#!!##*;;=*=;-;:-</span>                               
-                           <span style="color:#FFD56D">##*=;=*=;-;:</span>                                 
-                                 <span style="color:#FFD56D">=;</span>                                     
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*************</span>                        
-                                    <span style="color:#E58051">***********</span>$*:                      
-                                      <span style="color:#E58051">********</span>#*!                       
-                                        <span style="color:#E58051">*****</span>$*!                        
-                                          <span style="color:#E58051">**</span>$*:                         
-                               <span style="color:#FFD56D">#**********</span> $**                          
-                              <span style="color:#FFD56D">##$***-~:;**</span>$*=,<span style="color:#FFD56D">*</span>                         
-                             <span style="color:#FFD56D">*####$****;=</span>#**,<span style="color:#FFD56D">*****</span>                      
-              <span style="color:#E58051">!!!!!!</span>         <span style="color:#FFD56D">$#$##$#******</span>*-<span style="color:#FFD56D">###$#***</span>                    
-             <span style="color:#E58051">**!!!!!</span>        <span style="color:#FFD56D">#####$##**###!=**********</span>                   
-           <span style="color:#E58051">******.</span>         <span style="color:#FFD56D">##$##$$#***##*!=;=*!;*:*~-,</span>    <span style="color:#88A077">##**=</span>         
-          <span style="color:#E58051">*****..</span>         <span style="color:#FFD56D">#$###$$#***###!=;!!*=:~;;-~</span>     <span style="color:#88A077">*****==</span>       
-         <span style="color:#E58051">*****..</span>          <span style="color:#FFD56D">$###$$#***###!=;=**!:~;:-~</span>       <span style="color:#88A077">******=</span>      
-         <span style="color:#E58051">****====</span>        <span style="color:#FFD56D">$####$##**###!=;=!!!:~;;-~</span>         <span style="color:#88A077">******=</span>     
-          <span style="color:#E58051">*****===</span>      <span style="color:#FFD56D">##$##$##**###!=;!!*=:~;;--</span>           <span style="color:#88A077">*******=</span>   
-            <span style="color:#E58051">****====</span>   <span style="color:#FFD56D">#####$##**###!!;!!*=:~;;.-</span>              <span style="color:#88A077">******=!</span> 
-             <span style="color:#E58051">*****===</span>  <span style="color:#FFD56D">$###$$#**###!!;!!*=:~;:.-</span>               <span style="color:#88A077">********</span> 
-               <span style="color:#E58051">****=</span>  <span style="color:#FFD56D">$###$$#***##!=;=!*!:~;:-.</span>              <span style="color:#88A077">**********</span> 
-                     <span style="color:#FFD56D">#####$#***##*!==!!!:~;;~</span>             <span style="color:#88A077">***********</span>   
-                     <span style="color:#FFD56D">#$##$##**##!!==!*=::;:-</span>            <span style="color:#88A077">**********</span>      
-                      <span style="color:#FFD56D">##$$#**##*==;!!!::;:-</span>             <span style="color:#88A077">********</span>        
-                       <span style="color:#FFD56D">#$#**##*!==!*!:~;:~</span>              <span style="color:#88A077">*****</span>           
-                        <span style="color:#FFD56D">#**##*!=;!*;:~;:~</span>                               
-                           <span style="color:#FFD56D">##!=;!*;:~;~</span>                                 
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">#############</span>                        
-                                    <span style="color:#E58051">###########</span>#*-                      
-                                      <span style="color:#E58051">########</span>#*;                       
-                                        <span style="color:#E58051">#####</span>#*=                        
-                                          <span style="color:#E58051">##</span>#*=                         
-                               <span style="color:#FFD56D">***********</span> #*!                          
-                              <span style="color:#FFD56D">##****-~:;**</span>#*!<span style="color:#FFD56D">**</span>                         
-                             <span style="color:#FFD56D">#####****;;=</span>#**.<span style="color:#FFD56D">*****</span>                      
-              <span style="color:#E58051">#!!!!!!</span>        <span style="color:#FFD56D">#######******</span>;-<span style="color:#FFD56D">#####***</span>                    
-             <span style="color:#E58051">###!!!!</span>        <span style="color:#FFD56D">#######***##*!***********.</span>                  
-            <span style="color:#E58051">#####..</span>        <span style="color:#FFD56D">#######***##**===**=~:****</span>     <span style="color:#88A077">####=</span>         
-           <span style="color:#E58051">#####..</span>        <span style="color:#FFD56D">########**###*!;=!*=;~:=;,-</span>     <span style="color:#88A077">#####=</span>        
-          <span style="color:#E58051">####..=</span>         <span style="color:#FFD56D">#######**###*!;=**!;~;=:,~</span>      <span style="color:#88A077">######==</span>      
-          <span style="color:#E58051">#####===</span>       <span style="color:#FFD56D">#######**###*===!*!;~;=:,-</span>        <span style="color:#88A077">#######=</span>     
-            <span style="color:#E58051">####====</span>    <span style="color:#FFD56D">#######**###*!=!!*!;~:=:,-</span>           <span style="color:#88A077">######=</span>    
-             <span style="color:#E58051">####====</span>   <span style="color:#FFD56D">######***##*!==!*=;~:=:--</span>             <span style="color:#88A077">######==</span>  
-              <span style="color:#E58051">#####=..</span> <span style="color:#FFD56D">######***##*!==!*=;~==:-.</span>               <span style="color:#88A077">#######!</span> 
-                <span style="color:#E58051">###.</span>  <span style="color:#FFD56D">#######**##*===!*!;~;;:~,</span>                 <span style="color:#88A077">#######</span> 
-                     <span style="color:#FFD56D">#######**##**=;**!;~:=:~</span>                <span style="color:#88A077">#########</span>  
-                      <span style="color:#FFD56D">#####**###!==!*=;~;;:~</span>               <span style="color:#88A077">########</span>     
-                      <span style="color:#FFD56D">####**###*=;**!;~==:~</span>             <span style="color:#88A077">#########</span>       
-                       <span style="color:#FFD56D">##**###*=;**!;~:;~~</span>              <span style="color:#88A077">######</span>          
-                        <span style="color:#FFD56D">#**##*==!*!;~:;~~</span>                 <span style="color:#88A077">#</span>             
-                           <span style="color:#FFD56D">#*===**;~;;-</span>                                 
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">#############</span>                        
-                                    <span style="color:#E58051">###########</span>#*                       
-                                      <span style="color:#E58051">########</span>#*:                       
-                                        <span style="color:#E58051">#####</span>#*;                        
-                                         <span style="color:#E58051">###</span>#!=                         
-                               <span style="color:#FFD56D">************</span>#*:                          
-                              <span style="color:#FFD56D">##***.-~:;**</span>#*!<span style="color:#FFD56D">**</span>                         
-                  <span style="color:#E58051">!!</span>         <span style="color:#FFD56D">#####***:;;=</span>#*!<span style="color:#FFD56D">******</span>                      
-               <span style="color:#E58051">#!!!!!</span>       <span style="color:#FFD56D">*######******</span>#=-<span style="color:#FFD56D">#####***</span>                    
-              <span style="color:#E58051">###!!!.</span>       <span style="color:#FFD56D">######***##*!******#*****.</span>                  
-             <span style="color:#E58051">####...</span>       <span style="color:#FFD56D">#######**###*===**=:******.</span>     <span style="color:#88A077">**==</span>         
-            <span style="color:#E58051">###...</span>        <span style="color:#FFD56D">#######**###*!==**!=::==~~~</span>    <span style="color:#88A077">*####==</span>        
-           <span style="color:#E58051">####..=</span>        <span style="color:#FFD56D">######**###*!==**!::;==~~-</span>     <span style="color:#88A077">######===</span>      
-           <span style="color:#E58051">#####===</span>      <span style="color:#FFD56D">######***##*!==!*!=::=;~~-</span>        <span style="color:#88A077">######==</span>     
-             <span style="color:#E58051">####====</span>   <span style="color:#FFD56D">######***##*!==!*!=::=;~~-</span>          <span style="color:#88A077">######==</span>    
-              <span style="color:#E58051">####====</span>  <span style="color:#FFD56D">*#####**##*!!==*!=::=;~~,</span>            <span style="color:#88A077">######==</span>   
-               <span style="color:#E58051">#####..</span> <span style="color:#FFD56D">######**###!!==*!=::=;-~,</span>               <span style="color:#88A077">######=!</span> 
-                 <span style="color:#E58051">###</span>  <span style="color:#FFD56D">######**###*!=!*!=::=;-~.</span>                 <span style="color:#88A077">#######</span> 
-                      <span style="color:#FFD56D">#####**###*!==*!=::=;-~</span>                 <span style="color:#88A077">#########</span> 
-                      <span style="color:#FFD56D">#####**##*!=!*!=::=;-~</span>               <span style="color:#88A077">#########</span>    
-                      <span style="color:#FFD56D">####**##**==*!=::=;-~</span>             <span style="color:#88A077">#########</span>       
-                       <span style="color:#FFD56D">##**##**==*!=::=;-~</span>             <span style="color:#88A077">########</span>         
-                         <span style="color:#FFD56D">*##**==*!!::=;,~</span>                <span style="color:#88A077">###</span>            
-                           <span style="color:#FFD56D">#!==*!!:~=;,~</span>                                
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">############</span>                         
-                                    <span style="color:#E58051">##########</span>#!=                       
-                                      <span style="color:#E58051">#######</span>##!,                       
-                                        <span style="color:#E58051">#####</span>#!~                        
-                                         <span style="color:#E58051">###</span>#!:                         
-                              <span style="color:#FFD56D">#************</span>#!;                          
-                              <span style="color:#FFD56D">##***,-~:;**</span>#!;<span style="color:#FFD56D">**</span>                         
-                  <span style="color:#E58051">***</span>        <span style="color:#FFD56D">####****:;;=</span>#!;<span style="color:#FFD56D">******</span>                      
-                <span style="color:#E58051">******</span>      <span style="color:#FFD56D">######******</span>#!!<span style="color:#FFD56D">*#####****</span>                   
-              <span style="color:#E58051">####**..</span>      <span style="color:#FFD56D">######**##*!******###****</span>                   
-             <span style="color:#E58051">#####..</span>       <span style="color:#FFD56D">######**###*===**=:*****~~.</span>     <span style="color:#88A077">**!</span>          
-            <span style="color:#E58051">#####..</span>       <span style="color:#FFD56D">######**###*!==***=:;;=;,:-</span>    <span style="color:#88A077">####!!!</span>        
-            <span style="color:#E58051">####.!!</span>       <span style="color:#FFD56D">#####***##*!==***=:~;=;-~,</span>     <span style="color:#88A077">######!!</span>       
-             <span style="color:#E58051">####!!!</span>     <span style="color:#FFD56D">######**##*!!=!*!=:~;=;,~,</span>       <span style="color:#88A077">######!!</span>      
-              <span style="color:#E58051">####!!!</span>   <span style="color:#FFD56D">######**###!!=!*!=:~;=;,:,</span>         <span style="color:#88A077">######!!!</span>    
-               <span style="color:#E58051">####!!!!</span> <span style="color:#FFD56D">*####**###!!==**!:~;=;,:,</span>            <span style="color:#88A077">######!!</span>   
-                <span style="color:#E58051">####...</span><span style="color:#FFD56D">#####**###!!=!**!;~;=;,:</span>               <span style="color:#88A077">######!!</span>  
-                  <span style="color:#E58051">#.</span>  <span style="color:#FFD56D">######**##*===**=;~;=:,:</span>                 <span style="color:#88A077">######**</span> 
-                      <span style="color:#FFD56D">#####**##*!==**!;~;=;,:</span>                 <span style="color:#88A077">########.</span> 
-                      <span style="color:#FFD56D">####**##*!==**!;~;=:,~</span>                <span style="color:#88A077">#########</span>   
-                      <span style="color:#FFD56D">###**##*!!=***;~;=:,~</span>              <span style="color:#88A077">#########</span>      
-                       <span style="color:#FFD56D">##**##!!=!**;~;=:,~</span>             <span style="color:#88A077">########</span>         
-                         <span style="color:#FFD56D">*##!!=***=~;=:,~</span>              <span style="color:#88A077">######</span>           
-                           <span style="color:#FFD56D">*!=**!=~;=;,~</span>                                
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">############</span>                         
-                                    <span style="color:#E58051">##########</span>#!:                       
-                                      <span style="color:#E58051">#######</span>#!=                        
-                                       <span style="color:#E58051">#####</span>#*!.                        
-                                         <span style="color:#E58051">###</span>*!-                         
-                              <span style="color:#FFD56D">############</span>##=:                          
-                              <span style="color:#FFD56D">#####,-~:;;</span>##!:<span style="color:#FFD56D">##</span>                         
-                  <span style="color:#E58051">****</span>       <span style="color:#FFD56D">*######~:;;=</span>#!=<span style="color:#FFD56D">*#####</span>                      
-                <span style="color:#E58051">#******</span>     <span style="color:#FFD56D">#####*#####=</span>#!=<span style="color:#FFD56D">*########</span>                    
-               <span style="color:#E58051">####*..</span>      <span style="color:#FFD56D">#####**##*!##############</span>                   
-              <span style="color:#E58051">#####..</span>      <span style="color:#FFD56D">#####**###*!=##*!########..</span>      <span style="color:#88A077">*!</span>          
-             <span style="color:#E58051">####...</span>      <span style="color:#FFD56D">#####***##*!==**!!;:;#=~-:,</span>    <span style="color:#88A077">*###!!</span>         
-             <span style="color:#E58051">###.!!!</span>      <span style="color:#FFD56D">#####**##*!==**!!;:;==~-:,</span>    <span style="color:#88A077">######!!</span>        
-              <span style="color:#E58051">####!!!</span>    <span style="color:#FFD56D">#####**###!!=!*!!;:===~-:</span>       <span style="color:#88A077">######!!!</span>      
-               <span style="color:#E58051">####!!!</span>  <span style="color:#FFD56D">#####***##!!==**!;:===~-:</span>         <span style="color:#88A077">######!!!</span>     
-                <span style="color:#E58051">####!!!!</span><span style="color:#FFD56D">####***##*!==**!;:;==~-:</span>            <span style="color:#88A077">######!!</span>    
-                  <span style="color:#E58051">###..</span><span style="color:#FFD56D">#####**##*!=!**!;:;==~-:</span>              <span style="color:#88A077">######!!</span>   
-                   <span style="color:#E58051">.</span>   <span style="color:#FFD56D">####**##*!==**!=:;==~~:</span>                <span style="color:#88A077">######!**</span> 
-                      <span style="color:#FFD56D">####**##*!!=**!;:;==~~:</span>                  <span style="color:#88A077">#######.</span> 
-                      <span style="color:#FFD56D">####**##!!=**!!::==~~:</span>                <span style="color:#88A077">##########</span>  
-                      <span style="color:#FFD56D">###**##*!=**!!::==~~:</span>              <span style="color:#88A077">##########</span>     
-                       <span style="color:#FFD56D">#**##*!==*!!;:=;~~~</span>            <span style="color:#88A077">##########</span>        
-                         <span style="color:#FFD56D">##*!==*!!;:==~~~</span>             <span style="color:#88A077">#######</span>           
-                            <span style="color:#FFD56D">!!**=;:==~~~</span>                <span style="color:#88A077">##</span>              
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">###########</span>                          
-                                    <span style="color:#E58051">##########</span>#!,                       
-                                      <span style="color:#E58051">#######</span>#!:                        
-                                       <span style="color:#E58051">#####</span>#!;                         
-                                         <span style="color:#E58051">##</span>#!=                          
-                              <span style="color:#FFD56D">############</span>#*!,                          
-                              <span style="color:#FFD56D">#####,-~:;#</span>##!~<span style="color:#FFD56D">###</span>                        
-                  <span style="color:#E58051">*****</span>      <span style="color:#FFD56D">#######~:;;</span>*#!:<span style="color:#FFD56D">*######</span>                     
-                 <span style="color:#E58051">#******</span>    <span style="color:#FFD56D">#####*#####=</span>#!;<span style="color:#FFD56D">*########</span>                    
-                <span style="color:#E58051">####...</span>     <span style="color:#FFD56D">####**##*!##########*####</span>                   
-               <span style="color:#E58051">###....</span>     <span style="color:#FFD56D">#####**##*!!#**!#########,</span>                   
-              <span style="color:#E58051">####...</span>     <span style="color:#FFD56D">#####**##*!!=**!=;:;#=:##~,</span>    <span style="color:#88A077">###!!!</span>         
-              <span style="color:#E58051">####!!!</span>     <span style="color:#FFD56D">####**##*!!=**!!;:===;-:~,</span>   <span style="color:#88A077">######!!!</span>        
-               <span style="color:#E58051">####!!!</span>   <span style="color:#FFD56D">#####**##!!=!**!;::==;-:~,</span>     <span style="color:#88A077">######!!!</span>       
-                <span style="color:#E58051">####!!!!</span> <span style="color:#FFD56D">####**##*!=!**!;::==;-:~.</span>       <span style="color:#88A077">######!!!</span>      
-                 <span style="color:#E58051">####!!!</span><span style="color:#FFD56D">####**##*!!!**!;::==;-:~</span>           <span style="color:#88A077">######!!</span>     
-                  <span style="color:#E58051">####.</span><span style="color:#FFD56D">#####*##*!!=**!=::==;-~~</span>             <span style="color:#88A077">######!!!</span>   
-                       <span style="color:#FFD56D">####**##!!=**!!;:==;-:~</span>               <span style="color:#88A077">######!!*</span>  
-                      <span style="color:#FFD56D">####**##*!=**!;;:;=;-:~</span>                 <span style="color:#88A077">######**.</span> 
-                      <span style="color:#FFD56D">####*##*!!!*!!;:;=;-~~</span>                <span style="color:#88A077">#########.</span>  
-                       <span style="color:#FFD56D">##**#*!!=**!;:;=;-:~</span>              <span style="color:#88A077">##########</span>     
-                       <span style="color:#FFD56D">#**##!!!**!;:;==-~~</span>            <span style="color:#88A077">##########</span>        
-                         <span style="color:#FFD56D">##*!=**!=:==;-~~</span>             <span style="color:#88A077">#######</span>           
-                            <span style="color:#FFD56D">=!*!=:;==-~~</span>               <span style="color:#88A077">###</span>              
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">###########</span>                          
-                                    <span style="color:#E58051">#########</span>#!=                        
-                                      <span style="color:#E58051">######</span>#*!:                        
-                                       <span style="color:#E58051">#####</span>#!~                         
-                                         <span style="color:#E58051">##</span>#!;                          
-                              <span style="color:#FFD56D">############</span>#!!                           
-                             <span style="color:#FFD56D">*#####-~~:;#</span>#!=-<span style="color:#FFD56D">###</span>                        
-                   <span style="color:#E58051">*****</span>     <span style="color:#FFD56D">######-~:;;</span>#*!~<span style="color:#FFD56D">*######</span>                     
-                  <span style="color:#E58051">#*****</span>    <span style="color:#FFD56D">####*#####;=</span>#!:<span style="color:#FFD56D">**#######</span>                    
-                 <span style="color:#E58051">####,,,</span>    <span style="color:#FFD56D">####*##**######*####*####</span>                   
-                <span style="color:#E58051">####,,,</span>    <span style="color:#FFD56D">####**##*!!#**!###########</span>                   
-               <span style="color:#E58051">####,,,</span>    <span style="color:#FFD56D">*###**##*!!=**!!=:;##;#~#-.</span>    <span style="color:#88A077">#!!!!</span>          
-               <span style="color:#E58051">####!!!</span>    <span style="color:#FFD56D">####**##*!=!**!=:;==;~~:~.</span>   <span style="color:#88A077">#####!!!</span>         
-                <span style="color:#E58051">####!!!</span>  <span style="color:#FFD56D">####**##*!=!**!=:;==;~~:~,</span>    <span style="color:#88A077">######!!!</span>        
-                 <span style="color:#E58051">####!!!</span> <span style="color:#FFD56D">###**##*!!!**!=::==;~-:~</span>       <span style="color:#88A077">######!!!</span>       
-                  <span style="color:#E58051">####!!</span><span style="color:#FFD56D">####**#*!!=**!=;:;==~-:-</span>         <span style="color:#88A077">######!!!!</span>     
-                   <span style="color:#E58051">###..</span><span style="color:#FFD56D">###**##*!=**!!;:;==:-:~.</span>           <span style="color:#88A077">#####!!!!</span>    
-                       <span style="color:#FFD56D">####*##*!=!*!!=:;==:-:-</span>              <span style="color:#88A077">#####!!!!</span>   
-                      <span style="color:#FFD56D">*###**#*!==**!=:;==:-:~</span>                <span style="color:#88A077">######***</span>  
-                      <span style="color:#FFD56D">###**##*!=**!=:;==:-:~</span>                <span style="color:#88A077">########,,</span>  
-                       <span style="color:#FFD56D">##*##*!=**!!:;==;-:~</span>              <span style="color:#88A077">###########</span>    
-                       <span style="color:#FFD56D">#*##*!=!*!!;:==;-:~</span>             <span style="color:#88A077">##########</span>       
-                          <span style="color:#FFD56D">#!!!**=;:==;-:~</span>            <span style="color:#88A077">#########</span>          
-                             <span style="color:#FFD56D">**!=:;=;-:~</span>              <span style="color:#88A077">####,</span>             
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">##########</span>                           
-                                    <span style="color:#E58051">#########</span>#!~                        
-                                     <span style="color:#E58051">#######</span>#!;                         
-                                       <span style="color:#E58051">####</span>#*;-                         
-                                        <span style="color:#E58051">##</span>##!~                          
-                              <span style="color:#FFD56D">############</span>#!;                           
-                             <span style="color:#FFD56D">######-~::;#</span>#!=<span style="color:#FFD56D">####</span>                        
-                   <span style="color:#E58051">#*****</span>   <span style="color:#FFD56D">*######-~:;;</span>#*!.<span style="color:#FFD56D">*######</span>                     
-                   <span style="color:#E58051">#*****</span>   <span style="color:#FFD56D">###*#####:;</span>##;~<span style="color:#FFD56D">**#######</span>                    
-                  <span style="color:#E58051">####,,,</span>  <span style="color:#FFD56D">####**#**######**####*####</span>                   
-                 <span style="color:#E58051">####,,,</span>   <span style="color:#FFD56D">###**##*!##***############</span>                   
-                <span style="color:#E58051">####,,</span>    <span style="color:#FFD56D">####**#**!=***!=:;##;#~#:..</span>    <span style="color:#88A077">!!!!</span>           
-                <span style="color:#E58051">####!!!</span>   <span style="color:#FFD56D">#*#**##*!!***!;;:=!=~-::,</span>   <span style="color:#88A077">#####!!!</span>          
-                  <span style="color:#E58051">###!!!</span> <span style="color:#FFD56D">####*##*!!!**!=;:=!=:-::,</span>    <span style="color:#88A077">######!!!</span>         
-                   <span style="color:#E58051">###!!!</span><span style="color:#FFD56D">###**#*!!=**!=;:=!=:-::,.</span>     <span style="color:#88A077">######!!!!</span>       
-                   <span style="color:#E58051">####!</span><span style="color:#FFD56D">###**##*!!***==:;!=:-::-.</span>       <span style="color:#88A077">######!!!!</span>      
-                    <span style="color:#E58051">###.</span><span style="color:#FFD56D">###*##*!=***!=:;==;-~:-,</span>         <span style="color:#88A077">######!!!!</span>     
-                       <span style="color:#FFD56D">###**#*!!!**!=:;===-~:,,</span>            <span style="color:#88A077">#####!!!!</span>    
-                       <span style="color:#FFD56D">###*##*!!**!=;:===~~:-.</span>              <span style="color:#88A077">#####!!***</span>  
-                      <span style="color:#FFD56D">###*##*!=***=;:=!=~~:~.</span>               <span style="color:#88A077">#######*,,</span>  
-                       <span style="color:#FFD56D">#**#*!!***==:=!=~-:~.</span>             <span style="color:#88A077">##########,</span>    
-                        <span style="color:#FFD56D">*##*!!**==:;==~-:~.</span>            <span style="color:#88A077">##########</span>       
-                          <span style="color:#FFD56D">*!=**!=:;!=~-:~-</span>          <span style="color:#88A077">##########</span>          
-                             <span style="color:#FFD56D">**=;===:-:~</span>            <span style="color:#88A077">#######</span>             
-                                                      <span style="color:#88A077">#,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">#########</span>                            
-                                    <span style="color:#E58051">########</span>#!=                         
-                                     <span style="color:#E58051">#######</span>#;:                         
-                                       <span style="color:#E58051">####</span>#!=                          
-                                        <span style="color:#E58051">##</span>#!;,                          
-                              <span style="color:#FFD56D">###########</span>#*!-                           
-                             <span style="color:#FFD56D">######-~::;=</span>#!:<span style="color:#FFD56D">####</span>                        
-                    <span style="color:#E58051">#*****</span>  <span style="color:#FFD56D">######-~~:;=</span>#!;<span style="color:#FFD56D">**######</span>                     
-                   <span style="color:#E58051">##*****</span>  <span style="color:#FFD56D">##*#####:;;</span>#*=,<span style="color:#FFD56D">**#######</span>                    
-                   <span style="color:#E58051">###,,,</span>  <span style="color:#FFD56D">###**#**######</span>~<span style="color:#FFD56D">***##*#####</span>                   
-                  <span style="color:#E58051">###,,,</span>   <span style="color:#FFD56D">##**##*!!#**############--</span>                   
-                 <span style="color:#E58051">###,,,*</span>  <span style="color:#FFD56D">###**##*!!***!=#;##;~###--</span>     <span style="color:#88A077">***</span>            
-                  <span style="color:#E58051">###***</span>  <span style="color:#FFD56D">##**##*!!***!=;;=!=:-:;:-</span>  <span style="color:#88A077">####****</span>           
-                   <span style="color:#E58051">###***</span><span style="color:#FFD56D">###**#*!!!**!!;;!!=;-~;:-</span>   <span style="color:#88A077">#####****</span>          
-                    <span style="color:#E58051">###**</span><span style="color:#FFD56D">##**##*!!***!;;;!=;~~;:-</span>     <span style="color:#88A077">#####****</span>         
-                     <span style="color:#E58051">###</span><span style="color:#FFD56D">#*#*##*!!***!=;;!!=~~;:,,</span>      <span style="color:#88A077">#####*****</span>       
-                     <span style="color:#E58051">##.</span><span style="color:#FFD56D">##**##!!!**!=;;=!=~~::.</span>         <span style="color:#88A077">#####*****</span>      
-                       <span style="color:#FFD56D">#*#*##*!!**!!;;=!=:-::.,</span>          <span style="color:#88A077">#####*****</span>     
-                       <span style="color:#FFD56D">##**#*!!***!=;;!=:-::,,</span>            <span style="color:#88A077">#####*****</span>    
-                       <span style="color:#FFD56D">##*##*!!**!=;;!!:-::,,</span>              <span style="color:#88A077">######***,</span>   
-                       <span style="color:#FFD56D">#**#*!!**!=;;!!;~::-,</span>             <span style="color:#88A077">#########,,</span>    
-                        <span style="color:#FFD56D">*#*!!***!;==!;~:;-,</span>           <span style="color:#88A077">############</span>      
-                          <span style="color:#FFD56D">*!!**!;;!!=~:;~-</span>         <span style="color:#88A077">###########</span>          
-                             <span style="color:#FFD56D">*!=;;!=:~;-</span>           <span style="color:#88A077">########</span>             
-                                                     <span style="color:#88A077">###</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">#########</span>                            
-                                    <span style="color:#E58051">########</span>#!~                         
-                                     <span style="color:#E58051">######</span>*!=,                         
-                                      <span style="color:#E58051">####</span>**=~                          
-                                        <span style="color:#E58051">##</span>#=;                           
-                              <span style="color:#FFD56D">###########</span>#!=                            
-                            <span style="color:#FFD56D">*#####,-~::;</span>**!-<span style="color:#FFD56D">####</span>                        
-                     <span style="color:#E58051">######</span> <span style="color:#FFD56D">#*####-~~:;=</span>#;:<span style="color:#FFD56D">**######</span>                     
-                    <span style="color:#E58051">#######</span><span style="color:#FFD56D">*##*#####:;;</span>*!=<span style="color:#FFD56D">****##*###</span>                    
-                    <span style="color:#E58051">###,,,</span> <span style="color:#FFD56D">##**##!######</span>!,<span style="color:#FFD56D">***##*#####</span>                   
-                   <span style="color:#E58051">###,,,</span>  <span style="color:#FFD56D">##**#*!!#**##############.</span>                   
-                  <span style="color:#E58051">###,,,*</span> <span style="color:#FFD56D">#***##*!!***!=#;##;~#:#~#-</span>     <span style="color:#88A077">**</span>             
-                   <span style="color:#E58051">###***</span> <span style="color:#FFD56D">##**#*!!***!=;;!!=;~~;:-~</span> <span style="color:#88A077">####****</span>            
-                    <span style="color:#E58051">##***</span><span style="color:#FFD56D">#***##*!!**!!=;=!=;~~;:-~</span>  <span style="color:#88A077">#####****</span>           
-                     <span style="color:#E58051">###*</span><span style="color:#FFD56D">##**#*!!***!=;=!==:~;;-~</span>    <span style="color:#88A077">#####****</span>          
-                      <span style="color:#E58051">##</span><span style="color:#FFD56D">##**#*!!!**!!;;!!=:~:;~~</span>      <span style="color:#88A077">#####****</span>         
-                      <span style="color:#E58051">#.</span><span style="color:#FFD56D">##*##*!!**!==;=!;;~:;~-</span>        <span style="color:#88A077">#####****</span>        
-                       <span style="color:#FFD56D">#***#*!!***!=;=!!;~:;:-.</span>         <span style="color:#88A077">#####****</span>       
-                       <span style="color:#FFD56D">##*##*!!**!=;;!!;~~;:,-</span>           <span style="color:#88A077">#####****</span>      
-                       <span style="color:#FFD56D">***#*!!**!=;;!!;:~;:,-</span>             <span style="color:#88A077">#####*####</span>    
-                       <span style="color:#FFD56D">#*##*!!**!=;=!=:~;:,-</span>             <span style="color:#88A077">########,,,</span>    
-                        <span style="color:#FFD56D">*#*!!**!=;=!=;~;;,-</span>           <span style="color:#88A077">###########.</span>      
-                          <span style="color:#FFD56D">!!**!=;;!!;~:;--</span>         <span style="color:#88A077">##########,</span>          
-                             <span style="color:#FFD56D">*==;!!;~:;-</span>          <span style="color:#88A077">#########</span>             
-                                                   <span style="color:#88A077">####,</span>                
-                                                                        
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">********</span>                             
-                                    <span style="color:#E58051">*******</span>*=;                          
-                                     <span style="color:#E58051">******</span>*=:                          
-                                      <span style="color:#E58051">****</span>*=;                           
-                                        <span style="color:#E58051">*</span>**=-                           
-                              <span style="color:#FFD56D">###########</span>*;:<span style="color:#FFD56D">#</span>                           
-                            <span style="color:#FFD56D">######--~:;;</span>*=;<span style="color:#FFD56D">#####</span>                        
-                      <span style="color:#E58051">######</span><span style="color:#FFD56D">#####,-~::;</span>**=~<span style="color:#FFD56D">**######</span>                     
-                     <span style="color:#E58051">**####</span><span style="color:#FFD56D">****####~:;;</span>#=:<span style="color:#FFD56D">****#*####</span>                    
-                     <span style="color:#E58051">***,,,</span><span style="color:#FFD56D">##***!######</span>!=<span style="color:#FFD56D">*****#*####,</span>                   
-                    <span style="color:#E58051">***,,,</span><span style="color:#FFD56D">****#*!!#**##############-</span>                    
-                    <span style="color:#E58051">**,,,*</span><span style="color:#FFD56D">*#**#*!!***!=#;##;:#:#:,--</span>     <span style="color:#88A077">*</span>              
-                    <span style="color:#E58051">******</span><span style="color:#FFD56D">***#*!!!**!=;;!!!;:~;;~--</span> <span style="color:#88A077">*******</span>             
-                     <span style="color:#E58051">****</span><span style="color:#FFD56D">*#**#*!!***!=;=!!;:~;;:,~</span> <span style="color:#88A077">*********</span>            
-                      <span style="color:#E58051">***</span><span style="color:#FFD56D">#**#*!!***!=;=!!=:~:;:,~</span>  <span style="color:#88A077">**********</span>           
-                       <span style="color:#E58051">*</span><span style="color:#FFD56D">****#*!!**!!;;!!!;~:;:,~</span>    <span style="color:#88A077">**********</span>          
-                       <span style="color:#E58051">.</span><span style="color:#FFD56D">##*#*!!***!=;=!=;:~;;,~</span>      <span style="color:#88A077">**********</span>         
-                        <span style="color:#FFD56D">***#*!!**!=;=!!=:~;;~~,</span>       <span style="color:#88A077">**********</span>        
-                       <span style="color:#FFD56D">*#*#*!!**!!;;!!;:~;;~-,</span>         <span style="color:#88A077">**********</span>       
-                       <span style="color:#FFD56D">***#*!!**!;;=!=;~:;~--</span>           <span style="color:#88A077">********##</span>      
-                       <span style="color:#FFD56D">**#*!!**!!;=!!;~:;:,-</span>            <span style="color:#88A077">******###,,</span>     
-                         <span style="color:#FFD56D">#*!!**==;!!=:~;:,~</span>           <span style="color:#88A077">*********,,</span>       
-                          <span style="color:#FFD56D">!!**!=;!!!:~;;,~</span>         <span style="color:#88A077">**********,</span>          
-                             <span style="color:#FFD56D">!!;!!!;~;;-</span>         <span style="color:#88A077">*********,</span>             
-                                                  <span style="color:#88A077">*****,</span>                
-                                                   <span style="color:#88A077">*</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">********</span>                             
-                                    <span style="color:#E58051">*******</span>*=~                          
-                                     <span style="color:#E58051">*****</span>*!=.                          
-                                      <span style="color:#E58051">****</span>*=~                           
-                                       <span style="color:#E58051">**</span>*==                            
-                             <span style="color:#FFD56D">*##########</span>*!=-<span style="color:#FFD56D">#</span>                           
-                            <span style="color:#FFD56D">######-~~:;;</span>*=:<span style="color:#FFD56D">######</span>                       
-                       <span style="color:#E58051">####</span><span style="color:#FFD56D">**####,-~::;</span>*!=<span style="color:#FFD56D">!**######</span>                     
-                      <span style="color:#E58051">**###</span><span style="color:#FFD56D">**#####~~:;</span>!*=~<span style="color:#FFD56D">******####</span>                    
-                      <span style="color:#E58051">***--</span><span style="color:#FFD56D">*****######</span>*=;<span style="color:#FFD56D">!******####.</span>                   
-                     <span style="color:#E58051">***--</span><span style="color:#FFD56D">*****!!#**###############,</span>                    
-                     <span style="color:#E58051">**--*</span><span style="color:#FFD56D">*****!!***==#=##=:#:#;-,~.</span>                    
-                     <span style="color:#E58051">*****</span><span style="color:#FFD56D">*****!!**!=;;!!!=:~;;:,~-</span><span style="color:#88A077">*******</span>              
-                      <span style="color:#E58051">***</span><span style="color:#FFD56D">*****!!***==;=!!=:~:;;-~</span><span style="color:#88A077">**********</span>             
-                       <span style="color:#E58051">**</span><span style="color:#FFD56D">*****!!**!=;=!!!:~:;;~~~</span> <span style="color:#88A077">**********</span>            
-                        <span style="color:#E58051">*</span><span style="color:#FFD56D">****!!***==;!!!=~~;;:-~</span>   <span style="color:#88A077">**********</span>           
-                        <span style="color:#FFD56D">*****!!**!=;;!!=:~;;:,~</span>     <span style="color:#88A077">**********</span>          
-                        <span style="color:#FFD56D">****!!**!=;;!!!:~:;:,~</span>       <span style="color:#88A077">*********</span>          
-                        <span style="color:#FFD56D">****!!**!=;=!==~:;;-~,</span>        <span style="color:#88A077">*********</span>         
-                        <span style="color:#FFD56D">***!!**!=;;!!=:~;;-~,</span>         <span style="color:#88A077">**********</span>        
-                        <span style="color:#FFD56D">***!!**==;!!=:~;;:~~</span>           <span style="color:#88A077">*****#####-</span>      
-                         <span style="color:#FFD56D">*!!**!;;;!!;~:;:-~</span>          <span style="color:#88A077">********----</span>       
-                          <span style="color:#FFD56D">!!**==;!!=~~;:,~</span>        <span style="color:#88A077">************</span>          
-                             <span style="color:#FFD56D">!=;!!!:~;;-</span>        <span style="color:#88A077">**********-</span>             
-                                                <span style="color:#88A077">*******-</span>                
-                                                  <span style="color:#88A077">**</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*******</span>                              
-                                    <span style="color:#E58051">******</span>*!;                           
-                                     <span style="color:#E58051">*****</span>*!~                           
-                                      <span style="color:#E58051">***</span>*!=                            
-                                       <span style="color:#E58051">**</span>!!-                            
-                             <span style="color:#FFD56D">###########</span>*!;<span style="color:#FFD56D">##</span>                           
-                            <span style="color:#FFD56D">######-~::;</span>*!!,<span style="color:#FFD56D">######</span>                       
-                        <span style="color:#E58051">###</span><span style="color:#FFD56D">*####,--~:;;</span>*!:<span style="color:#FFD56D">!**######</span>                     
-                       <span style="color:#E58051">**##</span><span style="color:#FFD56D">***####~~:;</span>*!!.<span style="color:#FFD56D">******###</span>                     
-                       <span style="color:#E58051">**--</span><span style="color:#FFD56D">****######=</span>*!~<span style="color:#FFD56D">!*****#####</span>                    
-                      <span style="color:#E58051">***-</span><span style="color:#FFD56D">*****!#**################,</span>                    
-                      <span style="color:#E58051">**-*</span><span style="color:#FFD56D">****!!***==#!#==:#;#;~##~</span>                     
-                       <span style="color:#E58051">***</span><span style="color:#FFD56D">****!!**!==;!!==:~;;:--~</span><span style="color:#88A077">*******</span>               
-                       <span style="color:#E58051">**</span><span style="color:#FFD56D">*****!!**==;=!!;;~:;;~-</span><span style="color:#88A077">**********</span>              
-                        <span style="color:#E58051">*</span><span style="color:#FFD56D">****!!**!===!!=;::;;:,~-</span><span style="color:#88A077">*********</span>              
-                         <span style="color:#FFD56D">****!!**==;!!==:~;;:-~-</span> <span style="color:#88A077">**********</span>             
-                        <span style="color:#FFD56D">****!!**!==;!!=;~;;;--~</span>   <span style="color:#88A077">**********</span>            
-                        <span style="color:#FFD56D">****!!**==;!!==::;;~-~</span>     <span style="color:#88A077">**********</span>           
-                        <span style="color:#FFD56D">****!**!===!==:~;;:,~.</span>      <span style="color:#88A077">**********</span>          
-                        <span style="color:#FFD56D">***!!**==;!!=;~;;:-~,</span>        <span style="color:#88A077">**********</span>         
-                        <span style="color:#FFD56D">***!**!===!==::;;-~-</span>         <span style="color:#88A077">******#####</span>        
-                         <span style="color:#FFD56D">**!**===!!=;~;;~-~</span>         <span style="color:#88A077">*******#----</span>        
-                           <span style="color:#FFD56D">!*!=;=!=;~;;:,~</span>       <span style="color:#88A077">**********-*,</span>          
-                             <span style="color:#FFD56D">==;!==::;;-</span>       <span style="color:#88A077">**********--</span>             
-                                               <span style="color:#88A077">*******--</span>                
-                                                <span style="color:#88A077">***-</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*******</span>                              
-                                    <span style="color:#E58051">*****</span>*!=,                           
-                                     <span style="color:#E58051">****</span>*=;                            
-                                      <span style="color:#E58051">**</span>**=-                            
-                                       <span style="color:#E58051">*</span>*=;                             
-                             <span style="color:#FFD56D">##########</span>*!=-<span style="color:#FFD56D">##</span>                           
-                           <span style="color:#FFD56D">*######-~::;</span>*=;<span style="color:#FFD56D">#######</span>                       
-                         <span style="color:#E58051">##</span><span style="color:#FFD56D">*####,-~~:;;</span>*=-<span style="color:#FFD56D">!**######</span>                     
-                        <span style="color:#E58051">**#</span><span style="color:#FFD56D">**####-~::;</span>*=:<span style="color:#FFD56D">!!*****###</span>                     
-                        <span style="color:#E58051">**-</span><span style="color:#FFD56D">***######;=</span>!=-<span style="color:#FFD56D">!*****#####</span>                    
-                       <span style="color:#E58051">***</span><span style="color:#FFD56D">****!!**##################</span>                    
-                       <span style="color:#E58051">***</span><span style="color:#FFD56D">****!!**!=#!#==##;#;~#~#,</span>                     
-                        <span style="color:#E58051">**</span><span style="color:#FFD56D">***!!**!===!!=;::;=;~-:</span><span style="color:#88A077">######</span>                 
-                        <span style="color:#E58051">*</span><span style="color:#FFD56D">****!!**!===!!=;::;;:-</span><span style="color:#88A077">***######</span>                
-                         <span style="color:#FFD56D">****!**!===!!=;::;;;-~</span><span style="color:#88A077">***#######</span>               
-                         <span style="color:#FFD56D">***!!**!==!!=;;~;=;~-:,</span><span style="color:#88A077">***#######</span>              
-                         <span style="color:#FFD56D">***!!**==;!!=;::;;:-~~</span>  <span style="color:#88A077">**#######</span>              
-                        <span style="color:#FFD56D">****!**!==!!==::;=;-~~,</span>  <span style="color:#88A077">***#######</span>             
-                        <span style="color:#FFD56D">***!!**!=;!!=;::=;~~~-</span>    <span style="color:#88A077">***#######</span>            
-                        <span style="color:#FFD56D">***!!*!==!!==::;;~-:,</span>      <span style="color:#88A077">***#######</span>           
-                        <span style="color:#FFD56D">***!**!=;!!;;~;=;-~~</span>       <span style="color:#88A077">****#######</span>          
-                         <span style="color:#FFD56D">*!!*!==!!==::;;~~~</span>        <span style="color:#88A077">*****####--</span>          
-                           <span style="color:#FFD56D">**!=;!!=;:;;~-:</span>      <span style="color:#88A077">*********---##</span>          
-                              <span style="color:#FFD56D">;=!=;::=;-</span>      <span style="color:#88A077">**********--</span>              
-                                              <span style="color:#88A077">*******--</span>                 
-                                               <span style="color:#88A077">***--</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">******</span>                               
-                                    <span style="color:#E58051">*****</span>*=:                            
-                                     <span style="color:#E58051">***</span>*!=-                            
-                                     <span style="color:#E58051">***</span>*=:                             
-                                      <span style="color:#E58051">*</span>!!=-                             
-                             <span style="color:#FFD56D">$$$$$$$$$$</span>*=;<span style="color:#FFD56D">$$$</span>                           
-                           <span style="color:#FFD56D">$$$$$$$~~::;</span>!=~<span style="color:#FFD56D">$$$$$$</span>                        
-                          <span style="color:#E58051">*</span><span style="color:#FFD56D">$$$$.,-~::;</span>*=;<span style="color:#FFD56D">!!**$$$$$$</span>                     
-                         <span style="color:#E58051">*</span><span style="color:#FFD56D">*$$$$$$-~::;</span>*=~<span style="color:#FFD56D">!!*****$$$</span>                     
-                         <span style="color:#E58051">*</span><span style="color:#FFD56D">***!$$$$$:;</span>*=;<span style="color:#FFD56D">!!*****$$$$,</span>                    
-                        <span style="color:#E58051">**</span><span style="color:#FFD56D">***!!**$$$$$$$$$$$$$$$$$,,</span>                    
-                         <span style="color:#E58051">*</span><span style="color:#FFD56D">***!***!$$!$!=$$;$$$$$$~-</span>                     
-                         <span style="color:#E58051">*</span><span style="color:#FFD56D">***!**!===!!==::;=;:-~</span><span style="color:#88A077">######</span>                  
-                         <span style="color:#FFD56D">***!!**!==!!!=;::==:</span><span style="color:#88A077">***#######</span>                 
-                         <span style="color:#FFD56D">***!***!==!!!=::;=;~</span><span style="color:#88A077">***#######</span>                 
-                         <span style="color:#FFD56D">***!**!==!!!=;::==:-~</span><span style="color:#88A077">***#######</span>                
-                         <span style="color:#FFD56D">***!**!==!!==::;=;-~:-</span><span style="color:#88A077">***#######</span>               
-                         <span style="color:#FFD56D">**!!*!===!!=;::=;:-:~,</span> <span style="color:#88A077">**#######</span>               
-                        <span style="color:#FFD56D">***!**!==!!!=::;=:-:~-</span>  <span style="color:#88A077">**########</span>              
-                        <span style="color:#FFD56D">***!**!==!!=;:;=;~~:,</span>    <span style="color:#88A077">***#######</span>             
-                         <span style="color:#FFD56D">*!!*!==!!!=::==:-:-</span>     <span style="color:#88A077">***########</span>            
-                         <span style="color:#FFD56D">*!**!==!!=;:;=;-:~-</span>      <span style="color:#88A077">****######-</span>           
-                           <span style="color:#FFD56D">**!=!!!=::=;~~:</span>     <span style="color:#88A077">********-----#</span>           
-                               <span style="color:#FFD56D">!!=;:==:</span>      <span style="color:#88A077">*********##--</span>              
-                                            <span style="color:#88A077">********---</span>                 
-                                             <span style="color:#88A077">****---</span>                    
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">******</span>                               
-                                    <span style="color:#E58051">****</span>*=;                             
-                                     <span style="color:#E58051">***</span>*=:                             
-                                     <span style="color:#E58051">**</span>*!=,                             
-                                      <span style="color:#E58051">*</span>*=;                              
-                             <span style="color:#FFD56D">$$$$$$$$$$</span>!=-<span style="color:#FFD56D">$$$</span>                           
-                           <span style="color:#FFD56D">$$$$$$$~::;</span>*=;<span style="color:#FFD56D">$$$$$$$$</span>                       
-                          <span style="color:#FFD56D">*$$$$,--~::;</span>*=~<span style="color:#FFD56D">!!**$$$$$</span>                      
-                          <span style="color:#FFD56D">*$$$$$-~~::</span>*!;.<span style="color:#FFD56D">!!****$$$$</span>                     
-                          <span style="color:#FFD56D">**!$$$$$$:;</span>*=;<span style="color:#FFD56D">!!****$$$$$</span>                     
-                          <span style="color:#FFD56D">**!!**$$$$$$$$$$$$$$$$$$$</span>                     
-                          <span style="color:#FFD56D">**!!**!$$!$!$$$;$$$-~$:,-</span>                     
-                         <span style="color:#FFD56D">***!!*!===!!==::==;:-~:</span><span style="color:#88A077">####</span>                    
-                         <span style="color:#FFD56D">***!**!==!!!=;::;=;</span><span style="color:#88A077">**#######</span>                   
-                         <span style="color:#FFD56D">***!**!==!!!=;:;=;:</span><span style="color:#88A077">**########</span>                  
-                         <span style="color:#FFD56D">**!!*!===!!=;::==;-~</span><span style="color:#88A077">**#######</span>                  
-                         <span style="color:#FFD56D">**!!*!==!!!=;:;=;~-:</span><span style="color:#88A077">***#######</span>                 
-                         <span style="color:#FFD56D">**!**!==!!==::==:-~:-</span><span style="color:#88A077">**########</span>                
-                         <span style="color:#FFD56D">**!**===!!=;:;=;~-:~-</span><span style="color:#88A077">***#######</span>                
-                        <span style="color:#FFD56D">***!*!==!!==::==:-::,</span>  <span style="color:#88A077">**########</span>               
-                         <span style="color:#FFD56D">*!!*!==!!=;:;=;~~:--</span>  <span style="color:#88A077">***#######</span>               
-                         <span style="color:#FFD56D">*!**!=!!!=;:;;:-::-</span>    <span style="color:#88A077">***#$$$$$$</span>              
-                            <span style="color:#FFD56D">*==!!==:;=;~~:,</span>   <span style="color:#88A077">*****$$------</span>             
-                               <span style="color:#FFD56D">!!=;:==:</span>     <span style="color:#88A077">********-##,-</span>               
-                                           <span style="color:#88A077">*******----</span>                  
-                                            <span style="color:#88A077">****---</span>                     
-                                            <span style="color:#88A077">*-</span>                          
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                                   <span style="color:#E58051">*****</span>                                
-                                    <span style="color:#E58051">***</span>*==,                             
-                                    <span style="color:#E58051">***</span>*=;                              
-                                     <span style="color:#E58051">**</span>*=~                              
+                          #<span class="o">##########</span>                                   
+                          #<span class="o">##########</span>                                   
+                           #<span class="o">#######</span>                                     
+                           *#<span class="o">####</span>                                       
+                            #<span class="o">##</span>                                         
+                             ##!   <span class="y">#==!*!;;</span>                             
+                             <span class="y">###**##*!=!*==</span>                             
+                  <span class="g">****</span>  <span class="y">########***##*==*!~=</span>                            
+                 <span class="g">#***</span><span class="y">*##*########***##*=!*!;;</span>                           
+                <span class="g">####.</span><span class="y">**##*#######***##*!=!*;=</span>                           
+               <span class="g">####..</span><span class="y">**###*#######***##*==*!:=</span>              <span class="o">!!</span>          
+             <span class="g">#####..</span>  <span class="y">*!##*########***##*=!*!;:</span>          <span class="o">###!!!</span>         
+             <span class="g">####!!!!</span>  <span class="y">**##*########**##*!=!!==</span>         <span class="o">#####!!!</span>        
+              <span class="g">##!!!!!!</span>  <span class="y">*###*#######***##*!=*!~;</span>         <span class="o">######!!</span>       
+                <span class="g">#!!!!!!</span> <span class="y">*!##**#######***##*=!*!;:</span>         <span class="o">######!!!</span>     
+                 <span class="g">#!!!!!!</span> <span class="y">**##*########**##*!=!!;=</span>          <span class="o">######!!!</span>    
+                  <span class="g">##!...</span>  <span class="y">**##*#######***##*==*!:;</span>          <span class="o">######!!!</span>   
+                   <span class="g">.</span>      <span class="y">!*###*#######***##*=!*!;~</span>           <span class="o">######!**</span> 
+                           <span class="y">*!##*########**##*!=!!;=</span>            <span class="o">######*.</span> 
+                            <span class="y">**##*#######***##*==*!~;</span>        <span class="o">#########.</span>  
+                             <span class="y">**##*#######***##*=!*==</span>     <span class="o">#########.</span>     
+                             <span class="y">!=##*########**##*!=!!</span>    <span class="o">#######..</span>        
+                              <span class="y">**##*#######***##*=</span>     <span class="o">######.</span>           
+                               <span class="y">**##*#######**</span>           <span class="o">#.</span>              
+                                 <span class="y">##**##</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                           #<span class="o">#########</span>                                   
+                          !#<span class="o">#########</span>                                   
+                           #<span class="o">#######</span>                                     
+                            #<span class="o">####</span>                                       
+                            *#<span class="o">##</span>                                        
+                             ##*   <span class="y">#==!*=;;</span>                             
+                             <span class="y">###**##*==**;=</span>                             
+                  <span class="g">*****</span><span class="y">#*#######**##**=!*!~=</span>                            
+                 <span class="g">#***</span><span class="y">!##*########**##*!=**=;;</span>                           
+                <span class="g">#####</span><span class="y">*###*#######***##*==**:=</span>                           
+               <span class="g">#####..</span><span class="y">!##*########**##*!=!*!:;</span>                          
+              <span class="g">#####..</span> <span class="y">**##*########**##*!=**==:</span>          <span class="o">##!!!</span>          
+              <span class="g">###.!!!!</span> <span class="y">**##*#######**###*==*!:=</span>        <span class="o">#####!!!</span>         
+                <span class="g">#!!!!!!</span> <span class="y">!##*########**##*!=!*!;;</span>        <span class="o">######!!!</span>       
+                 <span class="g">#!!!!!!</span><span class="y">*!##*########**##*!=**;=</span>         <span class="o">######!!!</span>      
+                  <span class="g">##!!!!.</span><span class="y">**##*########*###*==*!~=</span>         <span class="o">######!!!</span>     
+                   <span class="g">##!!.</span>  <span class="y">*##*########**##*!=**=;;</span>         <span class="o">######!!!</span>    
+                          <span class="y">*!##*########**##*==**:=</span>           <span class="o">#####!!!*</span>  
+                           <span class="y">**##*#######**###*=!*!:;</span>           <span class="o">######**</span>  
+                            <span class="y">*##*########**##*!=**==~</span>        <span class="o">########..</span>  
+                            <span class="y">!!##*########**##*==*!:=</span>     <span class="o">###########</span>    
+                             <span class="y">**##*#######**##*!=!*=</span>   <span class="o">#########.</span>        
+                              <span class="y">*##**#######**##*=!</span>    <span class="o">#######.</span>           
+                              <span class="y">==##*########*#</span>         <span class="o">###..</span>             
+                                <span class="y">*##*##</span>                                  
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                           #<span class="o">#########</span>                                   
+                           #<span class="o">#########</span>                                   
+                            #<span class="o">######</span>                                     
+                            #<span class="o">####</span>                                       
+                             #<span class="o">##</span>                                        
+                             *#*  <span class="y">**!=**==;</span>                             
+                            <span class="y">*##**###*=!**;=~</span>                            
+                   <span class="g">****</span><span class="y">**#######**###!=!*!:=</span>                            
+                  <span class="g">#**</span><span class="y">*##*#######**###*!!**;=;</span>                           
+                 <span class="g">####</span><span class="y">**##*#######**###*=!**:=</span>                           
+                <span class="g">####,,</span><span class="y">*##*########*###*!=**=;=</span>                          
+               <span class="g">####,,,</span><span class="y">=!##*#######**###*=!**;=:</span>          <span class="o">#!!!</span>           
+                <span class="g">#!!!!!!</span><span class="y">*##*########**###!=!*=:=</span>       <span class="o">#####!!!!</span>         
+                 <span class="g">#!!!!!!</span><span class="y">*##*#######**###*!!**;=;</span>       <span class="o">#####!!!!</span>        
+                  <span class="g">#!!!!!</span><span class="y">!*##*#######**###*=!*!:=</span>        <span class="o">#####!!!!</span>       
+                   <span class="g">#!!!!!</span><span class="y">*##*########**###!=**==;</span>        <span class="o">######!!!</span>      
+                    <span class="g">#!!..</span> <span class="y">!##*#######**###*=!**;=~</span>        <span class="o">######!!!</span>     
+                          <span class="y">!*##*#######**###*=!*!:=</span>         <span class="o">######!!!</span>    
+                           <span class="y">*##*########**###!=**;=;</span>         <span class="o">######!***</span>  
+                            <span class="y">=##*#######**###*=!*!:=</span>         <span class="o">########,,</span>  
+                            <span class="y">*###*#######**###!=**=;;</span>     <span class="o">##########,</span>    
+                             <span class="y">*##*#######**###*=!**:</span>   <span class="o">#########,,</span>       
+                              <span class="y">!##*#######**###!=*</span>    <span class="o">#######,,</span>          
+                              <span class="y">**#*########*##</span>        <span class="o">####,,</span>             
+                                <span class="y">##*##</span>                  <span class="o">,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                            <span class="o">#########</span>                                   
+                           *<span class="o">#########</span>                                   
+                            #<span class="o">######</span>                                     
+                            !#<span class="o">####</span>                                      
+                             #<span class="o">##</span>                                        
+                              ##= <span class="y">*!!!**===</span>                             
+                            <span class="y">###**###!=**!:=:</span>                            
+                    <span class="g">**</span><span class="y">**########*###*!!**!;=</span>                            
+                   <span class="g">#*</span><span class="y">*##*#######*####*=!**:=;</span>                           
+                  <span class="g">####</span><span class="y">##*########*###*!!**!:=</span>                           
+                 <span class="g">####,</span><span class="y">*##*#######**###*=!**;=;</span>                          
+                 <span class="g">###,,,</span><span class="y">*#*########**###!=**!:=:</span>          <span class="o">****</span>           
+                 <span class="g">#*****</span><span class="y">*##*########*###*!!**===</span>      <span class="o">#####****</span>          
+                  <span class="g">##****</span><span class="y">*##*#######*####!=**!:=:</span>      <span class="o">#####****</span>         
+                   <span class="g">#*****</span><span class="y">*#*########*###*!!**=;=</span>       <span class="o">#####****</span>        
+                    <span class="g">#****</span><span class="y">*##*#######**###*=!**:=;</span>       <span class="o">#####****</span>       
+                     <span class="g">#*..</span> <span class="y">*#*########**##*!!**!;=</span>        <span class="o">#####****</span>      
+                          <span class="y">*##*########*###*!!**;=;</span>        <span class="o">#####****</span>     
+                           <span class="y">*##*#######**###!=**!:=-</span>        <span class="o">#####*****</span>   
+                            <span class="y">*#*########*###*!!**===</span>         <span class="o">######**,</span>   
+                            <span class="y">*##*#######**###*=!*!:=:</span>     <span class="o">#########,,</span>    
+                             <span class="y">!#**#######*###*!!**!=</span>   <span class="o">##########,</span>       
+                             <span class="y">!##*#######**###*=**</span>   <span class="o">########,,</span>          
+                              <span class="y">*##*#######*###</span>       <span class="o">#####,,</span>             
+                                  <span class="y">##</span>                 <span class="o">#,,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                            #<span class="o">########</span>                                   
+                            #<span class="o">########</span>                                   
+                            *<span class="o">######</span>                                     
+                             #<span class="o">####</span>                                      
+                             !<span class="o">##</span>-                                       
+                              ##* <span class="y">**!*#*;==</span>                             
+                           <span class="y">*###*####!!**!:!:</span>                            
+                     <span class="g">*</span><span class="y">**############*!*#*===</span>                            
+                    <span class="g">#</span><span class="y">!##*#######*####!!***:!;</span>                           
+                   <span class="g">###</span><span class="y">##*########*###*!***=;=:</span>                          
+                  <span class="g">####</span><span class="y">*##*#######*####*!***:!;</span>                          
+                  <span class="g">###,,</span><span class="y">*#*########*###*!!**=;!:</span>          <span class="o">***</span>            
+                  <span class="g">##***</span><span class="y">=##*############*!***:=;</span>      <span class="o">###*****</span>           
+                   <span class="g">##***</span><span class="y">*#*########*####!!**=;!:</span>    <span class="o">######****</span>          
+                    <span class="g">#****</span><span class="y">##*############*!*#*;==</span>     <span class="o">######****</span>         
+                     <span class="g">#*..</span><span class="y">*##########*####!!**!:!~</span>     <span class="o">######****</span>        
+                      <span class="g">#..</span> <span class="y">*#*############*!*#*;==</span>       <span class="o">#####****</span>       
+                          <span class="y">*##*#######*####!!**!:!~</span>       <span class="o">#####****</span>      
+                           <span class="y">!#*########*###*!*#*;==</span>       <span class="o">######****</span>     
+                           <span class="y">!##*#######*####!!**!:!~</span>        <span class="o">#####****</span>    
+                            <span class="y">!#*########*###*!***===</span>      <span class="o">#######,,,,</span>    
+                             <span class="y">##*############!!***:!</span>   <span class="o">###########*</span>      
+                             <span class="y">*##########*###*!*#*</span>  <span class="o">#########,,</span>          
+                              <span class="y">##*############</span>      <span class="o">######,,</span>             
+                                 <span class="y">###</span>                <span class="o">##,,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                            #<span class="o">########</span>                                   
+                            *<span class="o">########</span>                                   
+                             #<span class="o">#####</span>                                     
+                             *<span class="o">####</span>                                      
+                              #<span class="o">##</span>                                       
+                              *##<span class="y">***!*#*;=!:</span>                            
+                           <span class="y">########*!!##=;!;</span>                            
+                      <span class="y">**############!!*#*;=!:</span>                           
+                     <span class="g">#</span><span class="y">##############*!!##!;!:</span>                           
+                    <span class="g">##</span><span class="y">!#*############*!*#*;=!:</span>                          
+                   <span class="g">####</span><span class="y">##############*!!##!;!:</span>                          
+                   <span class="g">###,</span><span class="y">!#*############!!*#*;=!:</span>          <span class="o">**</span>             
+                    <span class="g">##**</span><span class="y">##############*!!##!;!:</span>     <span class="o">###*****</span>            
+                    <span class="g">##**</span><span class="y">!#*############*!*#*;=!;</span>   <span class="o">#####*****</span>           
+                     <span class="g">#***</span><span class="y">##*###########*!!*#!;!:</span>    <span class="o">#####*****</span>          
+                      <span class="g">##.</span><span class="y">!#*############*!*#*;=!:</span>    <span class="o">#####*****</span>         
+                       <span class="g">..</span> <span class="y">##*############!!##!;!;</span>     <span class="o">#####*****</span>        
+                          <span class="y">*#*############*!*#*;=!;</span>     <span class="o">#####*****</span>       
+                           <span class="y">##############*!!##!;!;</span>      <span class="o">#####*****</span>      
+                           <span class="y">!#*############*!*#*;=!:</span>      <span class="o">#####**###</span>     
+                            <span class="y">*#*############!!##!;!;</span>     <span class="o">#########,,</span>     
+                            <span class="y">!#*############*!*#*;==</span>   <span class="o">#########,,*</span>      
+                             <span class="y">*#*############!!#*=</span>  <span class="o">#########,,</span>          
+                             <span class="y">!#*############!</span>     <span class="o">#######,,</span>             
+                                 <span class="y">#</span>                 <span class="o">##,,,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                             #<span class="o">*******</span>                                   
+                             $<span class="o">*******</span>                                   
+                             #<span class="o">*****</span>                                     
+                              #<span class="o">***</span>                                      
+                              #<span class="o">**</span>                                       
+                               ##<span class="y">**!!##!;!!;</span>                            
+                          <span class="y">*#$###$##*!*#*=;!=</span>                            
+                      <span class="y">#*#$$#$###$###!*##!;!!;</span>                           
+                      <span class="y">###$$##$##$$##*!*#*==!;</span>                           
+                     <span class="g">**</span><span class="y">#*#$$#$###$###!*##!;!=;</span>                          
+                    <span class="g">***</span><span class="y">#*#$$##$##$$##*!*#*==!:</span>                          
+                    <span class="g">***</span><span class="y">!#*#$$#$###$###!*##!;!=;</span>                         
+                     <span class="g">***</span><span class="y">###$$#####$$##*!*#*==!:</span>    <span class="o">********</span>             
+                      <span class="g">**</span><span class="y">*#*#$$#$###$###!*##!;!=;</span>  <span class="o">*********</span>             
+                      <span class="g">***</span><span class="y">###$$#####$$##*!*#*;!!~</span>   <span class="o">*********</span>            
+                       <span class="g">**</span><span class="y">!#*#$##$###$###!*##!;!=;</span>   <span class="o">*********</span>           
+                        <span class="g">.</span> <span class="y">#*#$$#####$$##*!*#*;!!~</span>    <span class="o">*********</span>          
+                          <span class="y">*#*#$##$###$###!*##=;!=:</span>   <span class="o">**********</span>         
+                           <span class="y">#*#$$#####$$##*!*#*;!!:</span>    <span class="o">**********</span>        
+                           <span class="y">*#*$$##$###$###!*##=;!=:</span>    <span class="o">*********#</span>       
+                            <span class="y">#*#$$#####$$##*!##!;!!;</span>     <span class="o">*****###--</span>      
+                            <span class="y">*#*$$##$###$##*!*#*=;!:</span>  <span class="o">********----*</span>      
+                             <span class="y">#*#$$#####$$##*!##!;</span> <span class="o">************</span>          
+                             <span class="y">*#*$$##$###$##*</span>     <span class="o">********--</span>             
+                                                 <span class="o">*****--</span>                
+                                                  <span class="o">--</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                             #<span class="o">*******</span>                                   
+                             *<span class="o">*******</span>                                   
+                              #<span class="o">****</span>                                     
+                              #<span class="o">***</span>                                      
+                               #<span class="o">*</span>~                                      
+                               #<span class="y">**#!*##*;!!;</span>                            
+                         <span class="y">**#$##$$##*!##*;=!;;</span>                           
+                      <span class="y">#*#$##$##$$$#*!*##!;!=;</span>                           
+                      <span class="y">*##$$#$###$$##*!##*;!!:~</span>                          
+                      <span class="g">*</span><span class="y">#*$$##$##$$##*!###!;!=;</span>                          
+                     <span class="g">**</span><span class="y">###$$#$###$$##**##*;!!~</span>                          
+                     <span class="g">***</span><span class="y">#*$$##$##$$##*!###==!=;</span>                         
+                      <span class="g">**</span><span class="y">#*#$$#$##$$$##**##*;!!:</span>   <span class="o">*******</span>               
+                       <span class="g">*</span><span class="y">!#*$$#####$$##*!##*==!;;</span> <span class="o">*********</span>              
+                       <span class="g">**</span><span class="y">#!#$##$##$$$#*!*##!;!=;</span> <span class="o">**********</span>             
+                        <span class="g">*</span><span class="y">*##$$#$###$$##*!##*;=!::</span> <span class="o">**********</span>            
+                          <span class="y">#*$$##$##$$##*!*##!;!=;</span>  <span class="o">**********</span>           
+                          <span class="y">###$$#$###$$##*!##*;!!~</span>   <span class="o">**********</span>          
+                           <span class="y">#*$$##$##$$##*!###!=!=;</span>   <span class="o">**********</span>         
+                           <span class="y">###$$#$###$$##**##*;!!:</span>   <span class="o">**********</span>         
+                            <span class="y">#*$$##$##$$##*!##*==!=;</span>   <span class="o">******#####</span>       
+                            <span class="y">#*#$$#$##$$$##!*##*;!!;</span> <span class="o">********-----</span>       
+                            <span class="y">!##$$#$###$$##*!##*;!</span> <span class="o">*********-**</span>          
+                             <span class="y">#!#$##$##$$##*!</span>    <span class="o">********---</span>             
+                                                <span class="o">*****---</span>                
+                                                 <span class="o">*--</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                              $<span class="o">******</span>                                   
+                              $<span class="o">******</span>                                   
+                              #<span class="o">****</span>                                     
+                               <span class="o">***</span>                                      
+                               $<span class="o">*</span>*                                      
+                               !<span class="y">*##**##!;!!:~</span>                           
+                         <span class="y">*#$$#$*$##**##*;!*:;</span>                           
+                      <span class="y">**#$##$##$$##**##*==*!;</span>                           
+                       <span class="y">##$$#$##$$$##**##*;!!~;</span>                          
+                       <span class="y">#*$$#$$##$$##**##*=!*=;</span>                          
+                       <span class="y">#*#$$#$##$$$##**##!;!!::</span>                         
+                       <span class="g">*</span><span class="y">##$$#$##$$$##**##*;!*;;</span>                         
+                       <span class="g">*</span><span class="y">#!$$##$##$$##**##*==*!;</span>  <span class="o">**#####</span>                
+                        <span class="y">!##$$#$##$$$##**##*;!*:</span><span class="o">****######</span>               
+                        <span class="g">*</span><span class="y">#*$$#$$##$$##**##*=!*=;</span><span class="o">****######</span>              
+                         <span class="y">**#$##$##$$$#**###!;*!:~</span><span class="o">****#####</span>              
+                          <span class="y">##$$#$##$$$##**##*;!*:;</span><span class="o">*****#####</span>             
+                          <span class="y">#!$$##$##$$##**###==*!;</span> <span class="o">****######</span>            
+                           <span class="y">##$$#$##$$$##**##*;!!:;</span> <span class="o">****######</span>           
+                           <span class="y">#*$$#$$##$$##**##*==*=;</span>  <span class="o">****######</span>          
+                           <span class="y">**#$##$##$$$##**##!;*!:~</span> <span class="o">****#######</span>         
+                            <span class="y">##$$#$##$$$##**##*;!*;;</span><span class="o">*******##---</span>         
+                            <span class="y">#!$$##$##$$##**##*=!*</span><span class="o">********---##</span>          
+                            <span class="y">!##$$#$##$$$##*#</span>  <span class="o">*********---</span>              
+                                              <span class="o">******---</span>                 
+                                               <span class="o">**---</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                              *<span class="o">******</span>                                   
+                              !<span class="o">******</span>                                   
+                               $<span class="o">****</span>                                    
+                               $<span class="o">***</span>                                     
+                                <span class="o">**</span>                                      
+                               <span class="y">**#**###!=*!~;</span>                           
+                         <span class="y">*#$$#$$$##*###!;!*;=</span>                           
+                       <span class="y">#$$#$$#$$$##**##*=!*=;~</span>                          
+                       <span class="y">##$$#$##$$##**###!=*!~;</span>                          
+                       <span class="y">#*$$#$$#$$$##*###*;!*;=</span>                          
+                       <span class="y">!*#$##$#$$$##**###==*!::</span>                         
+                        <span class="y">##$$#$##$$$#**###!;*!:;</span>                         
+                        <span class="y">#!$$#$$#$$$##**##*=!*;=</span> <span class="o">#######</span>                 
+                         <span class="y">##$##$#$$$##**###==*!</span><span class="o">***######</span>                 
+                         <span class="y">##$$#$##$$$#**###!;**</span><span class="o">****######</span>                
+                         <span class="y">#!$$#$$#$$$##**##*=!*=</span><span class="o">****######</span>               
+                          <span class="y">##$##$#$$$##**###!=*!~</span><span class="o">****#####</span>               
+                          <span class="y">##$$#$##$$$##*###!;!*;</span><span class="o">****######</span>              
+                          <span class="y">*!$$#$$#$$$##**##*=!*=;</span><span class="o">****######</span>             
+                           <span class="y">##$$#$##$$##**###!=*!~;</span><span class="o">****######</span>            
+                           <span class="y">#*$$#$$#$$$##*###!;!*;=</span><span class="o">****#######</span>           
+                           <span class="y">**$$#$$#$$$##**###==*!;</span><span class="o">*****#####-</span>           
+                            <span class="y">##$$#$##$$##**###!=*</span><span class="o">*******-----#</span>           
+                            <span class="y">#*$$#$$#$$$##*##</span> <span class="o">***********--</span>              
+                                             <span class="o">******----</span>                 
+                                              <span class="o">**----</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                               $<span class="o">*****</span>                                   
+                               $<span class="o">*****</span>                                   
+                               #<span class="o">****</span>                                    
+                                <span class="o">***</span>                                     
+                                $<span class="o">*</span>;                                     
+                               <span class="y">*$#**$##==*!~=</span>                           
+                         <span class="y">$#$$$$$$##*$##!=**;=</span>                           
+                       <span class="y">#$$#$$#$$$##*###*=**!;;</span>                          
+                       <span class="y">##$##$#$$$##**$##==*!~=</span>                          
+                       <span class="y">**$$#$$$$$$##*$##!=**:=</span>                          
+                        <span class="y">#$$#$$#$$$##*###!=**!;:</span>                         
+                        <span class="y">##$##$#$$$##**$#*==*!~=</span>                         
+                        <span class="y">**$$#$$$$$$##*$##!=**;=</span> <span class="o">#####</span>                   
+                         <span class="y">*$$#$$#$$$##*###!=**</span><span class="o">***######</span>                  
+                         <span class="y">##$#$$#$$$##**$#*==*</span><span class="o">***######</span>                  
+                         <span class="y">##$$#$$$$$$#**$##!=*</span><span class="o">****######</span>                 
+                          <span class="y">*$$#$$#$$$##*###!=**</span><span class="o">****######</span>                
+                          <span class="y">##$#$$#$$$##**$#*=!*!</span><span class="o">***######</span>                
+                          <span class="y">##$$#$$$$$$#**$##!=**</span><span class="o">****######</span>               
+                          <span class="y">=!$$#$$#$$$##*###!=**=</span><span class="o">***#######</span>              
+                           <span class="y">##$#$$#$$$##*#$#*=!*!</span><span class="o">****######</span>              
+                           <span class="y">##$$#$$$$$$#**$##!=**:</span><span class="o">****######</span>             
+                           <span class="y">**$$#$$$$$$##*###!=*</span><span class="o">******-------</span>            
+                            <span class="y">#$$#$$#$$$##*###</span><span class="o">**********##-</span>               
+                                            <span class="o">******----</span>                  
+                                            <span class="o">***-----</span>                    
+                                             <span class="o">-</span>                          
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                <span class="o">*****</span>                                   
+                                <span class="o">*****</span>                                   
+                                <span class="o">****</span>                                    
+                                $<span class="o">**</span>                                     
+                                *<span class="o">*</span>#                                     
+                               <span class="y">*##*#$#*=!*!~=</span>                           
+                        <span class="y">*$#$$$$$$#*#$##==**:=~</span>                          
+                       <span class="y">##$#$$$$$$##*$##!=**=;;</span>                          
+                       <span class="y">*#$##$$$$$##*#$#*=!*!~=</span>                          
+                        <span class="y">!$$#$$$$$##*#$#*=!*!:=</span>                          
+                        <span class="y">#$$#$$$$$$#**$##!=**;=:</span>                         
+                        <span class="y">##$#$$$$$$##*$$#*=**!;=</span>                         
+                        <span class="y">!*$##$$$$$##*#$#*=!*!~=</span> <span class="o">####</span>                    
+                         <span class="y">*$$#$$$$$##*#$##=!</span><span class="o">***######</span>                    
+                         <span class="y">#$$#$$$$$$#**$##!=</span><span class="o">***#######</span>                   
+                         <span class="y">##$##$$$$$##*#$#*=*</span><span class="o">***######</span>                   
+                          <span class="y">*$$#$$$$$##*#$#*=!</span><span class="o">****######</span>                  
+                          <span class="y">*$$#$$$$$$#**$##!=*</span><span class="o">***######</span>                  
+                          <span class="y">##$#$$$$$$##*$$#*=*</span><span class="o">****######</span>                 
+                          <span class="y">*#$##$$$$$##*#$#*=!*</span><span class="o">**########</span>                
+                           <span class="y">!$$#$$$$$##*#$#*==*</span><span class="o">****######</span>                
+                           <span class="y">#$$#$$$$$$#**$##!=**</span><span class="o">***##$#$$$</span>               
+                           <span class="y">##$#$$$$$$##*#$#*=</span><span class="o">******$$----</span>               
+                           <span class="y">**$##$$$$$##*#$#</span><span class="o">*******---###</span>                
+                                          <span class="o">******------</span>                  
+                                           <span class="o">***-----</span>                     
+                                           <span class="o">---</span>                          
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                $<span class="o">****</span>                                   
+                                $<span class="o">****</span>                                   
+                                #<span class="o">***</span>                                    
+                                 <span class="o">**</span>                                     
+                                 <span class="o">**</span>                                     
+                              <span class="y">!!##*$$#*=*#*~=</span>                           
+                        <span class="y">!$#$$$$$$#*$$##=!#*;=:</span>                          
+                        <span class="y">#$#$$$$$$#*#$##!!**;==</span>                          
+                        <span class="y">*$#$$$$$$###$##!=**=:=</span>                          
+                        <span class="y">*$##$$$$$##*$$#*=*#!~=~</span>                         
+                        <span class="y">#$$#$$$$$$#*$$##=!#*;=:</span>                         
+                        <span class="y">*#$#$$$$$$#*#$##!!**;==</span>                         
+                         <span class="y">#$#$$$$$$###$##!=**=:=</span> <span class="o">##</span>                      
+                         <span class="y">*$##$$$$$##*$$#*=</span><span class="o">**#######</span>                     
+                         <span class="y">#$##$$$$$##*$$##=</span><span class="o">**#######</span>                     
+                         <span class="y">*$$#$$$$$$#*#$##!</span><span class="o">***######</span>                     
+                          <span class="y">#$#$$$$$$###$##!=</span><span class="o">**#######</span>                    
+                          <span class="y">*$#$$$$$$###$##*=</span><span class="o">***#######</span>                   
+                          <span class="y">#$##$$$$$##*$$#*=</span><span class="o">***#######</span>                   
+                          <span class="y">#$$#$$$$$$#*#$##!!</span><span class="o">***#######</span>                  
+                          <span class="y">*#$#$$$$$$###$##!!</span><span class="o">***#######</span>                  
+                           <span class="y">#$#$$$$$$###$##*=*</span><span class="o">***####$$$</span>                 
+                           <span class="y">!$##$$$$$##*$$#*=</span><span class="o">****$$$$$~~</span>                 
+                           <span class="y">#$$#$$$$$$#*$$#</span><span class="o">******~~~~~##</span>                 
+                                         <span class="o">*****~~~~~~</span>                    
+                                         <span class="o">***~~~~~~</span>                      
+                                          <span class="o">~~~</span>                           
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                 <span class="o">!!!!</span>                                   
+                                 <span class="o">!!!!</span>                                   
+                                 <span class="o">!!!</span>                                    
+                                 $<span class="o">!!</span>                                    
+                                 #<span class="o">!</span>!                                    
+                              <span class="y">!$###$$#!!*#!:!</span>                           
+                        <span class="y">!$#$$$$$###$$#*=*#*:=;</span>                          
+                        <span class="y">#$*$$$$$$##$$##!!#*;==</span>                          
+                        <span class="y">*$#$$$$$$##$$##!!#*=;=~</span>                         
+                        <span class="y">#$#$$$$$$###$$#!!##!:!:</span>                         
+                        <span class="y">*$##$$$$$###$$#!!*#!:!:</span>                         
+                         <span class="y">$$#$$$$$###$$#*=*#*:=;</span>                         
+                         <span class="y">#$*$$$$$$##$$#*!!#*;==</span>                         
+                         <span class="y">*$*$$$$$$##$$##</span><span class="o">!!$$$$$$$</span>                       
+                         <span class="y">#$#$$$$$$###$$#</span><span class="o">!!!$$$$$$</span>                       
+                         <span class="y">*$##$$$$$###$$#</span><span class="o">!!!$$$$$$$</span>                      
+                          <span class="y">$$#$$$$$###$$#*</span><span class="o">!!$$$$$$$</span>                      
+                          <span class="y">#$#$$$$$###$$##</span><span class="o">!!!$$$$$$</span>                      
+                          <span class="y">#$*$$$$$$##$$##</span><span class="o">!!!$$$$$$$</span>                     
+                          <span class="y">*$#$$$$$$###$##!</span><span class="o">!!$$$$$$$</span>                     
+                          <span class="y">#$#$$$$$$###$$#!</span><span class="o">!!!$$$$$$$</span>                    
+                          <span class="y">*$##$$$$$###$$#*</span><span class="o">!!!$$$$$$$</span>                    
+                           <span class="y">$$#$$$$$###$$#*</span><span class="o">!!!$$$$$$$$</span>                   
+                           <span class="y">#$*$$$$$$##$$</span><span class="o">!!!!!~~~~~~~~</span>                   
+                                        <span class="o">!!!!!~~~~~~</span>                     
+                                        <span class="o">!!~~~~~~~</span>                       
+                                        <span class="o">!~~~~~</span>                          
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                 $<span class="o">!!!</span>                                   
+                                 #<span class="o">!!!</span>                                   
+                                 #<span class="o">!!</span>                                    
+                                  <span class="o">!!</span>                                    
+                                  <span class="o">!</span>#                                    
+                              <span class="y">!$$#$$##*!##*:!</span>                           
+                        <span class="y">*$#$$$$$$##$$#*!*#*:!=~</span>                         
+                        <span class="y">!$*$$$$$$##$$#*!*#*;==:</span>                         
+                        <span class="y">*$*$$$$$$##$$#*!*#*;=!:</span>                         
+                         <span class="y">$#$$$$$$$#$$##!!##=;!-</span>                         
+                         <span class="y">$#$$$$$$$#$$##!!##!:!:</span>                         
+                         <span class="y">$$#$$$$$$#$$##!!##!:!;</span>                         
+                         <span class="y">#$#$$$$$$##$$#*!*#*:!=~</span>                        
+                         <span class="y">#$#$$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">:</span>                        
+                         <span class="y">*$*$$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">:</span>                        
+                         <span class="y">*$*$$$$$$##$$#</span><span class="o">!!$$$$$$$</span>                        
+                          <span class="y">$#$$$$$$$#$$#</span><span class="o">!!$$$$$$$</span>                        
+                          <span class="y">$#$$$$$$$#$$#</span><span class="o">!!$$$$$$$</span>                        
+                          <span class="y">$##$$$$$$#$$#</span><span class="o">!!!$$$$$$$</span>                       
+                          <span class="y">#$#$$$$$$##$$#</span><span class="o">!!$$$$$$$</span>                       
+                          <span class="y">#$#$$$$$$##$$#</span><span class="o">!!$$$$$$$</span>                       
+                          <span class="y">*$*$$$$$$##$$#</span><span class="o">!!$$$$$$$$</span>                      
+                          <span class="y">*$*$$$$$$##$$#</span><span class="o">!!$$$$$$$$</span>                      
+                           <span class="y">$#$$$$$$##$$</span><span class="o">!!!~~~~~~~~</span>                      
+                                      <span class="o">!!!!!$~~~~~</span>                       
+                                      <span class="o">!!~~~~~~~</span>                         
+                                       <span class="o">~~~~~~~</span>                          
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                  <span class="o">!!!</span>                                   
+                                  <span class="o">!!!</span>                                   
+                                  <span class="o">!!</span>                                    
+                                  $<span class="o">!</span>:                                   
+                                  $<span class="o">!</span>;                                   
+                              <span class="y">$$##$$$#!!##!:!</span>                           
+                         <span class="y">$*$$$$$##$$$#!!##*:!=:</span>                         
+                         <span class="y">$*$$$$$##$$$#!!##*:!!:</span>                         
+                         <span class="y">$*$$$$$##$$$$*!##*;=!:</span>                         
+                         <span class="y">$#$$$$$###$$$*!*#*;=!-</span>                         
+                         <span class="y">$#$$$$$$##$$$*!*#*;=!~</span>                         
+                         <span class="y">##$$$$$$##$$$#!*#*=;!:-</span>                        
+                         <span class="y">#$$$$$$$##$$$#!*##=;!;~</span>                        
+                         <span class="y">#$$$$$$$##$$</span><span class="o">!$$$$$$$</span><span class="y">!=:</span>                        
+                         <span class="y">#$#$$$$$##$$</span><span class="o">!$$$$$$$</span><span class="y">!=:</span>                        
+                         <span class="y">*$#$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">!:</span>                        
+                          <span class="y">$#$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">!:</span>                        
+                          <span class="y">$*$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">!:</span>                        
+                          <span class="y">$*$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">!~</span>                        
+                          <span class="y">$*$$$$$###$$</span><span class="o">!$$$$$$$$</span><span class="y">:</span>                        
+                          <span class="y">$#$$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">;~</span>                       
+                          <span class="y">##$$$$$$##$$</span><span class="o">!!$$$$$$$</span><span class="y">;:</span>                       
+                          <span class="y">##$$$$$$##$$</span><span class="o">!$$$$$$$$</span><span class="y">=:</span>                       
+                           <span class="y">$$$$$$$##$</span><span class="o">!!~~~~~~~~~</span>                        
+                                     <span class="o">!!!$$$-~~~</span>                         
+                                     <span class="o">!~~~~~~~~</span>                          
+                                     <span class="o">~~~~~~~</span>                            
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                  *<span class="o">!!</span>                                   
+                                  *<span class="o">!!</span>                                   
+                                  !<span class="o">!</span>*                                   
+                                   <span class="o">!</span>*                                   
+                                   <span class="o">!</span>*                                   
+                             <span class="y">!$$$#$$##!*##=;!</span>                           
+                         <span class="y">$*$$$$$$#$$##!*##!:!!:</span>                         
+                         <span class="y">$*$$$$$$#$$##!*##!:!!:</span>                         
+                         <span class="y">$*$$$$$$#$$##!*##!;!!~</span>                         
+                         <span class="y">$*$$$$$$#$$$#**##*;!!-</span>                         
+                         <span class="y">#*$$$$$$#$$$#**##*;!!~~</span>                        
+                         <span class="y">##$$$$$$#$$$#**##*;!!:~</span>                        
+                         <span class="y">##$$$$$$#$$$#*!##*;=!::</span>                        
+                         <span class="y">##$$$$$$#$</span><span class="o">!$$$$$$$</span><span class="y">==!;:</span>                        
+                         <span class="y">##$$$$$$#$</span><span class="o">!$$$$$$$</span><span class="y">=;!;:</span>                        
+                         <span class="y">##$$$$$$#$</span><span class="o">!$$$$$$$$</span><span class="y">;!;;</span>                        
+                         <span class="y">*#$$$$$$#$</span><span class="o">!!$$$$$$$</span><span class="y">;!;;</span>                        
+                         <span class="y">*$$$$$$$#$</span><span class="o">!!$$$$$$$</span><span class="y">;!=;</span>                        
+                         <span class="y">*$$$$$$$$$</span><span class="o">!!$$$$$$$</span><span class="y">;!=;</span>                        
+                          <span class="y">$#$$$$$$#$</span><span class="o">!$$$$$$$</span><span class="y">;!=:</span>                        
+                          <span class="y">$#$$$$$$#$</span><span class="o">!$$$$$$$</span><span class="y">:!!:</span>                        
+                          <span class="y">$#$$$$$$#$</span><span class="o">!$$$$$$$$</span><span class="y">!!~</span>                        
+                          <span class="y">$#$$$$$$#$</span><span class="o">!$$$$$$$$</span><span class="y">!!~</span>                        
+                           <span class="y">#$$$$$$#</span><span class="o">!~~~~~~~~~</span>                           
+                                   <span class="o">!!$$$$$$--</span>                           
+                                   <span class="o">!~~~~~~~~</span>                            
+                                   <span class="o">~~~~~~~~</span>                             
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">!!</span>                                   
+                                   <span class="o">!!</span>                                   
+                                   <span class="o">!!</span>                                   
+                                   <span class="o">!!</span>-                                  
+                                   <span class="o">!!</span>~                                  
+                            <span class="y">!!$$$$$$#*!###!;!</span>                           
+                         <span class="y">#*$$$$$$$$$#*!###!;!=:~</span>                        
+                         <span class="y">#*$$$$$$$$$#*!###!;!!~~</span>                        
+                         <span class="y">#*$$$$$$$$$#*!###!;!!-~</span>                        
+                         <span class="y">#*$$$$$$$$$##!###!;!!-:</span>                        
+                         <span class="y">#*$$$$$$$$$##!*##!;!!-:</span>                        
+                         <span class="y">#*$$$$$$$$$##!*##!;!!-:</span>                        
+                         <span class="y">#*$$$$$$$$$##!*##!;!!-:</span>                        
+                         <span class="y">#*$$$$$$</span><span class="o">!$$$$$$$</span><span class="y">#!;!!~:</span>                        
+                         <span class="y">#*$$$$$$</span><span class="o">!$$$$$$$</span><span class="y">#!;!!~:</span>                        
+                         <span class="y">#*$$$$$$</span><span class="o">!$$$$$$$,</span><span class="y">!;!!~:</span>                        
+                         <span class="y">#*$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">!;!!:;</span>                        
+                         <span class="y">#*$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">!;!!:;</span>                        
+                         <span class="y">##$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">!;!!:;</span>                        
+                         <span class="y">##$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">!;!!;;</span>                        
+                         <span class="y">##$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">!;!!;;</span>                        
+                         <span class="y">##$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">*;=!;;</span>                        
+                         <span class="y">##$$$$$$</span><span class="o">!$$$$$$$$</span><span class="y">*;=!;;</span>                        
+                           <span class="y">$$$$$$</span><span class="o">~~~~~~~~~</span><span class="y">*;=</span>                           
+                                 <span class="o">!$$$$$$$$</span>                              
+                                  <span class="o">~~~~~~~,</span>                              
+                                  <span class="o">~~~~~~~</span>                               
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">,,</span>                                  
+                                    <span class="o">,,</span>                                  
+                                    <span class="o">,,</span>                                  
+                                    <span class="o">,,</span>                                  
+                                   !<span class="o">=,</span>                                  
+                            <span class="y">!$$$$$$$$**#$#=!!</span>                           
+                          <span class="y">#$$$$$$$$$$**#$#=;*!-;</span>                        
+                         <span class="y">*#$$$$$$$$$$**#$#=;*!-;</span>                        
+                         <span class="y">#*$$#$$$$$$$**#$#=;*!-;</span>                        
+                         <span class="y">#*$$#$$$$$$$**#$#=;*!-;</span>                        
+                         <span class="y">#*$$#$$$$$$$**#$#=;*!~;</span>                        
+                         <span class="y">#*$$#$$$$$$$**#$#=;*!~;</span>                        
+                         <span class="y">#*$$#$$$$$$$**#$*=;*!~;</span>                        
+                         <span class="y">#*$$$$</span><span class="o">=$$$$$$,</span><span class="y">#$*==*!~;</span>                        
+                         <span class="y">##$$$$</span><span class="o">=$$$$$$,</span><span class="y">$$*==*!~:</span>                        
+                         <span class="y">##$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!~:</span>                        
+                         <span class="y">##$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!~:</span>                        
+                         <span class="y">##$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!~:</span>                        
+                         <span class="y">$#$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!~:</span>                        
+                         <span class="y">$#$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!::</span>                        
+                         <span class="y">$#$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!::</span>                        
+                         <span class="y">$$$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!::</span>                        
+                         <span class="y">$$$$$$</span><span class="o">$$$$$$$,</span><span class="y">$$*==*!::</span>                        
+                            <span class="y">$$$</span><span class="o">::::::::</span><span class="y">$$*==*!</span>                          
+                               <span class="o">$$$$$$$,</span>                                 
+                               <span class="o">::::::::</span>                                 
+                                <span class="o">:::::::</span>                                 
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">,,</span>~                                 
+                                    <span class="o">,,</span>~                                 
+                                    $<span class="o">,</span>-                                 
+                                    $<span class="o">,</span>,                                 
+                                    $<span class="o">,</span>                                  
+                            <span class="y">!#$$$$$$#**$##=!</span>                            
+                          <span class="y">#$$#$$$$$$#**$##==*!~;</span>                        
+                          <span class="y">#$$#$$$$$$#**$##==*!~;</span>                        
+                          <span class="y">#$$#$$$$$$#**$##==*!-;</span>                        
+                          <span class="y">*$$#$$$$$$#*#$#*==*!~;</span>                        
+                         <span class="y">**$$$$$$$$$#*#$#*;!*=~;</span>                        
+                         <span class="y">##$$$$$$$$$#*#$#*;!*=~;</span>                        
+                         <span class="y">##$$$$$$$$##*#$#*;!*=:;</span>                        
+                         <span class="y">#$$$$</span><span class="o">$$$$$$$,</span><span class="y">#$#*;!*=::</span>                        
+                         <span class="y">#$$$</span><span class="o">$$$$$$$,,</span><span class="y">#$#!;!*;;:</span>                        
+                         <span class="y">#$$$</span><span class="o">$$$$$$$,,</span><span class="y">###!;!*;;~</span>                        
+                         <span class="y">#$$$</span><span class="o">$$$$$$$,,</span><span class="y">###!;!*;;~</span>                        
+                         <span class="y">#$$#</span><span class="o">$$$$$$$,,</span><span class="y">$##!;**;;-</span>                        
+                         <span class="y">#$$#</span><span class="o">$$$$$$$,</span><span class="y">*###!;**:;</span>                         
+                         <span class="y">#$$</span><span class="o">$$$$$$$$,</span><span class="y">*$##=;**:;</span>                         
+                         <span class="y">#$$</span><span class="o">$$$$$$$$,</span><span class="y">*$##==**:;</span>                         
+                         <span class="y">*$$</span><span class="o">$$$$$$$$,</span><span class="y">*$##==**:;</span>                         
+                         <span class="y">*$$</span><span class="o">@@@@@@@@,</span><span class="y">*$##==**:=</span>                         
+                            <span class="o">::::::::,,</span><span class="y">$##==**~</span>                          
+                            <span class="o">--$$$$$,,,</span>                                  
+                             <span class="o">::::::::,</span>                                  
+                              <span class="o">:::::::,</span>                                  
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">,,,</span>                                 
+                                    <span class="o">,,,</span>                                 
+                                     <span class="o">,,</span>                                 
+                                    #<span class="o">,</span>!                                 
+                                    #<span class="o">,</span>=                                 
+                            <span class="y">!#$$$$$$#*#$#*=</span>                             
+                          <span class="y">#$$#$$$$$$#*#$#*==*!~=</span>                        
+                          <span class="y">#$$#$$$$$##*#$#*=!*!~=</span>                        
+                          <span class="y">#$$#$$$$$##*$$#*=!*=~=</span>                        
+                          <span class="y">*$$$$$$$$##*$$#!=**=~=</span>                        
+                          <span class="y">#$$$$$$$$##*$$#!=**=:;</span>                        
+                          <span class="y">#$$$$$$$$##*$$#!=**=:;</span>                        
+                         <span class="y">#$$#$$$$$$##*$##!=**=;:</span>                        
+                         <span class="y">#$$</span><span class="o">$$$$$$$,</span><span class="y">**$##!=**;;:</span>                        
+                         <span class="y">#$</span><span class="o">$$$$$$$$,</span><span class="y">**$##==**;;:</span>                        
+                         <span class="y">#$</span><span class="o">$$$$$$$,,</span><span class="y">*#$#*==**:=-</span>                        
+                         <span class="y">#$</span><span class="o">$$$$$$$,,</span><span class="y">*#$#*==*!~=</span>                         
+                         <span class="y">#$</span><span class="o">$$$$$$$,,</span><span class="y">*$$#*=!*!~=</span>                         
+                         <span class="y">#</span><span class="o">$$$$$$$$,</span><span class="y">#*$$#!=!*=~=</span>                         
+                         <span class="y">#</span><span class="o">$$$$$$$,,</span><span class="y">#*$$#!=**=~=</span>                         
+                        <span class="y">*$</span><span class="o">$$$$$$$,,</span><span class="y">#*$$#!=**=:=</span>                         
+                        <span class="y">#$</span><span class="o">$$$$$$$,,</span><span class="y">#*$##!=**=:;</span>                         
+                        <span class="y">#</span><span class="o">@@@@@@@@@,</span><span class="y">**$##!=**=;:</span>                         
+                         <span class="o">::::::::,,,</span><span class="y">*$##!=**;;</span>                          
+                          <span class="o">:::-$$$,,,</span>                                    
+                           <span class="o">::::::::,</span>                                    
+                             <span class="o">::::::,</span>                                    
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">---</span>!                                
+                                    <span class="o">---</span>;                                
+                                     <span class="o">--</span>:                                
+                                     <span class="o">--</span>                                 
+                                     #<span class="o">-</span>                                 
+                            <span class="y">$#$$$$$$#*$$#*!</span>                             
+                          <span class="y">*$$#$$$$$$#*$$#*=!*!~=~</span>                       
+                          <span class="y">#$$$$$$$$$#*$$#*=!*!~=-</span>                       
+                          <span class="y">#$$$$$$$$$#*$##*=**!~=-</span>                       
+                          <span class="y">#$$$$$$$$$*#$##!=**=:=</span>                        
+                          <span class="y">#$#$$$$$$$*#$##==**=;;</span>                        
+                          <span class="y">#$#$$$$$$#*$$#*=!**;;;</span>                        
+                         <span class="y">*$$#$$$$$$#*$$#*=!*!:=;</span>                        
+                         <span class="y">#</span><span class="o">@@@@@@@--</span><span class="y">#*$$#*=!*!~=:</span>                        
+                         <span class="o">@@@@@@@---</span><span class="y">#*$$#*=**!~=-</span>                        
+                         <span class="o">@@@@@@@--</span><span class="y">$##$##!=**!~=-</span>                        
+                         <span class="o">@@@@@@@--</span><span class="y">$*#$##!=**=:=</span>                         
+                        <span class="o">@@@@@@@@--</span><span class="y">$*#$##==**=;=</span>                         
+                        <span class="o">@@@@@@@--</span><span class="y">$#*#$#*=!**;;;</span>                         
+                        <span class="o">@@@@@@@--</span><span class="y">$#*$$#*=!*!:=;</span>                         
+                       <span class="o">@@@@@@@@--</span><span class="y">$#*$$#*=!*!~=:</span>                         
+                       <span class="o">@@@@@@@---</span><span class="y">$#*$$#*=**!~=~</span>                         
+                       <span class="o">@@@@@@@---</span><span class="y">$##$##!=**!~=~</span>                         
+                      <span class="o">:::::::::---</span><span class="y">*#$##!=**=:=</span>                          
+                        <span class="o">::::-@-----</span>                                     
+                          <span class="o">::::::---</span>                                     
+                           <span class="o">:::::::</span>                                      
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">----</span>                                
+                                    <span class="o">----</span>                                
+                                     <span class="o">---</span>                                
+                                     <span class="o">--</span>!                                
+                                     $<span class="o">-</span>=                                
+                            <span class="y">$#$$$$$###$$$*!</span>                             
+                           <span class="y">$$#$$$$$###$$$*=*#*~=:</span>                       
+                           <span class="y">$$$$$$$$###$$#!=*#!~=:</span>                       
+                          <span class="y">#$$$$$$$$##$$$#!=*#=:=-</span>                       
+                          <span class="y">*$#$$$$$$##$$$#!!#*;:=~</span>                       
+                          <span class="y">#$#$$$$$###$$$*=!#*;==~</span>                       
+                          <span class="y">$$$$$$$$###$$$*=*#*:=;</span>                        
+                          <span class="y">$$$$$$$$###$$#!=*#!~=:</span>                        
+                        <span class="o">@@@@@@@--</span><span class="y">$###$$#!=*#=~=~</span>                        
+                        <span class="o">@@@@@@---</span><span class="y">$##$$$#!=**=:=~</span>                        
+                       <span class="o">@@@@@@@--</span><span class="y">$###$$$#=!#*;;=~</span>                        
+                       <span class="o">@@@@@@@--</span><span class="y">$###$$$*=*#*:==</span>                         
+                      <span class="o">@@@@@@@---</span><span class="y">$###$$#!=*#!~=;</span>                         
+                      <span class="o">@@@@@@@--</span><span class="y">$$###$$#!=*#!~=:</span>                         
+                     <span class="o">@@@@@@@---</span><span class="y">$$##$$$#!=**=:=,</span>                         
+                     <span class="o">@@@@@@@---</span><span class="y">$###$$$#=!#*;;=~</span>                         
+                     <span class="o">@@@@@@@--</span><span class="y">$$###$$$*=*#*:==-</span>                         
+                    <span class="o">@@@@@@@----</span><span class="y">$###$$#!=*#*:=;</span>                          
+                    <span class="o">::::::::----</span><span class="y">###$$#!=*#!~=:</span>                          
+                      <span class="o">:::::::----</span>                                       
+                        <span class="o">:::::::--</span>                                       
+                           <span class="o">:::::-</span>                                       
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">----</span>!                               
+                                    <span class="o">----</span>!                               
+                                     <span class="o">---</span>;                               
+                                      <span class="o">--</span>                                
+                                      <span class="o">--</span>                                
+                            <span class="y">$#$$$$$##!$$#!!</span>                             
+                           <span class="y">#$#$$$$$##$$$#!=*#!:=!</span>                       
+                           <span class="y">$$$$$$$$##$$##!!##!~!;</span>                       
+                           <span class="y">$$$$$$$###$$##!!#*;:!~</span>                       
+                          <span class="y">*$#$$$$$###$$#*=*#*;;=~</span>                       
+                          <span class="y">#$#$$$$$###$$#!=*#!:==:</span>                       
+                          <span class="y">$$$$$$$$##$$##!!*#!:=;~</span>                       
+                       <span class="o">@@</span> <span class="y">$$$$$$$$##$$##!!#*=:!:</span>                        
+                      <span class="o">@@@@@@@--</span><span class="y">$$###$$#*!*#*;:=-</span>                        
+                      <span class="o">@@@@@@---</span><span class="y">$$##$$$#!=*#*:==:</span>                        
+                     <span class="o">@@@@@@@---</span><span class="y">$$##$$##!=*#!:=;~</span>                        
+                     <span class="o">@@@@@@---</span><span class="y">$$$##$$##!!#*=:!:</span>                         
+                    <span class="o">@@@@@@@---</span><span class="y">$$###$$#*!!#*;:!~</span>                         
+                    <span class="o">@@@@@@@--</span><span class="y">$$$###$$#!=*#*;;=~</span>                         
+                   <span class="o">@@@@@@@---</span><span class="y">$$$##$$##!=*#!:==~</span>                         
+                   <span class="o">@@@@@@@---</span><span class="y">$$$##$$##!!##=~!;-</span>                         
+                  <span class="o">@@@@@@@---</span><span class="y">$$$###$$##!!#*;:!~</span>                          
+                  <span class="o">::@@@@@----</span><span class="y">$$###$$#*=*#*;;=~</span>                          
+                  <span class="o">@@:::::------</span><span class="y">##$$$#!=*#!:==:</span>                          
+                    <span class="o">::::::------</span>                                        
+                       <span class="o">:::::----</span>                                        
+                           <span class="o">::::</span>                                         
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">-----</span>                               
+                                    <span class="o">-----</span>,                              
+                                     <span class="o">----</span>                               
+                                      <span class="o">--</span>!                               
+                                      $<span class="o">-</span>~                               
+                            <span class="y">$#$$$$$$#$$##!</span>                              
+                           <span class="y">*$$$$$$$##$$##!!##!:!!</span>                       
+                           <span class="y">$$$$$$$$##$$#*!!##!:!=:</span>                      
+                           <span class="y">$#$$$$$##$$$#*!*#*=;!:~</span>                      
+                           <span class="y">$#$$$$$##$$##*!*#!:=!-</span>                       
+                          <span class="y">$$$$$$$$##$$##!!##!:!=:</span>                       
+                          <span class="y">$#$$$$$$##$$#*!!##=:!=:</span>                       
+                     <span class="o">@@@@</span> <span class="y">$#$$$$$$#$$$#*!*#*;;!:-</span>                       
+                     <span class="o">@@@@@@---</span><span class="y">$$$##$$##!!*#!:=!~</span>                        
+                    <span class="o">@@@@@@----</span><span class="y">$$$##$$#*!!##!:!=:</span>                        
+                   <span class="o">@@@@@@@---</span><span class="y">$$$##$$$#*!*##=;!;~</span>                        
+                   <span class="o">@@@@@@----</span><span class="y">$$$##$$##*!*#*;;!~</span>                         
+                  <span class="o">@@@@@@@---</span><span class="y">$$$$##$$##!!##!:==~</span>                         
+                  <span class="o">@@@@@@---</span><span class="y">$$$$$##$$#*!!##!:!=:</span>                         
+                 <span class="o">@@@@@@@@--</span><span class="y">$$$$##$$$#*!*#*=;!:~</span>                         
+                 <span class="o">@@@@@@---</span><span class="y">$$$$$##$$##!!*#!:=!~</span>                          
+                <span class="o">@@@@@@@---</span><span class="y">$$$$$##$$##!!##!:!=:</span>                          
+               <span class="o">:::::@@------</span><span class="y">$$##$$$#*!!##=:!=:</span>                          
+                 <span class="o">-@@::--------</span><span class="y">##$$$#*!*#*;;!:~</span>                          
+                   <span class="o">:::::-------</span>                                         
+                      <span class="o">::::----</span>                                          
+                           <span class="o">::</span>                                           
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">~~~~~</span>#                              
+                                    <span class="o">~~~~~</span>*                              
+                                     <span class="o">~~~~</span>;                              
+                                      <span class="o">~~~</span>                               
+                                      #<span class="o">~</span>#                               
+                            <span class="y">$#$$$$$##$$$#!</span>                              
+                            <span class="y">$$$$$$$##$$##!*##!:!</span>                        
+                           <span class="y">#$$$$$$##$$$#*!*##=:!=:</span>                      
+                           <span class="y">$#$$$$$##$$$#!!##*;;!;:</span>                      
+                           <span class="y">$$$$$$$##$$##!*##!:=!-~</span>                      
+                          <span class="y">#$$$$$$##$$$#*!*##=:!=:</span>                       
+                          <span class="y">$#$$$$$##$$$#!!##*;;!;:</span>                       
+                    <span class="o">@@@@@</span> <span class="y">$$$$$$$##$$$#!!##*:=!~:</span>                       
+                   <span class="o">@@@@@@~~~</span><span class="y">$$$$##$$$##!*##=:!=~</span>                        
+                  <span class="o">@@@@@@~~~~</span><span class="y">$$$$##$$$#!!##*;;!;:</span>                        
+                  <span class="o">@@@@@@~~~~</span><span class="y">$$$$##$$##!!##*;=!~:</span>                        
+                 <span class="o">@@@@@@~~~~</span><span class="y">$$$$##$$$$#!*##!:!=~</span>                         
+                <span class="o">@@@@@@@~~~</span><span class="y">$$$$$##$$$#*!##*;;!;:</span>                         
+                <span class="o">@@@@@@~~~~</span><span class="y">$$$$$##$$##!!##*;=!::</span>                         
+               <span class="o">@@@@@@~~~~</span><span class="y">$$$$$##$$$##!*##!:!=-</span>                          
+              <span class="o">@@@@@@@~~~</span><span class="y">#$$$$$##$$$#*!*#*=:!=:</span>                          
+             <span class="o">@@@@@@@~~~~</span><span class="y">$$$$$$##$$##!!##*;=!::</span>                          
+             <span class="o">::::::~~~~~~~</span><span class="y">$$$$#$$$##!*##!:!=--</span>                          
+                <span class="o">:@@~~~~~~~~~~</span><span class="y">##$$$#*!*#*=:!=:</span>                           
+                  <span class="o">::::~~~~~~~</span>                                           
+                     <span class="o">::::~~~~</span>                                           
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">~~~~~~</span>:                             
+                                    <span class="o">~~~~~~</span>~                             
+                                     <span class="o">~~~~</span>#                              
+                                      <span class="o">~~~</span>!                              
+                                       <span class="o">~~</span>                               
+                            <span class="y">$*$$$$$#$$$#!</span>                               
+                            <span class="y">$$$$$$$#$$$##!*##=:!</span>                        
+                            <span class="y">$$$$$$##$$$#*!###;;!=:</span>                      
+                           <span class="y">$#$$$$$#$$$##!!##*:=!;:</span>                      
+                           <span class="y">$$$$$$$#$$$#*!*##=:!!~:</span>                      
+                          <span class="y">##$$$$$#$$$##*!###;;!=~,</span>                      
+                          <span class="y">$#$$$$$#$$$##!*##!:=!:;</span>                       
+                  <span class="o">@@@@@@@</span> <span class="y">$$$$$$##$$$#*!*##=:!!-:</span>                       
+                 <span class="o">@@@@@@~~~~</span><span class="y">$$$$$#$$$##*!##*;;!;:</span>                        
+                 <span class="o">@@@@@@~~~</span><span class="y">#$$$$$#$$$##!*##!:!!:;</span>                        
+                <span class="o">@@@@@@~~~~</span><span class="y">$$$$$##$$$#*!*##=:!!,:</span>                        
+               <span class="o">@@@@@@~~~~</span><span class="y">*$$$$$#$$$##!!##*;;!;:</span>                         
+               <span class="o">@@@@@~~~~</span><span class="y">$#$$$$$#$$$##!*##!:!!~;</span>                         
+              <span class="o">@@@@@@~~~~</span><span class="y">$$$$$$##$$$#*!###=;!=-~</span>                         
+             <span class="o">@@@@@@~~~~</span><span class="y">$#$$$$$#$$$##!*##*;=!;:</span>                          
+            <span class="o">@@@@@@~~~~</span> <span class="y">$$$$$$$#$$$#*!*##=:!!-:</span>                          
+           <span class="o">::@@@@@~~~~~</span><span class="y">#$$$$$##$$##*!###;;!=~-</span>                          
+           <span class="o">@@::::~~~~~~~~</span><span class="y">$$$$#$$$##!*##!:=!::</span>                           
+               <span class="o">::~~~~~~~~~~</span>  <span class="y">#$$$#*!*##=:!!-:</span>                           
+                  <span class="o">:::~~~~~~~</span>                                            
+                     <span class="o">::~~~~</span>                                             
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">~~~~~~</span>#                             
+                                    <span class="o">~~~~~~</span>*                             
+                                      <span class="o">~~~~</span>:                             
+                                       <span class="o">~~~</span>                              
+                                       $<span class="o">~</span>!                              
+                            <span class="y">##$$$$$#$$$$!</span>-                              
+                            <span class="y">$$$$$$#$$$$#*!###=;!</span>                        
+                            <span class="y">$$$$$$#$$$##!*##*==!=~-</span>                     
+                           <span class="y">$#$$$$$#$$$#*!###!;!*;:</span>                      
+                           <span class="y">$$$$$$#$$$##**$##=;!!~;</span>                      
+                          <span class="y">##$$$$$#$$$##!*##!;=*;~~</span><span class="g">~</span>                     
+                          <span class="y">$$$$$$#$$$$#*!###!;!!:;</span><span class="g">~~</span>                     
+                 <span class="o">@@@@@~~</span>  <span class="y">$$$$$$#$$$##!*##*;=!=-:</span><span class="g">~</span>                      
+                <span class="o">@@@@@@~~~</span><span class="y">$#$$$$$#$$$#*!###!;!!;:-</span>                       
+               <span class="o">@@@@@@~~~~</span><span class="y">$$$$$$#$$$##**$##=;!!~;</span><span class="g">~</span>                       
+              <span class="o">@@@@@@~~~~</span><span class="y">##$$$$$#$$$##!*##!;=*;~~</span>                        
+             <span class="o">@@@@@@~~~~~</span><span class="y">$$$$$$#$$$##*!###!;!!;;</span>                         
+             <span class="o">@@@@@@~~~~</span> <span class="y">$$$$$$#$$$##!*##*;=!=-:</span>                         
+            <span class="o">@@@@@@~~~~</span> <span class="y">$#$$$$$#$$$#*!###!;!!;:</span>                          
+           <span class="o">@@@@@@~~~~</span>  <span class="y">$$$$$$#$$$##**$#*=;!!-;</span>                          
+          <span class="o">@@@@@@~~~~</span>  <span class="y">##$$$$$#$$$##!*##!;=*;:~</span>                          
+          <span class="o">:::@@~~~~~~~</span><span class="y">$$$$$$#$$$$#*!###!;!!:;</span>                           
+           <span class="o">@@::~~~~~~~~~</span><span class="y">$$$$#$$$##!*##*;=!=-:</span>                           
+               <span class="o">::~~~~~~~~~~</span>  <span class="y">$$$#*!###!;!!;:</span>                            
+                  <span class="o">::~~~~~~~</span>                                             
+                     <span class="o">::~~~</span>                                              
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">~~~~~~~</span>;                            
+                                    <span class="o">~~~~~~~</span>~                            
+                                      <span class="o">~~~~</span>#                             
+                                       <span class="o">~~~</span>=                             
+                                       *<span class="o">~</span>#                              
+                             <span class="y">$$$$$$$$$$!!</span>=                              
+                            <span class="y">#$$$$$$$$$$#**$#*;!!</span>                        
+                            <span class="y">$$$$$$$$$$##**##*;=*!~:</span>                     
+                           <span class="y">*$$$$$$$$$$#**$##=;!*;::</span>                     
+                           <span class="y">$$$$$$$$$$$#**$#*;=*!-;</span><span class="g">~</span>                     
+                           <span class="y">#$$$$$$$$$#**$##!;!*;::</span><span class="g">~~</span>                    
+                          <span class="y">$$$$$$$$$$$#**$#*;;*!~;</span><span class="g">~~~</span>                    
+                <span class="o">@@@@@~~</span>   <span class="y">#$$$$$$$$$##*$##*;=*=~;</span><span class="g">~~</span>                     
+               <span class="o">@@@@@~~~~</span> <span class="y">$$$$$$$$$$$#**$#*=;!!:;,</span><span class="g">~</span>                      
+              <span class="o">@@@@@~~~~</span>  <span class="y">$$$$$$$$$$##*$##*;=*!-;</span><span class="g">~~</span>                      
+             <span class="o">@@@@@~~~~~</span> <span class="y">#$$$$$$$$$$#**$##=;!*::~</span><span class="g">~</span>                       
+            <span class="o">@@@@@~~~~~</span>  <span class="y">$$$$$$$$$$##**##*;=*!-;</span>                         
+           <span class="o">@@@@@@~~~~</span>  <span class="y">*#$$$$$$$$$#**$##!;!*;::</span>                         
+          <span class="o">@@@@@@~~~~</span>   <span class="y">$$$$$$$$$$$#**$#*;=*!-;</span>                          
+         <span class="o">@@@@@@~~~~</span>    <span class="y">*$$$$$$$$$#**$##!;!*;::</span>                          
+        <span class="o">@@@@@@~~~~~</span>   <span class="y">$$$$$$$$$$$#**$#*;=!!~;</span>                           
+        <span class="o">:::::~~~~~~~~</span> <span class="y">$$$$$$$$$$#**$##*;=*=~:</span>                           
+           <span class="o">@@:~~~~~~~~~</span> <span class="y">$$$$$$$$#**$#*=;!!:;,</span>                           
+              <span class="o">::~~~~~~~~~</span>    <span class="y">$$##*$##*;=*!-;</span>                            
+                 <span class="o">::~~~~~~</span>                                               
+                     <span class="o">:~~</span>                                                
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">:::::::</span>#                            
+                                    <span class="o">:::::::</span>*                            
+                                      <span class="o">:::::</span>;                            
+                                       <span class="o">:::</span>#                             
+                                        <span class="o">::</span>;                             
+                             <span class="y">$$$$$$$$$$!</span>##                              
+                             <span class="y">$$$$$$$$$##*#$#*;!</span>                         
+                            <span class="y">$$$$$$$$$$#**$##!;!*=!;</span>                     
+                            <span class="y">#$$$$$$$$##*#$##==*!;:;</span>                     
+                           <span class="y">$$$$$$$$$$#**$##!;!*!~;</span><span class="g">::</span>                    
+                           <span class="y">#$$$$$$$$##*#$##==*!;:;</span><span class="g">:::</span>                   
+                          <span class="y">$$$$$$$$$$#**$##!;!*!~;,</span><span class="g">:::</span>                   
+              <span class="o">@@@@@:::</span>    <span class="y">#$$$$$$$$$#**$##=;*!;:;</span><span class="g">@::</span>                    
+             <span class="o">@@@@@:::::</span>  <span class="y">$$$$$$$$$$##*$##*;!*!~;-</span><span class="g">:::</span>                    
+             <span class="o">@@@@:::::</span>   <span class="y">*$$$$$$$$##**$##=;**;:;</span><span class="g">:::</span>                     
+           <span class="o">@@@@@@::::</span>   <span class="y">$$$$$$$$$$##*$##*;=*!~;,</span><span class="g">::</span>                      
+          <span class="o">@@@@@@::::</span>    <span class="y">*$$$$$$$$$#**$##=;**;:;</span> <span class="g">~</span>                       
+          <span class="o">@@@@@::::</span>    <span class="y">#$$$$$$$$$##*$##*;=*!~;-</span>                         
+         <span class="o">@@@@@:::::</span>    <span class="y">#$$$$$$$$$#**$##=;!*;~;</span>                          
+       <span class="o">@@@@@@:::::</span>    <span class="y">#$$$$$$$$$##*$##*;=*!~;~</span>                          
+       <span class="o">:@@@@:::::</span>     <span class="y">$$$$$$$$$$#**$##=;!*;~;</span>                           
+       <span class="o">@::::::::::::</span>  <span class="y">#$$$$$$$$##*###*;=*!~;-</span>                           
+           <span class="o">::::::::::::</span> <span class="y">$$$$$$$#**$##!;!*;~;</span>                            
+              <span class="o">::::::::::</span>     <span class="y">$##*###*;=*!~;~</span>                            
+                 <span class="o">:::::::</span>                                                
+                     <span class="o">::</span>                                                 
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">::::::::</span>;                           
+                                    <span class="o">::::::::</span>:                           
+                                      <span class="o">:::::</span>#                            
+                                       <span class="o">::::</span>:                            
+                                        <span class="o">::</span>#                             
+                             <span class="y">#$$$$$$$$!!</span>##:                             
+                             <span class="y">$$$$$$$$$##*$$#!;</span>                          
+                            <span class="y">#$$$$$$$$##**$##!;**=~!</span>                     
+                            <span class="y">$$$$$$$$$#**$$#*==**::;</span><span class="g">:</span>                    
+                           <span class="y">#$$$$$$$$##**$##!;**=-=-</span><span class="g">::</span>                   
+                           <span class="y">$$$$$$$$$#**$$#*==**::;</span><span class="g">::::</span>                  
+              <span class="o">@@</span>          <span class="y">$$$$$$$$$##**$##!;**=-=,</span><span class="g">::::</span>                  
+             <span class="o">@@@@@:::</span>     <span class="y">$$$$$$$$$#**$$#!==**:;;</span><span class="g">@@::</span>                   
+            <span class="o">@@@@@:::::</span>   <span class="y">$$$$$$$$$##*#$##!=**=~=,</span><span class="g">@:::</span>                   
+           <span class="o">@@@@@:::::</span>    <span class="y">$$$$$$$$$#**$$#!=!*!:;;</span><span class="g">@:::</span>                    
+          <span class="o">@@@@@:::::</span>    <span class="y">$$$$$$$$$##**$##=;**=~=,</span><span class="g">:::</span>                     
+         <span class="o">@@@@@:::::</span>     <span class="y">$$$$$$$$$#**$$#!;!*!:;:</span> <span class="g">~~</span>                      
+        <span class="o">@@@@@@::::</span>     <span class="y">$$$$$$$$$##*$$##!=**;~=-</span>                         
+       <span class="o">@@@@@@::::</span>      <span class="y">$$$$$$$$$#**$$#!;!*!:;:</span>                          
+      <span class="o">@@@@@@::::</span>      <span class="y">$$$$$$$$$##*$$##==**;~=-</span>                          
+     <span class="o">:::@:::::::</span>      <span class="y">$$$$$$$$$#**$$#!;!*!:;~</span>                           
+        <span class="o">:::::::::::</span>   <span class="y">$$$$$$$$##*$$##==**;~;,</span>                           
+           <span class="o">:::::::::::</span>  <span class="y">$$$$$$#**$$#!;!*!~=~</span>                            
+              <span class="o">:::::::::</span>      <span class="y">##*$$#*==**;~;-</span>                            
+                 <span class="o">:::::</span>                 <span class="y">!</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">::::::::</span>#                           
+                                    <span class="o">::::::::</span>#                           
+                                      <span class="o">::::::</span>:                           
+                                       <span class="o">::::</span>*                            
+                                         <span class="o">::</span>~                            
+                              <span class="y">$$$$$$$$!</span> $$!                             
+                             <span class="y">$$#$$$$$$#*!$##!!</span>                          
+                             <span class="y">$$$$$$$$$#*$$##==**=:!</span><span class="g">@</span>                    
+                            <span class="y">$$#$$$$$$#*#$##!=!*!::=,</span><span class="g">:</span>                   
+                           <span class="y">#$$$$$$$$$#*$$#*==**!~=:</span><span class="g">:::</span>                  
+                           <span class="y">$$#$$$$$$#*$$##!=**!:;;~</span><span class="g">::::</span>                 
+             <span class="o">@@@</span>          <span class="y">#$$$$$$$$##*$$#*=!**=:=:</span><span class="g">:::::</span>                 
+            <span class="o">@@@@@:::</span>      <span class="y">$$$$$$$$$#*#$##!=**!~=;,</span><span class="g">@@:::</span>                 
+           <span class="o">@@@@::::::</span>    <span class="y">#$$$$$$$$##*$$#!=!**;:=~</span><span class="g">@@:::</span>                  
+          <span class="o">@@@@:::::</span>      <span class="y">$$$$$$$$$#*$$#*==**!~=:</span><span class="g">@@:::</span>                   
+         <span class="o">@@@@:::::</span>      <span class="y">#$$$$$$$$##*$$#!=!**::=~</span><span class="g">~:::</span>                    
+        <span class="o">@@@@:::::</span>       <span class="y">$$$$$$$$$#*$$#*==**!~=:</span> <span class="g">~~:</span>                     
+       <span class="o">@@@@:::::</span>       <span class="y">#$#$$$$$$#*#$##!=!*!:;=-</span>                         
+      <span class="o">@@@@:::::</span>        <span class="y">$$$$$$$$$#*$$#*==**=~=~</span>                          
+    <span class="o">:@@@@:::::</span>        <span class="y">#$#$$$$$$#*#$##!=**!~=:-</span>                          
+     <span class="o">:::::::::::</span>      <span class="y">$$$$$$$$##*$$#!=!**=~=-</span>                           
+       <span class="o">@:::::::::::</span>   <span class="y">$#$$$$$$#*$$##!=**!~=:</span>                            
+           <span class="o">:::::::::::</span>  <span class="y">$$$$$##*$$#!=!**;:=~</span>                            
+              <span class="o">::::::::</span>      <span class="y">$#*$$##==**!~=:</span>                             
+                 <span class="o">::::</span>                <span class="y">*!:</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">;;;;;;;;;</span>                           
+                                    <span class="o">;;;;;;;;;</span>:                          
+                                      <span class="o">;;;;;;</span>*                           
+                                       <span class="o">;;;;</span>#-                           
+                                         <span class="o">;;</span>=                            
+                              <span class="y">$$$$$$$$!</span> $$*                             
+                             <span class="y">#$#$$$$$$#*$$#*!</span>                           
+                             <span class="y">$$$$$$$$##*$$#*=!#*;;</span><span class="g">@@@</span>                   
+                            <span class="y">$$#$$$$$$#*$$#*==*#*:;=!</span><span class="g">@;</span>                  
+                            <span class="y">$#$$$$$$###$$#!=!#*;~=:</span><span class="g">;;;;</span>                 
+                           <span class="y">$$$$$$$$$#*$$#*==**!~;;~</span><span class="g">:;;;;</span>                
+            <span class="o">@@@@</span>          <span class="y">#$#$$$$$$##$$$#!=!#*::=~</span><span class="g">:::;;;</span>                
+           <span class="o">@@@@;;;;;</span>      <span class="y">$$$$$$$$##*$$#*=!**=~=;~</span><span class="g">@@@@;;</span>                
+          <span class="o">@@@@;;;;;</span>      <span class="y">$$#$$$$$$#*$$$#==*#!:;=-</span><span class="g">@@@;;;</span>                 
+         <span class="o">@@@@;;;;;</span>       <span class="y">$$$$$$$$###$$#*=!#*;~=:</span><span class="g">@@@;;;</span>                  
+        <span class="o">@@@@@;;;;</span>       <span class="y">$$$$$$$$$#*$$#*==**!~=;~</span><span class="g">@@;;;</span>                   
+       <span class="o">@@@@;;;;;</span>        <span class="y">$#$$$$$$##$$$#!=!#*:;=~</span> <span class="g">~~;;</span>                    
+     <span class="o">@@@@@;;;;;</span>        <span class="y">$$$$$$$$##*$$#*=!**=~=;~</span>                         
+    <span class="o">@@@@;;;;;;</span>        <span class="y">*$#$$$$$$#*$$$#==***~;;~</span>                          
+    <span class="o">:@@;;;;;;</span>         <span class="y">$$$$$$$$##*$$#*=!#*=~=:</span>                           
+     <span class="o">:;;;;;;;;;;</span>     <span class="y">#$#$$$$$$#*$$#*==**!~=;~</span>                           
+        <span class="o">;;;;;;;;;;;</span>   <span class="y">$$$$$$$##$$$#!=!#*;;=,</span>                            
+           <span class="o">;;;;;;;;;;</span>   <span class="y">$$$$##*$$#*=!**=~=;-</span>                            
+              <span class="o">;;;;;;;</span>       <span class="y">##$$$#!=*#!~;=~</span>                             
+                 <span class="o">;;;</span>                <span class="y">**;</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">;;;;;;;;;</span>*                          
+                                    <span class="o">;;;;;;;;;</span>!                          
+                                      <span class="o">;;;;;;</span>#                           
+                                        <span class="o">;;;;</span>=                           
+                                         <span class="o">;;</span>*                            
+                              <span class="y">$$$$$$$!</span>   $#~                            
+                             <span class="y">*$$$$$$$##!$$#*!</span>                           
+                             <span class="y">$#$$$$$$##$$$#!=*!*:!</span><span class="g">@@@@</span>                  
+                            <span class="y">#$$$$$$$###$$#*=!##=~==~</span><span class="g">@@;</span>                 
+                            <span class="y">$#$$$$$$##$$##!!*#*::=:~</span><span class="g">;;;;</span>                
+                           <span class="y">$$$$$$$$##$$$#!=*#*=~==~</span><span class="g">::;;;;</span>               
+           <span class="o">@@@@;</span>          <span class="y">#$$$$$$$###$$##=!##!:==-,</span><span class="g">:::;;;;</span>              
+          <span class="o">@@@@;;;;;</span>       <span class="y">$#$$$$$$##$$$#!=*#*::=;~</span><span class="g">@@@@;;;</span>               
+         <span class="o">@@@@;;;;;</span>       <span class="y">$$$$$$$$##$$$#*=!#*=~==~</span><span class="g">@@@@;;;</span>                
+        <span class="o">@@@@;;;;;</span>        <span class="y">$#$$$$$###$$##!=*#!:;=~~</span><span class="g">@@@;;;</span>                 
+       <span class="o">@@@;;;;;;</span>        <span class="y">$$$$$$$$##$$$#!=*#*;:=;~</span><span class="g">-@@;;;</span>                  
+      <span class="o">@@@;;;;;;</span>        <span class="y">*$$$$$$$###$$#*=!##=~==-</span> <span class="g">--@;;</span>                   
+    <span class="o">@@@@;;;;;;</span>         <span class="y">$$$$$$$$##$$##!!*#*:;=:-</span>                         
+   <span class="o">@@@@;;;;;</span>          <span class="y">$$$$$$$$##$$$#!=*#*;:=;~</span>                          
+   <span class="o">::;;;;;;;;</span>         <span class="y">$#$$$$$###$$##=!##!~==,</span>                           
+     <span class="o">;;;;;;;;;;;</span>     <span class="y">$$$$$$$$##$$$#!=*#*::=:~</span>                           
+        <span class="o">;;;;;;;;;;</span>    <span class="y">#$$$$$###$$#*=*#*=~==~</span>                            
+           <span class="o">:;;;;;;;;</span>    <span class="y">$$$$##$$##!!##!:==,</span>                             
+              <span class="o">;;;;;;</span>        <span class="y">#$$$#!=*#*;:=:~</span>                             
+                                    <span class="y">#=~==</span>                               
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">;;;;;;;;;</span>#                          
+                                    <span class="o">;;;;;;;;;</span>#-                         
+                                      <span class="o">;;;;;;;</span>=                          
+                                        <span class="o">;;;;</span>*                           
+                                         <span class="o">;;;</span>:                           
+                              <span class="y">$$$$$$$!</span>   $#=                            
+                              <span class="y">$$$$$$$##$$$#!</span>                            
+                             <span class="y">$#$$$$$$##$$##!!*#!:!</span><span class="g">@@@@@</span>                 
+                            <span class="y">$$$$$$$$##$$$#!=*#*=:==!</span><span class="g">@@@;</span>                
+                            <span class="y">$#$$$$$##$$$#*!!##!:;!::</span><span class="g">;;;;;</span>               
+                           <span class="y">$#$$$$$$##$$##!!***;:!=-</span><span class="g">:::;;;;</span>              
+           <span class="o">@@@;;</span>          <span class="y">#$$$$$$$##$$$#!=*#*=:==--</span> <span class="g">:::;;;;</span>             
+          <span class="o">@@@;;;;;</span>        <span class="y">$#$$$$$##$$$#*!!##!:;!::</span> <span class="g">@@@@:;;;</span>             
+        <span class="o">@@@;;;;;;</span>        <span class="y">$$$$$$$###$$##!!*#*;;!;-</span> <span class="g">@@@@;;;</span>               
+       <span class="o">@@@;;;;;;</span>         <span class="y">$$$$$$$##$$$#!!*#*;:==--</span><span class="g">@@@@;;;</span>                
+      <span class="o">@@@;;;;;;</span>         <span class="y">$#$$$$$###$$#*!!##!:=!~:</span><span class="g">@@@@;;;</span>                 
+     <span class="o">@@@;;;;;;</span>         <span class="y">$$$$$$$$##$$##!!##*;:!;~</span>  <span class="g">--;;;</span>                  
+   <span class="o">@@@@;;;;;</span>           <span class="y">$$$$$$$##$$$#!=*#*=:==,~</span>                         
+  <span class="o">::@;;;;;;</span>           <span class="y">$#$$$$$###$$#*!!##!:;!~:</span>                          
+   <span class="o">:;;;;;;;;;</span>        <span class="y">#$$$$$$$##$$##!!***;;!;~</span>                           
+     <span class="o">;;;;;;;;;;;</span>     <span class="y">$#$$$$$##$$$#!=*#*;:==,-</span>                           
+         <span class="o">;;;;;;;;;;</span>   <span class="y">$$$$$###$$#*!!##!:;=~~</span>                            
+            <span class="o">;;;;;;;;</span>    <span class="y">$$$##$$##!!*#*;;!::</span>                             
+               <span class="o">;;;;</span>         <span class="y">$$$#!=*#*=:==,,</span>                             
+                                   <span class="y">*!:;=~</span>                               
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">;;;;;;;;;;</span>*                         
+                                    <span class="o">;;;;;;;;;;</span>=                         
+                                      <span class="o">;;;;;;;</span>#                          
+                                        <span class="o">;;;;</span>#:                          
+                                          <span class="o">;;</span>=                           
+                              <span class="y">$$$$$$$!</span>   $##                            
+                              <span class="y">$$$$$$$#!$$#*!</span>                            
+                             <span class="y">$#$$$$$##$$$#*!*##=!</span>  <span class="g">@@@@</span>                 
+                            <span class="y">$$$$$$$$##$$##!!##*=:!=!</span><span class="g">@@@;</span>                
+                            <span class="y">$$$$$$$##$$##!!*##!:;!;:</span><span class="g">:;;;;</span>               
+           <span class="o">@@</span>              <span class="y">$#$$$$$##$$$#*!*##!:;!=~~</span><span class="g">::;;;;;</span>             
+          <span class="o">@@@;;;</span>          <span class="y">#$$$$$$$##$$#*!!##*;:!=,:</span>  <span class="g">::;;;;;</span>            
+         <span class="o">@@@;;;;;</span>         <span class="y">$$$$$$$##$$##!!*##=:!!~:</span>  <span class="g">@@@@;;;;</span>            
+        <span class="o">@@;;;;;;</span>         <span class="y">$#$$$$$##$$$#*!*##!:;!;:</span>  <span class="g">@@@@;;;;</span>             
+      <span class="o">@@@;;;;;;</span>         <span class="y">$$$$$$$$##$$#*!!##!;;!=-~</span> <span class="g">@@@@;;;;</span>              
+     <span class="o">@@@;;;;;;</span>          <span class="y">$$$$$$$##$$#*!!*#*=:!=~:</span> <span class="g">@@@;;;;</span>                
+    <span class="o">@@@;;;;;;</span>          <span class="y">$#$$$$$##$$$#*!*##!:=!::</span>  <span class="g">-@@;;;</span>                 
+  <span class="o">@@@;;;;;;</span>           <span class="y">*$$$$$$$##$$#*!*##!:;!=~-</span>      <span class="g">-</span>                  
+  <span class="o">:@;;;;;;</span>            <span class="y">$$$$$$$##$$##!!##*=:!=-~</span>                          
+   <span class="o">;;;;;;;;;;</span>        <span class="y">$#$$$$$##$$$#*!*##!:!!::</span>                           
+      <span class="o">;;;;;;;;;;</span>     <span class="y">$$$$$$$##$$#*!*##!:;!;:</span>                            
+         <span class="o">;;;;;;;;;;</span>   <span class="y">$$$$$##$$#*!!##*;:!=,~</span>                            
+            <span class="o">;;;;;;;</span>     <span class="y">$$##$$##!!*##=:!!~:</span>                             
+               <span class="o">;;</span>           <span class="y">$$#*!*##!:=!::</span>                              
+                                  <span class="y">#!:;!=</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">==========</span>#                         
+                                    <span class="o">==========</span>#                         
+                                      <span class="o">=======</span>#~                         
+                                        <span class="o">=====</span>;                          
+                                          <span class="o">==</span>#                           
+                              <span class="y">#$$$$$!</span>    ###~                           
+                              <span class="y">$$$$$$$#$$$#!</span>;                            
+                             <span class="y">$$$$$$$##$$$#*!!#*;</span>    <span class="g">@@@</span>                 
+                            <span class="y">#$$$$$$##$$$#*!*##*;;!=~</span><span class="g">@@@@=</span>               
+                            <span class="y">$$$$$$$#$$$#*!!##*;:!!::-</span><span class="g">@@===</span>              
+           <span class="o">@;</span>              <span class="y">$$$$$$$#$$$$*!!##*=:=!=~:</span><span class="g">:::====</span>             
+          <span class="o">@@===;</span>          <span class="y">##$$$$$##$$$#!!###!:;!=-:</span>   <span class="g">::=====</span>           
+        <span class="o">@@@======</span>         <span class="y">$$$$$$##$$$#*!*##*;;!=~:</span>    <span class="g">@@:====</span>           
+       <span class="o">@@======</span>          <span class="y">$$$$$$$#$$$#*!!##*;:!!::-</span>  <span class="g">@@@@====</span>            
+      <span class="o">@@======</span>          <span class="y">##$$$$$##$$$#!!##*!:=!;-:</span>  <span class="g">@@@@====</span>             
+    <span class="o">@@@======</span>           <span class="y">$$$$$$##$$$**!*##!;;!=,:</span>  <span class="g">@@@====</span>               
+   <span class="o">@@@=====</span>            <span class="y">$$$$$$$#$$$#*!!##*;;!=-:</span>   <span class="g">--====</span>                
+  <span class="o">@@======</span>            <span class="y">$#$$$$$##$$$*!!##*;:=!::</span>       <span class="g">-=</span>                 
+  <span class="o">:========</span>           <span class="y">$$$$$$##$$$#!!*##!:=!;-:</span>                          
+   <span class="o">==========</span>        <span class="y">$$$$$$$#$$$#*!*##*;=!=,:</span>                           
+       <span class="o">=========</span>     <span class="y">#$$$$$#$$$#*!!##*;;!=-:</span>                            
+          <span class="o">========</span>    <span class="y">$$$$##$$$*!!##*=:=!::,</span>                            
+            <span class="o">======</span>      <span class="y">$##$$$#*!*##!:=!;~~</span>                             
+                            <span class="y">$#*!!##*;;!=,:</span>                              
+                                  <span class="y">*;:!=-</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">==========</span>#                         
+                                    <span class="o">==========</span>*=                        
+                                      <span class="o">========</span>!                         
+                                        <span class="o">=====</span>!                          
+                                          <span class="o">==</span>#,                          
+                               <span class="y">$$!$$!</span>     $#=                           
+                              <span class="y">$$$$$$$#$$#!</span>#*                            
+                             <span class="y">$$$$$$$#$$$##!*##!!</span>     <span class="g">@@</span>                 
+                             <span class="y">#$$$$$#$$$$#*!###=:=!;~!</span><span class="g">@@@@=</span>              
+                            <span class="y">$$$$$$##$$$#*!###*;;!!::~</span><span class="g">@@@===</span>             
+          <span class="o">@@;;</span>             <span class="y">$$$$$$$#$$$#*!*##!;;!!:-:</span> <span class="g">::=====</span>            
+         <span class="o">@@=====</span>          <span class="y">$#$$$$$#$$$##!!###;:!!;-:</span>   <span class="g">::=====</span>           
+        <span class="o">@@======</span>          <span class="y">#$$$$$##$$##*!###!:=!=-;</span>     <span class="g">@::====</span>          
+       <span class="o">@=======</span>          <span class="y">$$$$$$##$$$#*!*##!;;!!~:,</span>   <span class="g">@@@@====</span>           
+     <span class="o">@@======</span>           <span class="y">#$$$$$$#$$$#*!*##*;:!!::-</span>   <span class="g">@@@@====</span>            
+    <span class="o">@@======</span>            <span class="y">*$$$$$#$$$##!*###=:!!:~:</span>   <span class="g">@@@====</span>              
+  <span class="o">@@=======</span>            <span class="y">$$$$$$##$$$#*!###=:=!=-;</span>   <span class="g">--@====</span>               
+  <span class="o">@======</span>             <span class="y">$$$$$$$#$$$#*!*##!;;!!-;</span>       <span class="g">-==</span>                
+  <span class="o">=========</span>           <span class="y">#$$$$$#$$$#*!*##*;;!!~:-</span>                          
+     <span class="o">=========</span>       <span class="y">$$$$$$##$$#*!!###;:!!;:~</span>                           
+       <span class="o">=========</span>     <span class="y">$$$$$##$$$#*!###=:!!;-:</span>                            
+          <span class="o">========</span>    <span class="y">$$$$#$$$#*!###!:=!=-;</span>                             
+             <span class="o">====</span>       <span class="y">$#$$$#*!###*;;!!~;.</span>                             
+                            <span class="y">##!*##*;:!!~:-</span>                              
+                                 <span class="y">*=:!!:</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">===========</span>                         
+                                    <span class="o">===========</span>*                        
+                                      <span class="o">========</span>#                         
+                                        <span class="o">=====</span>*-                         
+                                          <span class="o">==</span>#;                          
+                               <span class="y">$$$$!!</span>     $#!                           
+                              <span class="y">$$$$$$#$!$#!</span>##                            
+                             <span class="y">#$$$$$#$$$$#*!###!</span>                         
+                             <span class="y">#$$$$$#$$$#*!*##!=!!!;!</span><span class="g">@@@@@@</span>              
+                            <span class="y">$$$$$$#$$$##!*###=;=!!~:~</span><span class="g">@@@====</span>            
+          <span class="o">$$;;</span>             <span class="y">$$$$$$#$$$##*!##*!;=!!;:;</span>  <span class="g">::=====</span>           
+         <span class="o">$===;==</span>          <span class="y">#$$$$$##$$$#*!*##!;=!!;~;</span>    <span class="g">::=====</span>          
+       <span class="o">$$======</span>           <span class="y">#$$$$$#$$$#*!*##*;;!!;-;,</span>     <span class="g">::=====</span>         
+      <span class="o">$$======</span>           <span class="y">$$$$$$#$$$#*!*##!=;=!=-;-</span>    <span class="g">$$$$=====</span>         
+     <span class="o">$======</span>            <span class="y">$$$$$$#$$$##!*###=;=!=-;~</span>    <span class="g">$$$$====</span>           
+   <span class="o">$$======</span>             <span class="y">$$$$$$#$$$**!###!;=!!:::</span>    <span class="g">$$$=====</span>            
+  <span class="o">@$======</span>             <span class="y">$$$$$$#$$$#*!###*;;!!;~:</span>    <span class="g">--$====</span>              
+  <span class="o">=======</span>             <span class="y">$$$$$$#$$$#*!*##!=;!!;-;</span>       <span class="g">-===</span>               
+  <span class="o">==========</span>         <span class="y">#$$$$$#$$$##!*###=;=!;-;,</span>                          
+      <span class="o">========</span>       <span class="y">#$$$$#$$$$#!!###=;=!=~;~</span>                           
+        <span class="o">=========</span>    <span class="y">$$$$$#$$$#*!*##!;=!!~;:</span>                            
+           <span class="o">======</span>     <span class="y">$$$#$$$#*!*##*;;!!::;</span>                             
+              <span class="o">==</span>        <span class="y">#$$$##!*##*=;!!;-:</span>                              
+                           <span class="y">$#**###=;=!;-;</span>                               
+                                 <span class="y">=;=!=-</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">===========</span>#                        
+                                    <span class="o">===========</span>*                        
+                                      <span class="o">========</span>#;                        
+                                        <span class="o">=====</span>#=                         
+                                          <span class="o">==</span>#!                          
+                               <span class="y">#$$$!!</span>     $#*                           
+                              <span class="y">$$$$$$#$$#!!</span>$#.                           
+                             <span class="y">#$$$$$#$$$##**$#!!</span>                         
+                             <span class="y">$$$$$$$$$#***$##*;=!!~!</span> <span class="g">$$$$$=</span>             
+                            <span class="y">#$$$$$#$$$#**###!=;!*!-;:</span><span class="g">$$$$===</span>            
+          <span class="o">$==;;</span>            <span class="y">$$$$$$#$$$#**#$#*=;!*!~;:</span>  <span class="g">::=====</span>           
+        <span class="o">$$=====</span>            <span class="y">$$$$$#$$$#***$#*!;=*!~:;</span>     <span class="g">:======</span>         
+       <span class="o">$=======</span>           <span class="y">$$$$$$$$$##**$##!;=*!;~;-</span>      <span class="g">::=====</span>        
+      <span class="o">$======</span>            <span class="y">*$$$$$#$$$***$#**;;!*;~;,</span>      <span class="g">$$$=====</span>        
+    <span class="o">$$======</span>            <span class="y">$$$$$$#$$$#**###*;;!*=-;-</span>     <span class="g">$$$$====</span>          
+   <span class="o">$======</span>              <span class="y">$$$$$#$$$#***$#*=;!*!-;:</span>     <span class="g">$$$=====</span>           
+  <span class="o">$======</span>              <span class="y">$$$$$#$$$##**$##=;=*!-;:</span>     <span class="g">$$$====</span>             
+  <span class="o">=======</span>             <span class="y">$$$$$$$$$##*#$#*!;=*!::;</span>       <span class="g">$====</span>              
+    <span class="o">========</span>         <span class="y">$$$$$$#$$$#**$##*;=*!:~;,</span>                          
+      <span class="o">========</span>       <span class="y">$$$$$#$$$#**###*;;!*;-;.</span>                           
+         <span class="o">========</span>    <span class="y">$$$$#$$$#**###*=;**=-;-</span>                            
+           <span class="o">======</span>     <span class="y">$$$$$$#***$#*=;!*=-;~</span>                             
+                        <span class="y">#$$##**$##!;!*!-;:</span>                              
+                           <span class="y">#**$##!;=*!~::</span>                               
+                                  <span class="y">=*!;</span>                                  
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">!!!!!!!!!!!</span>$                        
+                                    <span class="o">!!!!!!!!!!!</span>#;                       
+                                      <span class="o">!!!!!!!!</span>#;                        
+                                        <span class="o">!!!!!</span>#*                         
+                                          <span class="o">!!</span>##                          
+                               <span class="y">#$$$!!</span>     $$#.                          
+                              <span class="y">$$$$$$$$$$!</span>*$#:                           
+                              <span class="y">$$$$$$$$$#*!$##!!</span>                         
+                             <span class="y">$$#$$$$$$##*#$#*!;!*=!!</span>  <span class="g">$$$$$</span>             
+           <span class="o">;</span>                <span class="y">#$$$$$$$$#**#$#*!;=**;-!~</span> <span class="g">$$$$!!!</span>           
+          <span class="o">$!;;;</span>            <span class="y">#$$$$$$$$$#**$##!==*!=-;;-</span>  <span class="g">~~!!!!!</span>          
+        <span class="o">$!!!!!!</span>            <span class="y">$$$$$$$$$#**$$**=;**=~;;-</span>    <span class="g">~~!!!!!</span>         
+       <span class="o">$!!!!!!</span>            <span class="y">$$$$$$$$$#**#$#!=;!*!~:;-</span>       <span class="g">~!!!!!!</span>       
+      <span class="o">$!!!!!!</span>            <span class="y">#$#$$$$$$##*#$#*=;!*!:~;-</span>       <span class="g">$$$!!!!!</span>       
+    <span class="o">$!!!!!!</span>             <span class="y">#$$$$$$$$$#**$##!;!*!:~;-</span>      <span class="g">$$$$!!!!</span>         
+  <span class="o">$$!!!!!!</span>              <span class="y">$$$$$$$$$#**$#*!;=*!:~;~</span>      <span class="g">$$$!!!!!</span>          
+  <span class="o">!!!!!!!::</span>            <span class="y">$$$$$$$$$#**###!;=**=-;~</span>     <span class="g">$$$$!!!!</span>            
+  <span class="o">!!!!!!!!:::</span>         <span class="y">#$#$$$$$$#**#$#*==*!=-;:.</span>      <span class="g">$$!!!!</span>             
+     <span class="o">!!!!!!!!::</span>      <span class="y">$$$$$$$$$##*#$#*=;!*=-;;-</span>          <span class="g">!</span>               
+       <span class="o">!!!!!!!!::</span>    <span class="y">$$$$$$$$##**$#*=;!*!~;;-</span>                           
+          <span class="o">!!!!!!!</span>    <span class="y">$$$$$$$$#**$#*!;!*!~:;-</span>                            
+            <span class="o">!!!!</span>      <span class="y">$$$$$$#**$#*!;!*!::;,</span>                             
+                        <span class="y">$$$#**$#**;=*!;~;-</span>                              
+                           <span class="y">**#$**;=*!;~;~</span>                               
+                                  <span class="y">**;-;:</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">!!!!!!!!!!!</span>$                        
+                                    <span class="o">!!!!!!!!!!!</span>#!                       
+                                      <span class="o">!!!!!!!!</span>#!                        
+                                        <span class="o">!!!!!</span>##.                        
+                                          <span class="o">!!!</span>!-                         
+                               <span class="y">#$#$!!!</span>    #$#~                          
+                               <span class="y">$#$$$$$$!!!</span>$#;                           
+                              <span class="y">$$$$$$$$$#*#$#!!!</span>                         
+                             <span class="y">$$$$$$$$$#**$$#*==**!!!</span>   <span class="g">$$$$$</span>            
+           <span class="o">;;</span>               <span class="y">$$$$$$$$$#*#$$#*=;**!;!!-</span> <span class="g">$$$$$!!</span>           
+         <span class="o">$!!;;;</span>            <span class="y">#$#$$$$$$#**#$#!=;!**:-=;~</span>  <span class="g">~~!!!!!</span>          
+        <span class="o">$!!!!!;</span>            <span class="y">$$$$$$$$##*#$##=;!*!;-;;~</span>     <span class="g">~!!!!!!</span>        
+       <span class="o">!!!!!!!</span>            <span class="y">$$$$$$$$$#*#$#*!;=**;~;;~</span>       <span class="g">~~!!!!!</span>       
+     <span class="o">$!!!!!!</span>             <span class="y">$$$$$$$$$#**$##!;=**=~;;,</span>        <span class="g">$$~!!!!!</span>      
+    <span class="o">$!!!!!!</span>             <span class="y">#$#$$$$$$#**$$#*;=**=~:;,</span>       <span class="g">$$$$!!!!!</span>       
+  <span class="o">$!!!!!!</span>               <span class="y">$#$$$$$$#*#$$#*=;**=::;,</span>       <span class="g">$$$$!!!!</span>         
+  <span class="o">!!!!!!!::</span>            <span class="y">$$$$$$$$##*$$#*=;!*!::=~</span>      <span class="g">$$$$!!!!!</span>          
+   <span class="o">!!!!!!!!:::</span>        <span class="y">$$$$$$$$##*#$#*=;!**::=~</span>       <span class="g">$$!!!!!</span>            
+      <span class="o">!!!!!!!:::</span>     <span class="y">#$$$$$$$$#*#$##=;!**:~=:,</span>          <span class="g">!!</span>              
+        <span class="o">!!!!!!!!:</span>    <span class="y">$#$$$$$$**#$##!;=**;~=:-</span>                           
+           <span class="o">!!!!!!</span>    <span class="y">$$$$$$$#**$##!;=**=~=;~</span>                            
+             <span class="o">!!</span>       <span class="y">$$$$$##*$##!;=**=~;:-</span>                             
+                        <span class="y">$$##*$$#*==**=~;;~</span>                              
+                           <span class="y">*$$#*=;**=~;;-</span>                               
+                                 <span class="y">**=~:;</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                    <span class="o">!!!!!!!!!!!</span>$                        
+                                    <span class="o">!!!!!!!!!!!</span>##                       
+                                      <span class="o">!!!!!!!!</span>#*.                       
+                                        <span class="o">!!!!!</span>$#~                        
+                                          <span class="o">!!!</span>*:                         
+                               <span class="y">#$$!!!!</span>     $#:                          
+                               <span class="y">$#$$$$$$!!!</span>$#!                           
+                              <span class="y">$$$$$$$$#*!!#!!$!</span>                         
+                             <span class="y">$$$$$$$$#**#$##!!**!!!!</span>    <span class="g">$$$$</span>            
+           <span class="o">===</span>              <span class="y">$$$$$$$$#**#$##!=!**!~:=,</span>  <span class="g">$$$$$!</span>           
+         <span class="o">$!!===</span>            <span class="y">*$#$$$$$$**#$##!==**=::=:~</span>    <span class="g">!!!!!!</span>         
+        <span class="o">!!!!!!=</span>            <span class="y">$#$$$$$$**#$##!==**!:~=;~</span>      <span class="g">!!!!!!</span>        
+       <span class="o">!!!!!!</span>             <span class="y">$#$$$$$$#**$$#*==**=;~=;-</span>         <span class="g">!!!!!</span>       
+     <span class="o">$!!!!!!</span>             <span class="y">$$$$$$$$#**$$#*!=***;~=;-</span>         <span class="g">$$!!!!!!</span>     
+    <span class="o">!!!!!!</span>              <span class="y">$$$$$$$$#**#$#*!=!**=~=;.</span>        <span class="g">$$$$!!!!!</span>      
+  <span class="o">$!!!!!!:</span>             <span class="y">#$#$$$$$#**#$##!=**!=~==,</span>       <span class="g">$$$$!!!!!</span>        
+  <span class="o">!!!!!!!:::</span>           <span class="y">$#$$$$$#**#$##!=!**=~==,,</span>      <span class="g">$$$!!!!!!</span>         
+    <span class="o">!!!!!!!!:::</span>       <span class="y">$$$$$$$$**#$#*!=!**=~;=--</span>       <span class="g">$$$!!!!</span>           
+       <span class="o">!!!!!!!:::</span>    <span class="y">$$$$$$$$#**$##!==**=~:=-.</span>         <span class="g">!!!!</span>             
+         <span class="o">!!!!!!!:</span>    <span class="y">$$$$$$$#**$##*==**=~:=~-</span>                           
+           <span class="o">!!!!!!</span>    <span class="y">#$$$$$#**$$#*==**!::=:-</span>                            
+                      <span class="y">$$$$#**#$#*!=**!::=:~</span>                             
+                        <span class="y">$$**#$##!=**!;:=:~</span>                              
+                           <span class="y">#$##!=!*=;~=:~</span>                               
+                                 <span class="y">**;~=:</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">!!!!!!!!!!!!!</span>                        
+                                    <span class="o">!!!!!!!!!!!</span>$#.                      
+                                      <span class="o">!!!!!!!!</span>$*~                       
+                                        <span class="o">!!!!!!</span>#;                        
+                                          <span class="o">!!!</span>#=                         
+                               <span class="y">#$$!!!!!</span>    $#;                          
+                               <span class="y">$$$$$$$!!!!</span>$#*                           
+                              <span class="y">$#$$$$$$#!$$!!!$!!</span>                        
+                             <span class="y">$#$$$$$##*#$$**=!!!!!!!</span>     <span class="g">$$$</span>            
+           <span class="o">====</span>             <span class="y">$$$$$$$$###$$#*==!**=!=;!,</span> <span class="g">$$$$$$!</span>          
+          <span class="o">!!===</span>            <span class="y">#$$$$$$$#*#$$#*==**!=~;=;~</span>    <span class="g">!!!!!!</span>         
+        <span class="o">!!!!!!</span>             <span class="y">$$$$$$$###$$#*!=!**=:;=:~</span>       <span class="g">!!!!!</span>        
+       <span class="o">!!!!!!</span>             <span class="y">$#$$$$$##*$$#*!=!*!!:;=:~</span>         <span class="g">!!!!!!</span>      
+     <span class="o">!!!!!!!</span>             <span class="y">$#$$$$$##*$$#*!=!**!::=;~</span>          <span class="g">$$!!!!!</span>     
+   <span class="o">$!!!!!!</span>              <span class="y">$$$$$$$##*$$$**==**!::=;~</span>         <span class="g">$$$$$!!!!</span>     
+  <span class="o">!!!!!!!::</span>            <span class="y">#$$$$$$$#*#$$**==**!::=;,</span>         <span class="g">$$$$$!!!!</span>      
+  <span class="o">!!!!!!!!:::</span>          <span class="y">$$$$$$$###$$**==**!;:=;,</span>        <span class="g">$$$!!!!!!</span>        
+     <span class="o">!!!!!!!!::</span>       <span class="y">$#$$$$$###$$**==**!;~=;,.</span>       <span class="g">$$!!!!!!</span>          
+        <span class="o">!!!!!!!::</span>    <span class="y">$#$$$$$##*$$#*==**!;~=;.,</span>         <span class="g">$!!!!</span>            
+          <span class="o">!!!!!!:</span>    <span class="y">$$$$$$##*$$#*==**!;~=;.-</span>                           
+            <span class="o">!!!!</span>     <span class="y">$$$$$##*$$#*!=**!;~=;,,</span>                            
+                      <span class="y">$$$$#*$$#*!=!*!=~;=,-</span>                             
+                        <span class="y">$###$#*!=!*!=~==--</span>                              
+                           <span class="y">$$**=!**=~;=,-</span>                               
+                                 <span class="y">*=~;=-</span>                                 
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">!!!!!!!!!!!!!</span>                        
+                                    <span class="o">!!!!!!!!!!!</span>$*:                      
+                                      <span class="o">!!!!!!!!!</span>*;                       
+                                        <span class="o">!!!!!!</span>*=                        
+                                          <span class="o">!!!</span>*=                         
+                               <span class="y">$$$!!!!!</span>    $*=                          
+                              <span class="y">*$$$$$$!!!!!</span>$#*                           
+                              <span class="y">$$$$$$$#*!$$!!</span>.<span class="y">!!!</span>                        
+                             <span class="y">$#$$$$$#*#$$#*!!!!!!!!!</span>     <span class="g">$$$</span>            
+           <span class="o">!===</span>             <span class="y">$#$$$$$#*#$$#*!=!##!::!;~,</span>  <span class="g">$$$$$!</span>          
+         <span class="o">$!!====</span>           <span class="y">$#$$$$$#*##$#*!=!***:~==~~</span>    <span class="g">$!!!!!</span>         
+        <span class="o">!!!!!!</span>             <span class="y">$$$$$$##*#$$**==##!;~==:~.</span>      <span class="g">!!!!!!</span>       
+       <span class="o">!!!!!!</span>             <span class="y">$$$$$$$#*#$$**==***;~==:~</span>         <span class="g">!!!!!!</span>      
+     <span class="o">!!!!!!</span>              <span class="y">$#$$$$$#*#$$*!!!*#!=~==~~</span>           <span class="g">$!!!!!!</span>    
+    <span class="o">!!!!!!</span>              <span class="y">$#$$$$$#*#$$**!=*#*;~;=:~.</span>         <span class="g">$$$$!!!!!</span>    
+   <span class="o">!!!!!!:::</span>           <span class="y">##$$$$$#*#$$#*!=***;~;=:~.</span>         <span class="g">$$$$$!!!!</span>     
+    <span class="o">!!!!!:!:::</span>         <span class="y">$$$$$$#*#$$#*!=*#*=~;=:~,</span>        <span class="g">$$$!!!!!!</span>       
+      <span class="o">!!!!!!!:::</span>      <span class="y">$$$$$$#**$$#*!=*#!=~;=:~</span>         <span class="g">$$!!!!!!</span>         
+        <span class="o">!!!!!!!::</span>    <span class="y">$$$$$$$#*$$#*!=!#*=~;=;~</span>          <span class="g">$$!!!!</span>           
+           <span class="o">!!!!!:</span>    <span class="y">#$$$$$#*#$#*!=!#*!~;=;~.</span>            <span class="g">!!</span>             
+             <span class="o">!!</span>      <span class="y">$$$$$#*#$$**=!#*!::=:~</span>                             
+                      <span class="y">$$$#*#$$**==#*!::=:-,</span>                             
+                        <span class="y">#*#$$**==#*!:;=;~.</span>                              
+                           <span class="y">$**!***!::=;-,</span>                               
+                                <span class="y">**::=;</span>                                  
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*************</span>                        
+                                    <span class="o">***********</span>$*;                      
+                                      <span class="o">*********</span>*=                       
+                                        <span class="o">******</span>*!                        
+                                          <span class="o">***</span>*!                         
+                               <span class="y">##!!!!!!!</span>   $*!                          
+                              <span class="y">#$$$$$$!!!!!</span>$#*,                          
+                              <span class="y">$$$$$$$#!$!!!</span>=,<span class="y">!!!</span>                        
+                             <span class="y">$$$$$$$##$$$#!!*!!!$!!!</span>      <span class="g">$$</span>            
+           <span class="o">*====</span>            <span class="y">$$$$$$$###$##!=!##*;!==!!</span>   <span class="g">$$$$**</span>          
+         <span class="o">****===</span>           <span class="y">$#$$$$$###$$##==*#*;:;==~~,</span>   <span class="g">$$****;</span>        
+        <span class="o">******</span>             <span class="y">$$$$$$###$$#*!=*#*=::==~~</span>       <span class="g">******</span>       
+       <span class="o">******</span>             <span class="y">$$$$$$###$$##!=*##=:;==-:</span>         <span class="g">******</span>      
+     <span class="o">******</span>              <span class="y">$$$$$$$##$$#*!!*#*!:;=;~:</span>            <span class="g">*****;</span>    
+   <span class="o">$******;</span>             <span class="y">$$$$$$$##$$##!=*#*!;:==~:</span>           <span class="g">###******</span>   
+   <span class="o">*******;;;</span>          <span class="y">##$$$$$##$$##!=*##=;:==~:</span>           <span class="g">###*#****</span>    
+     <span class="o">*******;;;</span>       <span class="y">##$$$$$###$##!=!##!;:==~:</span>          <span class="g">###******</span>      
+        <span class="o">******;;;</span>     <span class="y">$$$$$$###$$#*=!##*;:==~:</span>         <span class="g">####*****</span>        
+          <span class="o">******;;</span>   <span class="y">$$$$$$###$$#*=!##*;:==~:,</span>         <span class="g">#*#****</span>          
+            <span class="o">*****</span>    <span class="y">$$$$$###$$##=!##*;:==~~</span>             <span class="g">***</span>            
+                     <span class="y">$$$$$##$$#*=!##*;:==~:</span>                             
+                      <span class="y">$$$##$$#*!!##*;:==~~</span>                              
+                        <span class="y">##$$#!!=*#=;:==~:</span>                               
+                           <span class="y">##==#**;:==~~</span>                                
+                                <span class="y">*;:==~</span>                                  
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">**************</span>                       
+                                    <span class="o">************</span>*;                      
+                                      <span class="o">*********</span>*!                       
+                                        <span class="o">******</span>**                        
+                                          <span class="o">***</span>*;                         
+                               <span class="y">$$*******</span>   $**                          
+                              <span class="y">##$$$$**:***</span>$#*-                          
+                              <span class="y">$$$$$$#*$$**</span>#*-<span class="y">****</span>                       
+             <span class="o">=</span>               <span class="y">$$$$$$###$$#*!!***$$***</span>                    
+           <span class="o">*====</span>            <span class="y">$$$$$$###$$#!!!!#*!:;****,</span>   <span class="g">$$$$*</span>          
+          <span class="o">****==</span>           <span class="y">$$$$$$$##$$#*!!*#*!=:;!;-:</span>    <span class="g">$$$***;</span>        
+        <span class="o">******</span>            <span class="y">**$$$$$##$$#*!!!#**;:=!;,:-</span>      <span class="g">******</span>       
+       <span class="o">******</span>             <span class="y">#$$$$$##$$#*!!*#*!=:;!;-:,</span>        <span class="g">******</span>      
+     <span class="o">******</span>              <span class="y">$$$$$$###$#**!!#**=:;=;-:.</span>           <span class="g">******</span>    
+    <span class="o">******;;</span>            <span class="y">$$$$$$###$##*!!#*==:;!;,:.</span>           <span class="g">##*******</span>  
+    <span class="o">*******;;;</span>         <span class="y">$$$$$$###$$#!!*#*!=:=!;,:.</span>           <span class="g">###*#****</span>   
+       <span class="o">******;;;</span>      <span class="y">*#$$$$###$$#!!!#**=:=!;,:</span>           <span class="g">###******</span>     
+         <span class="o">******;;;</span>    <span class="y">#$$$$$##$$#*!!#**=:;!;,:</span>          <span class="g">###******</span>       
+           <span class="o">******;</span>   <span class="y">$$$$$$##$$#*!!#**=:=!;,:</span>          <span class="g">##*#****</span>         
+            <span class="o">*****</span>    <span class="y">$$$$$##$$#*!!#**=:;!;,:</span>            <span class="g">*****</span>           
+                     <span class="y">$$$$##$$#*!!##*=:;!;-:</span>                             
+                      <span class="y">$$###$#*!!*#!=:;!;,:</span>                              
+                        <span class="y">##$#*!!##*=:=!;,:</span>                               
+                           <span class="y">*!!!#*=:;=;,:</span>                                
+                                <span class="y">=:=!;-</span>                                  
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">**************</span>                       
+                                    <span class="o">************</span>#=                      
+                                      <span class="o">*********</span>#!                       
+                                        <span class="o">******</span>#*                        
+                                          <span class="o">***</span>#!                         
+                               <span class="y">#$********</span>  $##                          
+                              <span class="y">#$$$$$**:***</span>$#!-                          
+                              <span class="y">#$$$$###$***</span>##-<span class="y">****</span>                       
+             <span class="o">==</span>              <span class="y">$$$$$###$$#*!*****$$***</span>                    
+           <span class="o">**====</span>           <span class="y">$$$$$$##$$$**!!#**;*=*****</span>   <span class="g">$$$$*</span>          
+          <span class="o">*****=</span>           <span class="y">#$$$$$###$$*!!*#**!:;!!:**,</span>   <span class="g">$$$***;</span>        
+        <span class="o">******</span>            <span class="y">#$$$$$###$$**!!##*=;;!!;,:.</span>      <span class="g">******</span>       
+       <span class="o">******</span>             <span class="y">#$$$$###$$#!!*#**!:;!!:-:</span>         <span class="g">******</span>      
+     <span class="o">******</span>              <span class="y">#$$$$###$$#*!!#**=;;!!:-:</span>            <span class="g">******</span>    
+    <span class="o">******;;;</span>           <span class="y">$$$$$$##$$#*!!##!!;;!!;-:</span>              <span class="g">******</span>   
+      <span class="o">******;;;</span>        <span class="y">#$$$$$##$$#*!!##*!;;!=;-:</span>             <span class="g">###******</span>  
+        <span class="o">******;;;</span>      <span class="y">$$$$$##$$#***##*!;;!!;-:</span>           <span class="g">####******</span>    
+         <span class="o">******;;;</span>    <span class="y">#$$$$##$$#**!*#*!;;!=;-:</span>          <span class="g">###*******</span>      
+            <span class="o">*****;</span>   <span class="y">$$$$$###$#**!*#*!:;!=;-:</span>           <span class="g">##******</span>        
+              <span class="o">**</span>     <span class="y">$$$$###$$*!!*#*!;;!!;-:</span>            <span class="g">#*****</span>          
+                     <span class="y">$$$###$$**!*#*!;;!!:~:</span>               <span class="g">**</span>            
+                      <span class="y">$$##$$**!*#*!;;!!:-:</span>                              
+                        <span class="y">#$$#*!*#*!;;!!:~:</span>                               
+                           <span class="y">*!!#*!;:!!:~:</span>                                
+                                  <span class="y">!!:</span>                                   
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">**************</span>                       
+                                    <span class="o">************</span>*=                      
+                                      <span class="o">*********</span>*;                       
+                                        <span class="o">******</span>#*                        
+                                          <span class="o">***</span>#*                         
+                               <span class="y">#$********</span>  $#*-                         
+                              <span class="y">#$$#$***:***</span>$#*-                          
+                              <span class="y">$$$$$#*$***</span>$#*-<span class="y">****</span>                       
+             <span class="o">===</span>             <span class="y">#$$$$##$$$*******$$$***</span>                    
+           <span class="o">*=====</span>           <span class="y">#$$$$###$$**!!##*=*=******</span>    <span class="g">####</span>          
+          <span class="o">*****=</span>           <span class="y">#$$#$###$$#*!*##**;:!!=~::-</span>    <span class="g">###**</span>         
+         <span class="o">*****</span>             <span class="y">$$#$$##$$#*!!##*!;:=!=~~:,</span>      <span class="g">******</span>       
+       <span class="o">******</span>             <span class="y">#$$$$##$$#*!*##**;:=!=~::,</span>        <span class="g">******</span>      
+     <span class="o">******;;</span>            <span class="y">#$$$$##$$#*!!##*!;:=!=~~:,</span>           <span class="g">******</span>    
+     <span class="o">******;;;</span>          <span class="y">#$$$$##$$#*!!##**;:=!=~~:,</span>             <span class="g">******=</span>  
+       <span class="o">******;;;</span>       <span class="y">#$$$$##$$#*!!##**;:=!=~~:</span>              <span class="g">##******</span>  
+         <span class="o">******;;;</span>     <span class="y">$$#$###$$*!!*#**;:=!=~~:</span>            <span class="g">###********</span>  
+           <span class="o">*****;;;</span>   <span class="y">$$#$###$$*!!*##*;:=!=~::</span>           <span class="g">###*******</span>     
+            <span class="o">*****;</span>   <span class="y">*$$$$##$$#!!*##*;:=!=~::</span>           <span class="g">##*******</span>       
+              <span class="o">**</span>     <span class="y">$$$$##$$#*!*#**;:=!=~::</span>            <span class="g">#******</span>         
+                     <span class="y">$$$##$$#*!!##*=:!!=-:~</span>              <span class="g">****</span>           
+                      <span class="y">$##$$#*!*##!=:=!=~::</span>                              
+                        <span class="y">$$#*!!##*=:!!=-:~</span>                               
+                           <span class="y">!*##!=:===~:~</span>                                
+                                  <span class="y">!=-</span>                                   
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">**************</span>                       
+                                    <span class="o">***********</span>$*=                      
+                                      <span class="o">*********</span>*;                       
+                                        <span class="o">******</span>#*.                       
+                                          <span class="o">***</span>**                         
+                               <span class="y">#*********</span>  $#;,                         
+                              <span class="y">#$$#$**~:***</span>$#*,                          
+                              <span class="y">$$#$##$***=</span>$$*:<span class="y">****</span>                       
+             <span class="o">!!!!</span>            <span class="y">$$#$###$$*******#$$$***</span>                    
+           <span class="o">**!!!!!</span>          <span class="y">#$#$$##$$#*!!##*!;;*******</span>     <span class="g">###</span>          
+          <span class="o">******</span>           <span class="y">#$$$$##$$#*!!##**=;!!!:**~*</span>    <span class="g">###**;</span>        
+         <span class="o">*****</span>             <span class="y">$$$$##$$#*!!##**=;=!!:-:;-</span>     <span class="g">*******</span>       
+       <span class="o">******</span>             <span class="y">$$#$##$$#*!!###*=;!!!;-::-</span>        <span class="g">******</span>      
+      <span class="o">******;;</span>           <span class="y">$$#$##$$$**!!##!=;=!!;-::,</span>          <span class="g">******;</span>    
+      <span class="o">******;;;</span>         <span class="y">#$#$###$$**!*##*=;=!!:-::,</span>             <span class="g">******!</span>  
+        <span class="o">*****;;;;</span>      <span class="y">*$$$$##$$#*!*##*=;=!!:-:~,</span>             <span class="g">##*******</span> 
+          <span class="o">*****;;;;</span>    <span class="y">$$$$##$$#*!*##*=;=!!;-:~</span>             <span class="g">####*******</span> 
+            <span class="o">*****;;</span>   <span class="y">$$#$##$$#*!!##*=;=!!:-:~</span>            <span class="g">###*******</span>    
+             <span class="o">****;</span>   <span class="y">#$#$##$$#*!!##*=;;!!:-;~</span>           <span class="g">###*#*****</span>      
+                     <span class="y">$#$##$$#*!!##*!;;!!:-;~</span>            <span class="g">#*#*****</span>        
+                     <span class="y">$$###$#*!!##*!;=!=;-;~</span>              <span class="g">****</span>           
+                      <span class="y">$##$$**!##*=;;!!:-;~</span>                              
+                        <span class="y">$$*!!##*!;;!!;-;~</span>                               
+                           <span class="y">!##*!;!!!:-;-</span>                                
+                                  <span class="y">!:</span>                                    
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*************</span>                        
+                                    <span class="o">***********</span>$*=                      
+                                      <span class="o">********</span>$*=                       
+                                        <span class="o">******</span>*!                        
+                                          <span class="o">***</span>#*                         
+                               <span class="y">#**********</span> $#!-                         
+                               <span class="y">$#$***~:;**</span>$#*,                          
+                              <span class="y">$$$$##$***=</span>$#=~<span class="y">*****</span>                      
+             <span class="o">!!!!!</span>           <span class="y">$$#$##$$#******##$$#***</span>                    
+            <span class="o">**!!!!!</span>         <span class="y">#$#$##$$##*!#***;*********</span>      <span class="g">##</span>          
+          <span class="o">******.</span>          <span class="y">#$#$##$$#**!###*=;=**=~:*--</span>    <span class="g">###**</span>         
+         <span class="o">******.</span>           <span class="y">$##$##$$#*!*##*=;;!!=:-;:-</span>     <span class="g">#*****=</span>       
+        <span class="o">*****..</span>           <span class="y">$$$$##$$#*!*##*=;=!!=:~;:-</span>        <span class="g">******</span>      
+       <span class="o">*****.==</span>          <span class="y">$$#$##$$#*!!##*!;;!!=:~;:-</span>          <span class="g">*****==</span>    
+        <span class="o">*****===</span>        <span class="y">#$#$##$$#*!!##*!;;!!=:~;:-</span>            <span class="g">*******</span>   
+         <span class="o">*****====</span>      <span class="y">$#$##$$#*!!##*=;;!!=:~;:,</span>               <span class="g">******!</span> 
+           <span class="o">*****====</span>   <span class="y">$#$##$$#*!!##*=;;!!!:~;:,</span>             <span class="g">**********</span> 
+             <span class="o">*****==</span>  <span class="y">$$$$##$$#*!##*==;!!=:~;-</span>             <span class="g">***********</span>  
+               <span class="o">***</span>   <span class="y">#$$$##$$**!##**=;!!=:~;~</span>            <span class="g">**********</span>     
+                     <span class="y">$#$##$$#**##**;;=!=~:;,</span>            <span class="g">*********</span>       
+                      <span class="y">$##$$#*!##*!=;!!=~:;-</span>             <span class="g">******</span>          
+                      <span class="y">##$$#*!##**=;=!=~:;,</span>                <span class="g">**</span>            
+                        <span class="y">$#*!##*==;!!=~:;,</span>                               
+                           <span class="y">*#*!=;!!=~:;</span>                                 
+                                 <span class="y">!=~</span>                                    
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*************</span>                        
+                                    <span class="o">***********</span>$!;                      
+                                      <span class="o">********</span>$!=                       
+                                        <span class="o">*****</span>$!;                        
+                                          <span class="o">***</span>*!                         
+                               <span class="y">#**********</span> $*!.                         
+                              <span class="y">#$#****~:;**</span>$#!-                          
+                              <span class="y">$#$#*$***;=</span>$#!~<span class="y">*****</span>                      
+              <span class="o">!!!!!</span>          <span class="y">$$$###$#******</span>~<span class="y">###$#***</span>                    
+            <span class="o">**!!!!!</span>         <span class="y">##$$##$$#*!****=**********</span>      <span class="g">##</span>          
+           <span class="o">*****..</span>         <span class="y">#$####$$#*!*##*!;;=*=:*;;*-</span>    <span class="g">##***</span>         
+          <span class="o">*****..</span>          <span class="y">$#$##$$#*!*##*!=;!*!;-:;~~</span>     <span class="g">******=</span>       
+        <span class="o">******.</span>           <span class="y">$#$##$$#***##*!;;=*!;~:;~~</span>       <span class="g">******=</span>      
+        <span class="o">****.===</span>         <span class="y">$#$##$$#**!##**;;!*==-:;-~</span>         <span class="g">*****===</span>    
+         <span class="o">*****====</span>      <span class="y">#$$###$$**!##**=;!*!;-:;--</span>            <span class="g">******=</span>   
+           <span class="o">****====</span>     <span class="y">$#$##$$#*!##*!=;!*!;-;;--</span>              <span class="g">******=!</span> 
+            <span class="o">*****===</span>   <span class="y">$#$##$$#*!##*!=;!*!;-;;,,</span>              <span class="g">*********</span> 
+              <span class="o">****==</span>  <span class="y">$#$##$$#*!##**!;=!!;-;;-,</span>             <span class="g">***********</span> 
+               <span class="o">**</span>    <span class="y">#$$##$$#*!*#**;;=*=;-;;,.</span>            <span class="g">**********</span>    
+                     <span class="y">$$$#$$#*!*##*!;=*!;-;;.</span>            <span class="g">**********</span>      
+                      <span class="y">$##$#***#**!;=!!;-;;-</span>             <span class="g">*******</span>         
+                      <span class="y">##$#*!!##*!;=*!;-;;-</span>               <span class="g">****</span>           
+                        <span class="y">$#!!##*;;=*=;-;:-</span>                               
+                           <span class="y">##*=;=*=;-;:</span>                                 
+                                 <span class="y">=;</span>                                     
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*************</span>                        
+                                    <span class="o">***********</span>$*:                      
+                                      <span class="o">********</span>#*!                       
+                                        <span class="o">*****</span>$*!                        
+                                          <span class="o">**</span>$*:                         
+                               <span class="y">#**********</span> $**                          
+                              <span class="y">##$***-~:;**</span>$*=,<span class="y">*</span>                         
+                             <span class="y">*####$****;=</span>#**,<span class="y">*****</span>                      
+              <span class="o">!!!!!!</span>         <span class="y">$#$##$#******</span>*-<span class="y">###$#***</span>                    
+             <span class="o">**!!!!!</span>        <span class="y">#####$##**###!=**********</span>                   
+           <span class="o">******.</span>         <span class="y">##$##$$#***##*!=;=*!;*:*~-,</span>    <span class="g">##**=</span>         
+          <span class="o">*****..</span>         <span class="y">#$###$$#***###!=;!!*=:~;;-~</span>     <span class="g">*****==</span>       
+         <span class="o">*****..</span>          <span class="y">$###$$#***###!=;=**!:~;:-~</span>       <span class="g">******=</span>      
+         <span class="o">****====</span>        <span class="y">$####$##**###!=;=!!!:~;;-~</span>         <span class="g">******=</span>     
+          <span class="o">*****===</span>      <span class="y">##$##$##**###!=;!!*=:~;;--</span>           <span class="g">*******=</span>   
+            <span class="o">****====</span>   <span class="y">#####$##**###!!;!!*=:~;;.-</span>              <span class="g">******=!</span> 
+             <span class="o">*****===</span>  <span class="y">$###$$#**###!!;!!*=:~;:.-</span>               <span class="g">********</span> 
+               <span class="o">****=</span>  <span class="y">$###$$#***##!=;=!*!:~;:-.</span>              <span class="g">**********</span> 
+                     <span class="y">#####$#***##*!==!!!:~;;~</span>             <span class="g">***********</span>   
+                     <span class="y">#$##$##**##!!==!*=::;:-</span>            <span class="g">**********</span>      
+                      <span class="y">##$$#**##*==;!!!::;:-</span>             <span class="g">********</span>        
+                       <span class="y">#$#**##*!==!*!:~;:~</span>              <span class="g">*****</span>           
+                        <span class="y">#**##*!=;!*;:~;:~</span>                               
+                           <span class="y">##!=;!*;:~;~</span>                                 
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">#############</span>                        
+                                    <span class="o">###########</span>#*-                      
+                                      <span class="o">########</span>#*;                       
+                                        <span class="o">#####</span>#*=                        
+                                          <span class="o">##</span>#*=                         
+                               <span class="y">***********</span> #*!                          
+                              <span class="y">##****-~:;**</span>#*!<span class="y">**</span>                         
+                             <span class="y">#####****;;=</span>#**.<span class="y">*****</span>                      
+              <span class="o">#!!!!!!</span>        <span class="y">#######******</span>;-<span class="y">#####***</span>                    
+             <span class="o">###!!!!</span>        <span class="y">#######***##*!***********.</span>                  
+            <span class="o">#####..</span>        <span class="y">#######***##**===**=~:****</span>     <span class="g">####=</span>         
+           <span class="o">#####..</span>        <span class="y">########**###*!;=!*=;~:=;,-</span>     <span class="g">#####=</span>        
+          <span class="o">####..=</span>         <span class="y">#######**###*!;=**!;~;=:,~</span>      <span class="g">######==</span>      
+          <span class="o">#####===</span>       <span class="y">#######**###*===!*!;~;=:,-</span>        <span class="g">#######=</span>     
+            <span class="o">####====</span>    <span class="y">#######**###*!=!!*!;~:=:,-</span>           <span class="g">######=</span>    
+             <span class="o">####====</span>   <span class="y">######***##*!==!*=;~:=:--</span>             <span class="g">######==</span>  
+              <span class="o">#####=..</span> <span class="y">######***##*!==!*=;~==:-.</span>               <span class="g">#######!</span> 
+                <span class="o">###.</span>  <span class="y">#######**##*===!*!;~;;:~,</span>                 <span class="g">#######</span> 
+                     <span class="y">#######**##**=;**!;~:=:~</span>                <span class="g">#########</span>  
+                      <span class="y">#####**###!==!*=;~;;:~</span>               <span class="g">########</span>     
+                      <span class="y">####**###*=;**!;~==:~</span>             <span class="g">#########</span>       
+                       <span class="y">##**###*=;**!;~:;~~</span>              <span class="g">######</span>          
+                        <span class="y">#**##*==!*!;~:;~~</span>                 <span class="g">#</span>             
+                           <span class="y">#*===**;~;;-</span>                                 
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">#############</span>                        
+                                    <span class="o">###########</span>#*                       
+                                      <span class="o">########</span>#*:                       
+                                        <span class="o">#####</span>#*;                        
+                                         <span class="o">###</span>#!=                         
+                               <span class="y">************</span>#*:                          
+                              <span class="y">##***.-~:;**</span>#*!<span class="y">**</span>                         
+                  <span class="o">!!</span>         <span class="y">#####***:;;=</span>#*!<span class="y">******</span>                      
+               <span class="o">#!!!!!</span>       <span class="y">*######******</span>#=-<span class="y">#####***</span>                    
+              <span class="o">###!!!.</span>       <span class="y">######***##*!******#*****.</span>                  
+             <span class="o">####...</span>       <span class="y">#######**###*===**=:******.</span>     <span class="g">**==</span>         
+            <span class="o">###...</span>        <span class="y">#######**###*!==**!=::==~~~</span>    <span class="g">*####==</span>        
+           <span class="o">####..=</span>        <span class="y">######**###*!==**!::;==~~-</span>     <span class="g">######===</span>      
+           <span class="o">#####===</span>      <span class="y">######***##*!==!*!=::=;~~-</span>        <span class="g">######==</span>     
+             <span class="o">####====</span>   <span class="y">######***##*!==!*!=::=;~~-</span>          <span class="g">######==</span>    
+              <span class="o">####====</span>  <span class="y">*#####**##*!!==*!=::=;~~,</span>            <span class="g">######==</span>   
+               <span class="o">#####..</span> <span class="y">######**###!!==*!=::=;-~,</span>               <span class="g">######=!</span> 
+                 <span class="o">###</span>  <span class="y">######**###*!=!*!=::=;-~.</span>                 <span class="g">#######</span> 
+                      <span class="y">#####**###*!==*!=::=;-~</span>                 <span class="g">#########</span> 
+                      <span class="y">#####**##*!=!*!=::=;-~</span>               <span class="g">#########</span>    
+                      <span class="y">####**##**==*!=::=;-~</span>             <span class="g">#########</span>       
+                       <span class="y">##**##**==*!=::=;-~</span>             <span class="g">########</span>         
+                         <span class="y">*##**==*!!::=;,~</span>                <span class="g">###</span>            
+                           <span class="y">#!==*!!:~=;,~</span>                                
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">############</span>                         
+                                    <span class="o">##########</span>#!=                       
+                                      <span class="o">#######</span>##!,                       
+                                        <span class="o">#####</span>#!~                        
+                                         <span class="o">###</span>#!:                         
+                              <span class="y">#************</span>#!;                          
+                              <span class="y">##***,-~:;**</span>#!;<span class="y">**</span>                         
+                  <span class="o">***</span>        <span class="y">####****:;;=</span>#!;<span class="y">******</span>                      
+                <span class="o">******</span>      <span class="y">######******</span>#!!<span class="y">*#####****</span>                   
+              <span class="o">####**..</span>      <span class="y">######**##*!******###****</span>                   
+             <span class="o">#####..</span>       <span class="y">######**###*===**=:*****~~.</span>     <span class="g">**!</span>          
+            <span class="o">#####..</span>       <span class="y">######**###*!==***=:;;=;,:-</span>    <span class="g">####!!!</span>        
+            <span class="o">####.!!</span>       <span class="y">#####***##*!==***=:~;=;-~,</span>     <span class="g">######!!</span>       
+             <span class="o">####!!!</span>     <span class="y">######**##*!!=!*!=:~;=;,~,</span>       <span class="g">######!!</span>      
+              <span class="o">####!!!</span>   <span class="y">######**###!!=!*!=:~;=;,:,</span>         <span class="g">######!!!</span>    
+               <span class="o">####!!!!</span> <span class="y">*####**###!!==**!:~;=;,:,</span>            <span class="g">######!!</span>   
+                <span class="o">####...</span><span class="y">#####**###!!=!**!;~;=;,:</span>               <span class="g">######!!</span>  
+                  <span class="o">#.</span>  <span class="y">######**##*===**=;~;=:,:</span>                 <span class="g">######**</span> 
+                      <span class="y">#####**##*!==**!;~;=;,:</span>                 <span class="g">########.</span> 
+                      <span class="y">####**##*!==**!;~;=:,~</span>                <span class="g">#########</span>   
+                      <span class="y">###**##*!!=***;~;=:,~</span>              <span class="g">#########</span>      
+                       <span class="y">##**##!!=!**;~;=:,~</span>             <span class="g">########</span>         
+                         <span class="y">*##!!=***=~;=:,~</span>              <span class="g">######</span>           
+                           <span class="y">*!=**!=~;=;,~</span>                                
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">############</span>                         
+                                    <span class="o">##########</span>#!:                       
+                                      <span class="o">#######</span>#!=                        
+                                       <span class="o">#####</span>#*!.                        
+                                         <span class="o">###</span>*!-                         
+                              <span class="y">############</span>##=:                          
+                              <span class="y">#####,-~:;;</span>##!:<span class="y">##</span>                         
+                  <span class="o">****</span>       <span class="y">*######~:;;=</span>#!=<span class="y">*#####</span>                      
+                <span class="o">#******</span>     <span class="y">#####*#####=</span>#!=<span class="y">*########</span>                    
+               <span class="o">####*..</span>      <span class="y">#####**##*!##############</span>                   
+              <span class="o">#####..</span>      <span class="y">#####**###*!=##*!########..</span>      <span class="g">*!</span>          
+             <span class="o">####...</span>      <span class="y">#####***##*!==**!!;:;#=~-:,</span>    <span class="g">*###!!</span>         
+             <span class="o">###.!!!</span>      <span class="y">#####**##*!==**!!;:;==~-:,</span>    <span class="g">######!!</span>        
+              <span class="o">####!!!</span>    <span class="y">#####**###!!=!*!!;:===~-:</span>       <span class="g">######!!!</span>      
+               <span class="o">####!!!</span>  <span class="y">#####***##!!==**!;:===~-:</span>         <span class="g">######!!!</span>     
+                <span class="o">####!!!!</span><span class="y">####***##*!==**!;:;==~-:</span>            <span class="g">######!!</span>    
+                  <span class="o">###..</span><span class="y">#####**##*!=!**!;:;==~-:</span>              <span class="g">######!!</span>   
+                   <span class="o">.</span>   <span class="y">####**##*!==**!=:;==~~:</span>                <span class="g">######!**</span> 
+                      <span class="y">####**##*!!=**!;:;==~~:</span>                  <span class="g">#######.</span> 
+                      <span class="y">####**##!!=**!!::==~~:</span>                <span class="g">##########</span>  
+                      <span class="y">###**##*!=**!!::==~~:</span>              <span class="g">##########</span>     
+                       <span class="y">#**##*!==*!!;:=;~~~</span>            <span class="g">##########</span>        
+                         <span class="y">##*!==*!!;:==~~~</span>             <span class="g">#######</span>           
+                            <span class="y">!!**=;:==~~~</span>                <span class="g">##</span>              
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">###########</span>                          
+                                    <span class="o">##########</span>#!,                       
+                                      <span class="o">#######</span>#!:                        
+                                       <span class="o">#####</span>#!;                         
+                                         <span class="o">##</span>#!=                          
+                              <span class="y">############</span>#*!,                          
+                              <span class="y">#####,-~:;#</span>##!~<span class="y">###</span>                        
+                  <span class="o">*****</span>      <span class="y">#######~:;;</span>*#!:<span class="y">*######</span>                     
+                 <span class="o">#******</span>    <span class="y">#####*#####=</span>#!;<span class="y">*########</span>                    
+                <span class="o">####...</span>     <span class="y">####**##*!##########*####</span>                   
+               <span class="o">###....</span>     <span class="y">#####**##*!!#**!#########,</span>                   
+              <span class="o">####...</span>     <span class="y">#####**##*!!=**!=;:;#=:##~,</span>    <span class="g">###!!!</span>         
+              <span class="o">####!!!</span>     <span class="y">####**##*!!=**!!;:===;-:~,</span>   <span class="g">######!!!</span>        
+               <span class="o">####!!!</span>   <span class="y">#####**##!!=!**!;::==;-:~,</span>     <span class="g">######!!!</span>       
+                <span class="o">####!!!!</span> <span class="y">####**##*!=!**!;::==;-:~.</span>       <span class="g">######!!!</span>      
+                 <span class="o">####!!!</span><span class="y">####**##*!!!**!;::==;-:~</span>           <span class="g">######!!</span>     
+                  <span class="o">####.</span><span class="y">#####*##*!!=**!=::==;-~~</span>             <span class="g">######!!!</span>   
+                       <span class="y">####**##!!=**!!;:==;-:~</span>               <span class="g">######!!*</span>  
+                      <span class="y">####**##*!=**!;;:;=;-:~</span>                 <span class="g">######**.</span> 
+                      <span class="y">####*##*!!!*!!;:;=;-~~</span>                <span class="g">#########.</span>  
+                       <span class="y">##**#*!!=**!;:;=;-:~</span>              <span class="g">##########</span>     
+                       <span class="y">#**##!!!**!;:;==-~~</span>            <span class="g">##########</span>        
+                         <span class="y">##*!=**!=:==;-~~</span>             <span class="g">#######</span>           
+                            <span class="y">=!*!=:;==-~~</span>               <span class="g">###</span>              
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">###########</span>                          
+                                    <span class="o">#########</span>#!=                        
+                                      <span class="o">######</span>#*!:                        
+                                       <span class="o">#####</span>#!~                         
+                                         <span class="o">##</span>#!;                          
+                              <span class="y">############</span>#!!                           
+                             <span class="y">*#####-~~:;#</span>#!=-<span class="y">###</span>                        
+                   <span class="o">*****</span>     <span class="y">######-~:;;</span>#*!~<span class="y">*######</span>                     
+                  <span class="o">#*****</span>    <span class="y">####*#####;=</span>#!:<span class="y">**#######</span>                    
+                 <span class="o">####,,,</span>    <span class="y">####*##**######*####*####</span>                   
+                <span class="o">####,,,</span>    <span class="y">####**##*!!#**!###########</span>                   
+               <span class="o">####,,,</span>    <span class="y">*###**##*!!=**!!=:;##;#~#-.</span>    <span class="g">#!!!!</span>          
+               <span class="o">####!!!</span>    <span class="y">####**##*!=!**!=:;==;~~:~.</span>   <span class="g">#####!!!</span>         
+                <span class="o">####!!!</span>  <span class="y">####**##*!=!**!=:;==;~~:~,</span>    <span class="g">######!!!</span>        
+                 <span class="o">####!!!</span> <span class="y">###**##*!!!**!=::==;~-:~</span>       <span class="g">######!!!</span>       
+                  <span class="o">####!!</span><span class="y">####**#*!!=**!=;:;==~-:-</span>         <span class="g">######!!!!</span>     
+                   <span class="o">###..</span><span class="y">###**##*!=**!!;:;==:-:~.</span>           <span class="g">#####!!!!</span>    
+                       <span class="y">####*##*!=!*!!=:;==:-:-</span>              <span class="g">#####!!!!</span>   
+                      <span class="y">*###**#*!==**!=:;==:-:~</span>                <span class="g">######***</span>  
+                      <span class="y">###**##*!=**!=:;==:-:~</span>                <span class="g">########,,</span>  
+                       <span class="y">##*##*!=**!!:;==;-:~</span>              <span class="g">###########</span>    
+                       <span class="y">#*##*!=!*!!;:==;-:~</span>             <span class="g">##########</span>       
+                          <span class="y">#!!!**=;:==;-:~</span>            <span class="g">#########</span>          
+                             <span class="y">**!=:;=;-:~</span>              <span class="g">####,</span>             
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">##########</span>                           
+                                    <span class="o">#########</span>#!~                        
+                                     <span class="o">#######</span>#!;                         
+                                       <span class="o">####</span>#*;-                         
+                                        <span class="o">##</span>##!~                          
+                              <span class="y">############</span>#!;                           
+                             <span class="y">######-~::;#</span>#!=<span class="y">####</span>                        
+                   <span class="o">#*****</span>   <span class="y">*######-~:;;</span>#*!.<span class="y">*######</span>                     
+                   <span class="o">#*****</span>   <span class="y">###*#####:;</span>##;~<span class="y">**#######</span>                    
+                  <span class="o">####,,,</span>  <span class="y">####**#**######**####*####</span>                   
+                 <span class="o">####,,,</span>   <span class="y">###**##*!##***############</span>                   
+                <span class="o">####,,</span>    <span class="y">####**#**!=***!=:;##;#~#:..</span>    <span class="g">!!!!</span>           
+                <span class="o">####!!!</span>   <span class="y">#*#**##*!!***!;;:=!=~-::,</span>   <span class="g">#####!!!</span>          
+                  <span class="o">###!!!</span> <span class="y">####*##*!!!**!=;:=!=:-::,</span>    <span class="g">######!!!</span>         
+                   <span class="o">###!!!</span><span class="y">###**#*!!=**!=;:=!=:-::,.</span>     <span class="g">######!!!!</span>       
+                   <span class="o">####!</span><span class="y">###**##*!!***==:;!=:-::-.</span>       <span class="g">######!!!!</span>      
+                    <span class="o">###.</span><span class="y">###*##*!=***!=:;==;-~:-,</span>         <span class="g">######!!!!</span>     
+                       <span class="y">###**#*!!!**!=:;===-~:,,</span>            <span class="g">#####!!!!</span>    
+                       <span class="y">###*##*!!**!=;:===~~:-.</span>              <span class="g">#####!!***</span>  
+                      <span class="y">###*##*!=***=;:=!=~~:~.</span>               <span class="g">#######*,,</span>  
+                       <span class="y">#**#*!!***==:=!=~-:~.</span>             <span class="g">##########,</span>    
+                        <span class="y">*##*!!**==:;==~-:~.</span>            <span class="g">##########</span>       
+                          <span class="y">*!=**!=:;!=~-:~-</span>          <span class="g">##########</span>          
+                             <span class="y">**=;===:-:~</span>            <span class="g">#######</span>             
+                                                      <span class="g">#,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">#########</span>                            
+                                    <span class="o">########</span>#!=                         
+                                     <span class="o">#######</span>#;:                         
+                                       <span class="o">####</span>#!=                          
+                                        <span class="o">##</span>#!;,                          
+                              <span class="y">###########</span>#*!-                           
+                             <span class="y">######-~::;=</span>#!:<span class="y">####</span>                        
+                    <span class="o">#*****</span>  <span class="y">######-~~:;=</span>#!;<span class="y">**######</span>                     
+                   <span class="o">##*****</span>  <span class="y">##*#####:;;</span>#*=,<span class="y">**#######</span>                    
+                   <span class="o">###,,,</span>  <span class="y">###**#**######</span>~<span class="y">***##*#####</span>                   
+                  <span class="o">###,,,</span>   <span class="y">##**##*!!#**############--</span>                   
+                 <span class="o">###,,,*</span>  <span class="y">###**##*!!***!=#;##;~###--</span>     <span class="g">***</span>            
+                  <span class="o">###***</span>  <span class="y">##**##*!!***!=;;=!=:-:;:-</span>  <span class="g">####****</span>           
+                   <span class="o">###***</span><span class="y">###**#*!!!**!!;;!!=;-~;:-</span>   <span class="g">#####****</span>          
+                    <span class="o">###**</span><span class="y">##**##*!!***!;;;!=;~~;:-</span>     <span class="g">#####****</span>         
+                     <span class="o">###</span><span class="y">#*#*##*!!***!=;;!!=~~;:,,</span>      <span class="g">#####*****</span>       
+                     <span class="o">##.</span><span class="y">##**##!!!**!=;;=!=~~::.</span>         <span class="g">#####*****</span>      
+                       <span class="y">#*#*##*!!**!!;;=!=:-::.,</span>          <span class="g">#####*****</span>     
+                       <span class="y">##**#*!!***!=;;!=:-::,,</span>            <span class="g">#####*****</span>    
+                       <span class="y">##*##*!!**!=;;!!:-::,,</span>              <span class="g">######***,</span>   
+                       <span class="y">#**#*!!**!=;;!!;~::-,</span>             <span class="g">#########,,</span>    
+                        <span class="y">*#*!!***!;==!;~:;-,</span>           <span class="g">############</span>      
+                          <span class="y">*!!**!;;!!=~:;~-</span>         <span class="g">###########</span>          
+                             <span class="y">*!=;;!=:~;-</span>           <span class="g">########</span>             
+                                                     <span class="g">###</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">#########</span>                            
+                                    <span class="o">########</span>#!~                         
+                                     <span class="o">######</span>*!=,                         
+                                      <span class="o">####</span>**=~                          
+                                        <span class="o">##</span>#=;                           
+                              <span class="y">###########</span>#!=                            
+                            <span class="y">*#####,-~::;</span>**!-<span class="y">####</span>                        
+                     <span class="o">######</span> <span class="y">#*####-~~:;=</span>#;:<span class="y">**######</span>                     
+                    <span class="o">#######</span><span class="y">*##*#####:;;</span>*!=<span class="y">****##*###</span>                    
+                    <span class="o">###,,,</span> <span class="y">##**##!######</span>!,<span class="y">***##*#####</span>                   
+                   <span class="o">###,,,</span>  <span class="y">##**#*!!#**##############.</span>                   
+                  <span class="o">###,,,*</span> <span class="y">#***##*!!***!=#;##;~#:#~#-</span>     <span class="g">**</span>             
+                   <span class="o">###***</span> <span class="y">##**#*!!***!=;;!!=;~~;:-~</span> <span class="g">####****</span>            
+                    <span class="o">##***</span><span class="y">#***##*!!**!!=;=!=;~~;:-~</span>  <span class="g">#####****</span>           
+                     <span class="o">###*</span><span class="y">##**#*!!***!=;=!==:~;;-~</span>    <span class="g">#####****</span>          
+                      <span class="o">##</span><span class="y">##**#*!!!**!!;;!!=:~:;~~</span>      <span class="g">#####****</span>         
+                      <span class="o">#.</span><span class="y">##*##*!!**!==;=!;;~:;~-</span>        <span class="g">#####****</span>        
+                       <span class="y">#***#*!!***!=;=!!;~:;:-.</span>         <span class="g">#####****</span>       
+                       <span class="y">##*##*!!**!=;;!!;~~;:,-</span>           <span class="g">#####****</span>      
+                       <span class="y">***#*!!**!=;;!!;:~;:,-</span>             <span class="g">#####*####</span>    
+                       <span class="y">#*##*!!**!=;=!=:~;:,-</span>             <span class="g">########,,,</span>    
+                        <span class="y">*#*!!**!=;=!=;~;;,-</span>           <span class="g">###########.</span>      
+                          <span class="y">!!**!=;;!!;~:;--</span>         <span class="g">##########,</span>          
+                             <span class="y">*==;!!;~:;-</span>          <span class="g">#########</span>             
+                                                   <span class="g">####,</span>                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">********</span>                             
+                                    <span class="o">*******</span>*=;                          
+                                     <span class="o">******</span>*=:                          
+                                      <span class="o">****</span>*=;                           
+                                        <span class="o">*</span>**=-                           
+                              <span class="y">###########</span>*;:<span class="y">#</span>                           
+                            <span class="y">######--~:;;</span>*=;<span class="y">#####</span>                        
+                      <span class="o">######</span><span class="y">#####,-~::;</span>**=~<span class="y">**######</span>                     
+                     <span class="o">**####</span><span class="y">****####~:;;</span>#=:<span class="y">****#*####</span>                    
+                     <span class="o">***,,,</span><span class="y">##***!######</span>!=<span class="y">*****#*####,</span>                   
+                    <span class="o">***,,,</span><span class="y">****#*!!#**##############-</span>                    
+                    <span class="o">**,,,*</span><span class="y">*#**#*!!***!=#;##;:#:#:,--</span>     <span class="g">*</span>              
+                    <span class="o">******</span><span class="y">***#*!!!**!=;;!!!;:~;;~--</span> <span class="g">*******</span>             
+                     <span class="o">****</span><span class="y">*#**#*!!***!=;=!!;:~;;:,~</span> <span class="g">*********</span>            
+                      <span class="o">***</span><span class="y">#**#*!!***!=;=!!=:~:;:,~</span>  <span class="g">**********</span>           
+                       <span class="o">*</span><span class="y">****#*!!**!!;;!!!;~:;:,~</span>    <span class="g">**********</span>          
+                       <span class="o">.</span><span class="y">##*#*!!***!=;=!=;:~;;,~</span>      <span class="g">**********</span>         
+                        <span class="y">***#*!!**!=;=!!=:~;;~~,</span>       <span class="g">**********</span>        
+                       <span class="y">*#*#*!!**!!;;!!;:~;;~-,</span>         <span class="g">**********</span>       
+                       <span class="y">***#*!!**!;;=!=;~:;~--</span>           <span class="g">********##</span>      
+                       <span class="y">**#*!!**!!;=!!;~:;:,-</span>            <span class="g">******###,,</span>     
+                         <span class="y">#*!!**==;!!=:~;:,~</span>           <span class="g">*********,,</span>       
+                          <span class="y">!!**!=;!!!:~;;,~</span>         <span class="g">**********,</span>          
+                             <span class="y">!!;!!!;~;;-</span>         <span class="g">*********,</span>             
+                                                  <span class="g">*****,</span>                
+                                                   <span class="g">*</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">********</span>                             
+                                    <span class="o">*******</span>*=~                          
+                                     <span class="o">*****</span>*!=.                          
+                                      <span class="o">****</span>*=~                           
+                                       <span class="o">**</span>*==                            
+                             <span class="y">*##########</span>*!=-<span class="y">#</span>                           
+                            <span class="y">######-~~:;;</span>*=:<span class="y">######</span>                       
+                       <span class="o">####</span><span class="y">**####,-~::;</span>*!=<span class="y">!**######</span>                     
+                      <span class="o">**###</span><span class="y">**#####~~:;</span>!*=~<span class="y">******####</span>                    
+                      <span class="o">***--</span><span class="y">*****######</span>*=;<span class="y">!******####.</span>                   
+                     <span class="o">***--</span><span class="y">*****!!#**###############,</span>                    
+                     <span class="o">**--*</span><span class="y">*****!!***==#=##=:#:#;-,~.</span>                    
+                     <span class="o">*****</span><span class="y">*****!!**!=;;!!!=:~;;:,~-</span><span class="g">*******</span>              
+                      <span class="o">***</span><span class="y">*****!!***==;=!!=:~:;;-~</span><span class="g">**********</span>             
+                       <span class="o">**</span><span class="y">*****!!**!=;=!!!:~:;;~~~</span> <span class="g">**********</span>            
+                        <span class="o">*</span><span class="y">****!!***==;!!!=~~;;:-~</span>   <span class="g">**********</span>           
+                        <span class="y">*****!!**!=;;!!=:~;;:,~</span>     <span class="g">**********</span>          
+                        <span class="y">****!!**!=;;!!!:~:;:,~</span>       <span class="g">*********</span>          
+                        <span class="y">****!!**!=;=!==~:;;-~,</span>        <span class="g">*********</span>         
+                        <span class="y">***!!**!=;;!!=:~;;-~,</span>         <span class="g">**********</span>        
+                        <span class="y">***!!**==;!!=:~;;:~~</span>           <span class="g">*****#####-</span>      
+                         <span class="y">*!!**!;;;!!;~:;:-~</span>          <span class="g">********----</span>       
+                          <span class="y">!!**==;!!=~~;:,~</span>        <span class="g">************</span>          
+                             <span class="y">!=;!!!:~;;-</span>        <span class="g">**********-</span>             
+                                                <span class="g">*******-</span>                
+                                                  <span class="g">**</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*******</span>                              
+                                    <span class="o">******</span>*!;                           
+                                     <span class="o">*****</span>*!~                           
+                                      <span class="o">***</span>*!=                            
+                                       <span class="o">**</span>!!-                            
+                             <span class="y">###########</span>*!;<span class="y">##</span>                           
+                            <span class="y">######-~::;</span>*!!,<span class="y">######</span>                       
+                        <span class="o">###</span><span class="y">*####,--~:;;</span>*!:<span class="y">!**######</span>                     
+                       <span class="o">**##</span><span class="y">***####~~:;</span>*!!.<span class="y">******###</span>                     
+                       <span class="o">**--</span><span class="y">****######=</span>*!~<span class="y">!*****#####</span>                    
+                      <span class="o">***-</span><span class="y">*****!#**################,</span>                    
+                      <span class="o">**-*</span><span class="y">****!!***==#!#==:#;#;~##~</span>                     
+                       <span class="o">***</span><span class="y">****!!**!==;!!==:~;;:--~</span><span class="g">*******</span>               
+                       <span class="o">**</span><span class="y">*****!!**==;=!!;;~:;;~-</span><span class="g">**********</span>              
+                        <span class="o">*</span><span class="y">****!!**!===!!=;::;;:,~-</span><span class="g">*********</span>              
+                         <span class="y">****!!**==;!!==:~;;:-~-</span> <span class="g">**********</span>             
+                        <span class="y">****!!**!==;!!=;~;;;--~</span>   <span class="g">**********</span>            
+                        <span class="y">****!!**==;!!==::;;~-~</span>     <span class="g">**********</span>           
+                        <span class="y">****!**!===!==:~;;:,~.</span>      <span class="g">**********</span>          
+                        <span class="y">***!!**==;!!=;~;;:-~,</span>        <span class="g">**********</span>         
+                        <span class="y">***!**!===!==::;;-~-</span>         <span class="g">******#####</span>        
+                         <span class="y">**!**===!!=;~;;~-~</span>         <span class="g">*******#----</span>        
+                           <span class="y">!*!=;=!=;~;;:,~</span>       <span class="g">**********-*,</span>          
+                             <span class="y">==;!==::;;-</span>       <span class="g">**********--</span>             
+                                               <span class="g">*******--</span>                
+                                                <span class="g">***-</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*******</span>                              
+                                    <span class="o">*****</span>*!=,                           
+                                     <span class="o">****</span>*=;                            
+                                      <span class="o">**</span>**=-                            
+                                       <span class="o">*</span>*=;                             
+                             <span class="y">##########</span>*!=-<span class="y">##</span>                           
+                           <span class="y">*######-~::;</span>*=;<span class="y">#######</span>                       
+                         <span class="o">##</span><span class="y">*####,-~~:;;</span>*=-<span class="y">!**######</span>                     
+                        <span class="o">**#</span><span class="y">**####-~::;</span>*=:<span class="y">!!*****###</span>                     
+                        <span class="o">**-</span><span class="y">***######;=</span>!=-<span class="y">!*****#####</span>                    
+                       <span class="o">***</span><span class="y">****!!**##################</span>                    
+                       <span class="o">***</span><span class="y">****!!**!=#!#==##;#;~#~#,</span>                     
+                        <span class="o">**</span><span class="y">***!!**!===!!=;::;=;~-:</span><span class="g">######</span>                 
+                        <span class="o">*</span><span class="y">****!!**!===!!=;::;;:-</span><span class="g">***######</span>                
+                         <span class="y">****!**!===!!=;::;;;-~</span><span class="g">***#######</span>               
+                         <span class="y">***!!**!==!!=;;~;=;~-:,</span><span class="g">***#######</span>              
+                         <span class="y">***!!**==;!!=;::;;:-~~</span>  <span class="g">**#######</span>              
+                        <span class="y">****!**!==!!==::;=;-~~,</span>  <span class="g">***#######</span>             
+                        <span class="y">***!!**!=;!!=;::=;~~~-</span>    <span class="g">***#######</span>            
+                        <span class="y">***!!*!==!!==::;;~-:,</span>      <span class="g">***#######</span>           
+                        <span class="y">***!**!=;!!;;~;=;-~~</span>       <span class="g">****#######</span>          
+                         <span class="y">*!!*!==!!==::;;~~~</span>        <span class="g">*****####--</span>          
+                           <span class="y">**!=;!!=;:;;~-:</span>      <span class="g">*********---##</span>          
+                              <span class="y">;=!=;::=;-</span>      <span class="g">**********--</span>              
+                                              <span class="g">*******--</span>                 
+                                               <span class="g">***--</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">******</span>                               
+                                    <span class="o">*****</span>*=:                            
+                                     <span class="o">***</span>*!=-                            
+                                     <span class="o">***</span>*=:                             
+                                      <span class="o">*</span>!!=-                             
+                             <span class="y">$$$$$$$$$$</span>*=;<span class="y">$$$</span>                           
+                           <span class="y">$$$$$$$~~::;</span>!=~<span class="y">$$$$$$</span>                        
+                          <span class="o">*</span><span class="y">$$$$.,-~::;</span>*=;<span class="y">!!**$$$$$$</span>                     
+                         <span class="o">*</span><span class="y">*$$$$$$-~::;</span>*=~<span class="y">!!*****$$$</span>                     
+                         <span class="o">*</span><span class="y">***!$$$$$:;</span>*=;<span class="y">!!*****$$$$,</span>                    
+                        <span class="o">**</span><span class="y">***!!**$$$$$$$$$$$$$$$$$,,</span>                    
+                         <span class="o">*</span><span class="y">***!***!$$!$!=$$;$$$$$$~-</span>                     
+                         <span class="o">*</span><span class="y">***!**!===!!==::;=;:-~</span><span class="g">######</span>                  
+                         <span class="y">***!!**!==!!!=;::==:</span><span class="g">***#######</span>                 
+                         <span class="y">***!***!==!!!=::;=;~</span><span class="g">***#######</span>                 
+                         <span class="y">***!**!==!!!=;::==:-~</span><span class="g">***#######</span>                
+                         <span class="y">***!**!==!!==::;=;-~:-</span><span class="g">***#######</span>               
+                         <span class="y">**!!*!===!!=;::=;:-:~,</span> <span class="g">**#######</span>               
+                        <span class="y">***!**!==!!!=::;=:-:~-</span>  <span class="g">**########</span>              
+                        <span class="y">***!**!==!!=;:;=;~~:,</span>    <span class="g">***#######</span>             
+                         <span class="y">*!!*!==!!!=::==:-:-</span>     <span class="g">***########</span>            
+                         <span class="y">*!**!==!!=;:;=;-:~-</span>      <span class="g">****######-</span>           
+                           <span class="y">**!=!!!=::=;~~:</span>     <span class="g">********-----#</span>           
+                               <span class="y">!!=;:==:</span>      <span class="g">*********##--</span>              
+                                            <span class="g">********---</span>                 
+                                             <span class="g">****---</span>                    
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">******</span>                               
+                                    <span class="o">****</span>*=;                             
+                                     <span class="o">***</span>*=:                             
+                                     <span class="o">**</span>*!=,                             
+                                      <span class="o">*</span>*=;                              
+                             <span class="y">$$$$$$$$$$</span>!=-<span class="y">$$$</span>                           
+                           <span class="y">$$$$$$$~::;</span>*=;<span class="y">$$$$$$$$</span>                       
+                          <span class="y">*$$$$,--~::;</span>*=~<span class="y">!!**$$$$$</span>                      
+                          <span class="y">*$$$$$-~~::</span>*!;.<span class="y">!!****$$$$</span>                     
+                          <span class="y">**!$$$$$$:;</span>*=;<span class="y">!!****$$$$$</span>                     
+                          <span class="y">**!!**$$$$$$$$$$$$$$$$$$$</span>                     
+                          <span class="y">**!!**!$$!$!$$$;$$$-~$:,-</span>                     
+                         <span class="y">***!!*!===!!==::==;:-~:</span><span class="g">####</span>                    
+                         <span class="y">***!**!==!!!=;::;=;</span><span class="g">**#######</span>                   
+                         <span class="y">***!**!==!!!=;:;=;:</span><span class="g">**########</span>                  
+                         <span class="y">**!!*!===!!=;::==;-~</span><span class="g">**#######</span>                  
+                         <span class="y">**!!*!==!!!=;:;=;~-:</span><span class="g">***#######</span>                 
+                         <span class="y">**!**!==!!==::==:-~:-</span><span class="g">**########</span>                
+                         <span class="y">**!**===!!=;:;=;~-:~-</span><span class="g">***#######</span>                
+                        <span class="y">***!*!==!!==::==:-::,</span>  <span class="g">**########</span>               
+                         <span class="y">*!!*!==!!=;:;=;~~:--</span>  <span class="g">***#######</span>               
+                         <span class="y">*!**!=!!!=;:;;:-::-</span>    <span class="g">***#$$$$$$</span>              
+                            <span class="y">*==!!==:;=;~~:,</span>   <span class="g">*****$$------</span>             
+                               <span class="y">!!=;:==:</span>     <span class="g">********-##,-</span>               
+                                           <span class="g">*******----</span>                  
+                                            <span class="g">****---</span>                     
+                                            <span class="g">*-</span>                          
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                                   <span class="o">*****</span>                                
+                                    <span class="o">***</span>*==,                             
+                                    <span class="o">***</span>*=;                              
+                                     <span class="o">**</span>*=~                              
                                       *!=,                              
-                            <span style="color:#FFD56D">$$$$$$$$$$</span>*=;<span style="color:#FFD56D">$$$$</span>                           
-                           <span style="color:#FFD56D">$$$$$$$~::;</span>!=~<span style="color:#FFD56D">$$$$$$$</span>                        
-                          <span style="color:#FFD56D">$$$$$,-~~::</span>*==.<span style="color:#FFD56D">!!!*$$$$$</span>                      
-                          <span style="color:#FFD56D">$$$$$,-~~:;</span>*=;<span style="color:#FFD56D">!!!****$$$$</span>                     
-                          <span style="color:#FFD56D">*!$$$$$$::;</span>!=-<span style="color:#FFD56D">!!!***$$$$$</span>                     
-                          <span style="color:#FFD56D">*!!**$$$$$$$$$$$$$$$$$$--</span>                     
-                         <span style="color:#FFD56D">**!!**!$$!$!$$$$$$$$~$:--</span>                      
-                         <span style="color:#FFD56D">**!!*!===!!==::;==:~~::</span><span style="color:#88A077">###</span>                     
-                         <span style="color:#FFD56D">**!!*!==!!!=;::==</span><span style="color:#88A077">**#######</span>                     
-                         <span style="color:#FFD56D">**!!*!==!!!=;:;==</span><span style="color:#88A077">***#######</span>                    
-                         <span style="color:#FFD56D">**!**!==!!==::==;~</span><span style="color:#88A077">**########</span>                   
-                         <span style="color:#FFD56D">**!**===!!=;:;==;~</span><span style="color:#88A077">**########</span>                   
-                         <span style="color:#FFD56D">*!!*!==!!!=;:;=;~-:</span><span style="color:#88A077">**########</span>                  
-                         <span style="color:#FFD56D">*!!*!==!!==::==;-~:</span><span style="color:#88A077">***#######</span>                  
-                         <span style="color:#FFD56D">*!!*!==!!=;:;==~-:~-</span><span style="color:#88A077">**########</span>                 
-                         <span style="color:#FFD56D">*!!*!=!!!=::=;;~::--</span><span style="color:#88A077">***#######</span>                 
-                          <span style="color:#FFD56D">!**==!!==:;==~~:~-</span>  <span style="color:#88A077">**####$$$$</span>                
-                            <span style="color:#FFD56D">!==!!;;:==;~::,</span> <span style="color:#88A077">*****$$$$~~~</span>                
-                               <span style="color:#FFD56D">!!=::==~</span>    <span style="color:#88A077">*******~~~###</span>                
-                                          <span style="color:#88A077">******~~~~~</span>                   
-                                          <span style="color:#88A077">****~~~~~</span>                     
-                                           <span style="color:#88A077">*~~</span>                          
+                            <span class="y">$$$$$$$$$$</span>*=;<span class="y">$$$$</span>                           
+                           <span class="y">$$$$$$$~::;</span>!=~<span class="y">$$$$$$$</span>                        
+                          <span class="y">$$$$$,-~~::</span>*==.<span class="y">!!!*$$$$$</span>                      
+                          <span class="y">$$$$$,-~~:;</span>*=;<span class="y">!!!****$$$$</span>                     
+                          <span class="y">*!$$$$$$::;</span>!=-<span class="y">!!!***$$$$$</span>                     
+                          <span class="y">*!!**$$$$$$$$$$$$$$$$$$--</span>                     
+                         <span class="y">**!!**!$$!$!$$$$$$$$~$:--</span>                      
+                         <span class="y">**!!*!===!!==::;==:~~::</span><span class="g">###</span>                     
+                         <span class="y">**!!*!==!!!=;::==</span><span class="g">**#######</span>                     
+                         <span class="y">**!!*!==!!!=;:;==</span><span class="g">***#######</span>                    
+                         <span class="y">**!**!==!!==::==;~</span><span class="g">**########</span>                   
+                         <span class="y">**!**===!!=;:;==;~</span><span class="g">**########</span>                   
+                         <span class="y">*!!*!==!!!=;:;=;~-:</span><span class="g">**########</span>                  
+                         <span class="y">*!!*!==!!==::==;-~:</span><span class="g">***#######</span>                  
+                         <span class="y">*!!*!==!!=;:;==~-:~-</span><span class="g">**########</span>                 
+                         <span class="y">*!!*!=!!!=::=;;~::--</span><span class="g">***#######</span>                 
+                          <span class="y">!**==!!==:;==~~:~-</span>  <span class="g">**####$$$$</span>                
+                            <span class="y">!==!!;;:==;~::,</span> <span class="g">*****$$$$~~~</span>                
+                               <span class="y">!!=::==~</span>    <span class="g">*******~~~###</span>                
+                                          <span class="g">******~~~~~</span>                   
+                                          <span class="g">****~~~~~</span>                     
+                                           <span class="g">*~~</span>                          
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                   <span style="color:#E58051">****</span>                                 
-                                    <span style="color:#E58051">***</span>!=~                              
-                                    <span style="color:#E58051">**</span>*==-                              
-                                     <span style="color:#E58051">*</span>*=;                               
-                                     <span style="color:#E58051">*</span>*=~                               
-                            <span style="color:#FFD56D">$$$$$$$$$$</span>!=-<span style="color:#FFD56D">$$$$</span>                           
-                           <span style="color:#FFD56D">$$$$$$$~::</span>!==<span style="color:#FFD56D">$$$$$$$$</span>                        
-                         <span style="color:#FFD56D">*$$$$$--~::;</span>*=:<span style="color:#FFD56D">!!!!*$$$$$</span>                      
-                         <span style="color:#FFD56D">*$$$$$--~::;</span>!=~<span style="color:#FFD56D">!!!***!$$$$</span>                     
-                         <span style="color:#FFD56D">**$$$$$$~::;</span>==<span style="color:#FFD56D">=!!!**$$$$$$</span>                     
-                         <span style="color:#FFD56D">**!**$$$$$$$$$$$$$$$$$$,$,</span>                     
-                         <span style="color:#FFD56D">**!**!$$!$!$$$$$$$$~$$~,~</span>                      
-                         <span style="color:#FFD56D">**!*!===!!==;:;==:~~::-~,</span>                      
-                         <span style="color:#FFD56D">*!!*!==!!!=;:;==</span><span style="color:#88A077">*########</span>                      
-                         <span style="color:#FFD56D">*!!*!==!!!=;:;=;</span><span style="color:#88A077">**#######</span>                      
-                         <span style="color:#FFD56D">*!!*!==!!==;:;==</span><span style="color:#88A077">**########</span>                     
-                         <span style="color:#FFD56D">*!!*!==!!=;:;==;~</span><span style="color:#88A077">*########</span>                     
-                         <span style="color:#FFD56D">*!!*!==!!=;:;==:~</span><span style="color:#88A077">**########</span>                    
-                         <span style="color:#FFD56D">*!!*==!!!=;:==;:~</span><span style="color:#88A077">**########</span>                    
-                         <span style="color:#FFD56D">*!**==!!==;;==;~~:</span><span style="color:#88A077">**#######</span>                    
-                          <span style="color:#FFD56D">!*!==!!=;:;==:~::</span><span style="color:#88A077">**########</span>                   
-                          <span style="color:#FFD56D">!*!==!!=;:==;~~:~-</span><span style="color:#88A077">*#######$</span>                   
-                            <span style="color:#FFD56D">!==!!=;;==:~::,</span><span style="color:#88A077">****$$$$$$~</span>                  
-                               <span style="color:#FFD56D">!==:;=;~</span>  <span style="color:#88A077">******~~~~~~#</span>                  
-                                        <span style="color:#88A077">******~~~~~~</span>                    
-                                        <span style="color:#88A077">****~~~~~</span>                       
-                                         <span style="color:#88A077">**~~~</span>                          
+                                   <span class="o">****</span>                                 
+                                    <span class="o">***</span>!=~                              
+                                    <span class="o">**</span>*==-                              
+                                     <span class="o">*</span>*=;                               
+                                     <span class="o">*</span>*=~                               
+                            <span class="y">$$$$$$$$$$</span>!=-<span class="y">$$$$</span>                           
+                           <span class="y">$$$$$$$~::</span>!==<span class="y">$$$$$$$$</span>                        
+                         <span class="y">*$$$$$--~::;</span>*=:<span class="y">!!!!*$$$$$</span>                      
+                         <span class="y">*$$$$$--~::;</span>!=~<span class="y">!!!***!$$$$</span>                     
+                         <span class="y">**$$$$$$~::;</span>==<span class="y">=!!!**$$$$$$</span>                     
+                         <span class="y">**!**$$$$$$$$$$$$$$$$$$,$,</span>                     
+                         <span class="y">**!**!$$!$!$$$$$$$$~$$~,~</span>                      
+                         <span class="y">**!*!===!!==;:;==:~~::-~,</span>                      
+                         <span class="y">*!!*!==!!!=;:;==</span><span class="g">*########</span>                      
+                         <span class="y">*!!*!==!!!=;:;=;</span><span class="g">**#######</span>                      
+                         <span class="y">*!!*!==!!==;:;==</span><span class="g">**########</span>                     
+                         <span class="y">*!!*!==!!=;:;==;~</span><span class="g">*########</span>                     
+                         <span class="y">*!!*!==!!=;:;==:~</span><span class="g">**########</span>                    
+                         <span class="y">*!!*==!!!=;:==;:~</span><span class="g">**########</span>                    
+                         <span class="y">*!**==!!==;;==;~~:</span><span class="g">**#######</span>                    
+                          <span class="y">!*!==!!=;:;==:~::</span><span class="g">**########</span>                   
+                          <span class="y">!*!==!!=;:==;~~:~-</span><span class="g">*#######$</span>                   
+                            <span class="y">!==!!=;;==:~::,</span><span class="g">****$$$$$$~</span>                  
+                               <span class="y">!==:;=;~</span>  <span class="g">******~~~~~~#</span>                  
+                                        <span class="g">******~~~~~~</span>                    
+                                        <span class="g">****~~~~~</span>                       
+                                         <span class="g">**~~~</span>                          
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">!!!</span>                                 
-                                    <span style="color:#E58051">!!</span>!=:                               
-                                    <span style="color:#E58051">!!</span>!=~                               
-                                     <span style="color:#E58051">!</span>==,                               
+                                    <span class="o">!!!</span>                                 
+                                    <span class="o">!!</span>!=:                               
+                                    <span class="o">!!</span>!=~                               
+                                     <span class="o">!</span>==,                               
                                      !=;                                
-                            <span style="color:#FFD56D">$$$$$$$$$</span>!=:<span style="color:#FFD56D">$$$$$</span>                           
-                          <span style="color:#FFD56D">!$$$$$$$::;</span>!=~<span style="color:#FFD56D">$$$$$$$$</span>                        
-                         <span style="color:#FFD56D">!$$$$,-~~::;</span>!=,<span style="color:#FFD56D">!!!!$$$$$</span>                       
-                         <span style="color:#FFD56D">*$$$$,-~~::</span>!=;<span style="color:#FFD56D">=!!!!*!$$$$,</span>                     
-                         <span style="color:#FFD56D">*!$$$$$~~::</span>!=:<span style="color:#FFD56D">=!!!!*$$$$$,</span>                     
-                         <span style="color:#FFD56D">*!!*!$$$$$$$$$$$$$$$$$$$-</span>                      
-                         <span style="color:#FFD56D">*!!!!=$!!!$$$$$$$$~$$~$~-</span>                      
-                         <span style="color:#FFD56D">*!!!!=!!!==;;==;:~:;;~-~</span>                       
-                         <span style="color:#FFD56D">*!!!!=!!!==;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">-</span>                       
-                         <span style="color:#FFD56D">*!!!!=!!!=;;;=</span><span style="color:#88A077">!!$$$$$$$</span>                        
-                         <span style="color:#FFD56D">*!!!!=!!==;;==</span><span style="color:#88A077">!!$$$$$$$$</span>                       
-                         <span style="color:#FFD56D">*!!!==!!==;;==;</span><span style="color:#88A077">!$$$$$$$$</span>                       
-                         <span style="color:#FFD56D">*!!!==!!==;;=;;</span><span style="color:#88A077">!$$$$$$$$</span>                       
-                         <span style="color:#FFD56D">*!!!==!!==;==;:</span><span style="color:#88A077">!!$$$$$$$$</span>                      
-                         <span style="color:#FFD56D">*!*!==!!=;;==;:~</span><span style="color:#88A077">!$$$$$$$$</span>                      
-                          <span style="color:#FFD56D">!*!=!!!=;;=;;~~</span><span style="color:#88A077">!!$$$$$$$$</span>                     
-                          <span style="color:#FFD56D">!*!=!!==;;=;:~:</span><span style="color:#88A077">!!$$$$$$$$</span>                     
-                            <span style="color:#FFD56D">!=!!==;==;:~;</span><span style="color:#88A077">!!!$$$$$$$$</span>                    
-                               <span style="color:#FFD56D">!==;=;;~</span> <span style="color:#88A077">!!!!~~~~~~~~</span>                    
-                                       <span style="color:#88A077">!!!!!-~~~~~</span>                      
-                                       <span style="color:#88A077">!!!!~~~~~</span>                        
-                                       <span style="color:#88A077">!!~~~~~</span>                          
+                            <span class="y">$$$$$$$$$</span>!=:<span class="y">$$$$$</span>                           
+                          <span class="y">!$$$$$$$::;</span>!=~<span class="y">$$$$$$$$</span>                        
+                         <span class="y">!$$$$,-~~::;</span>!=,<span class="y">!!!!$$$$$</span>                       
+                         <span class="y">*$$$$,-~~::</span>!=;<span class="y">=!!!!*!$$$$,</span>                     
+                         <span class="y">*!$$$$$~~::</span>!=:<span class="y">=!!!!*$$$$$,</span>                     
+                         <span class="y">*!!*!$$$$$$$$$$$$$$$$$$$-</span>                      
+                         <span class="y">*!!!!=$!!!$$$$$$$$~$$~$~-</span>                      
+                         <span class="y">*!!!!=!!!==;;==;:~:;;~-~</span>                       
+                         <span class="y">*!!!!=!!!==;;=</span><span class="g">!$$$$$$$$</span><span class="y">-</span>                       
+                         <span class="y">*!!!!=!!!=;;;=</span><span class="g">!!$$$$$$$</span>                        
+                         <span class="y">*!!!!=!!==;;==</span><span class="g">!!$$$$$$$$</span>                       
+                         <span class="y">*!!!==!!==;;==;</span><span class="g">!$$$$$$$$</span>                       
+                         <span class="y">*!!!==!!==;;=;;</span><span class="g">!$$$$$$$$</span>                       
+                         <span class="y">*!!!==!!==;==;:</span><span class="g">!!$$$$$$$$</span>                      
+                         <span class="y">*!*!==!!=;;==;:~</span><span class="g">!$$$$$$$$</span>                      
+                          <span class="y">!*!=!!!=;;=;;~~</span><span class="g">!!$$$$$$$$</span>                     
+                          <span class="y">!*!=!!==;;=;:~:</span><span class="g">!!$$$$$$$$</span>                     
+                            <span class="y">!=!!==;==;:~;</span><span class="g">!!!$$$$$$$$</span>                    
+                               <span class="y">!==;=;;~</span> <span class="g">!!!!~~~~~~~~</span>                    
+                                       <span class="g">!!!!!-~~~~~</span>                      
+                                       <span class="g">!!!!~~~~~</span>                        
+                                       <span class="g">!!~~~~~</span>                          
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">!!</span>                                  
-                                    <span style="color:#E58051">!</span>!;;                                
-                                    <span style="color:#E58051">!</span>!;:                                
-                                    <span style="color:#E58051">!</span>!;~                                
+                                    <span class="o">!!</span>                                  
+                                    <span class="o">!</span>!;;                                
+                                    <span class="o">!</span>!;:                                
+                                    <span class="o">!</span>!;~                                
                                      !;-                                
-                            <span style="color:#FFD56D">$$$$$$$$$</span>=;-<span style="color:#FFD56D">$$$$$</span>                           
-                          <span style="color:#FFD56D">$$$$$$$~::</span>!=;<span style="color:#FFD56D">=$$$$$$$$</span>                        
-                         <span style="color:#FFD56D">$$$$$--~~::</span>!;;<span style="color:#FFD56D">=!!!!$$$$$</span>                       
-                         <span style="color:#FFD56D">$$$$$--~~::</span>!;:<span style="color:#FFD56D">=!!!!!!$$$$</span>                      
-                         <span style="color:#FFD56D">!$$$$$$~~::</span>!;~<span style="color:#FFD56D">=!!!!!$$$$$</span>                      
-                         <span style="color:#FFD56D">!!!!$$$$$$$$$$$$$$$$$$-~,</span>                      
-                         <span style="color:#FFD56D">!!!!=$!!=$$$$$$$$~$$~-~~</span>                       
-                         <span style="color:#FFD56D">!!!!=!!!==;;===:~:;;~-~-</span>                       
-                         <span style="color:#FFD56D">!!!!=!!!=;;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">-~,</span>                       
-                         <span style="color:#FFD56D">!!!!=!!!=;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~-</span>                        
-                         <span style="color:#FFD56D">!!!!=!!!=;;==</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">,</span>                        
-                          <span style="color:#FFD56D">!!!=!!!=;;==</span><span style="color:#88A077">!$$$$$$$$</span>                         
-                          <span style="color:#FFD56D">!!!=!!=;;;==</span><span style="color:#88A077">!$$$$$$$$</span>                         
-                          <span style="color:#FFD56D">!!!=!!==;;==</span><span style="color:#88A077">!$$$$$$$$$</span>                        
-                          <span style="color:#FFD56D">!!!=!!==;;==;</span><span style="color:#88A077">!$$$$$$$$</span>                        
-                          <span style="color:#FFD56D">!!!=!!==;===;</span><span style="color:#88A077">!$$$$$$$$</span>                        
-                           <span style="color:#FFD56D">!!=!!==;===:</span><span style="color:#88A077">!$$$$$$$$</span>                        
-                            <span style="color:#FFD56D">!=!!=;;==;~</span><span style="color:#88A077">!!$$$$$$$$</span>                       
-                               <span style="color:#FFD56D">!=;;==;</span><span style="color:#88A077">!!!!~~~~~~~</span>                       
-                                     <span style="color:#88A077">!!!!$$-~~~~</span>                        
-                                     <span style="color:#88A077">!!!~~~~~~~</span>                         
-                                      <span style="color:#88A077">!~~~~~~</span>                           
+                            <span class="y">$$$$$$$$$</span>=;-<span class="y">$$$$$</span>                           
+                          <span class="y">$$$$$$$~::</span>!=;<span class="y">=$$$$$$$$</span>                        
+                         <span class="y">$$$$$--~~::</span>!;;<span class="y">=!!!!$$$$$</span>                       
+                         <span class="y">$$$$$--~~::</span>!;:<span class="y">=!!!!!!$$$$</span>                      
+                         <span class="y">!$$$$$$~~::</span>!;~<span class="y">=!!!!!$$$$$</span>                      
+                         <span class="y">!!!!$$$$$$$$$$$$$$$$$$-~,</span>                      
+                         <span class="y">!!!!=$!!=$$$$$$$$~$$~-~~</span>                       
+                         <span class="y">!!!!=!!!==;;===:~:;;~-~-</span>                       
+                         <span class="y">!!!!=!!!=;;;=</span><span class="g">$$$$$$$$</span><span class="y">-~,</span>                       
+                         <span class="y">!!!!=!!!=;;=</span><span class="g">!$$$$$$$$</span><span class="y">~-</span>                        
+                         <span class="y">!!!!=!!!=;;==</span><span class="g">!$$$$$$$$</span><span class="y">,</span>                        
+                          <span class="y">!!!=!!!=;;==</span><span class="g">!$$$$$$$$</span>                         
+                          <span class="y">!!!=!!=;;;==</span><span class="g">!$$$$$$$$</span>                         
+                          <span class="y">!!!=!!==;;==</span><span class="g">!$$$$$$$$$</span>                        
+                          <span class="y">!!!=!!==;;==;</span><span class="g">!$$$$$$$$</span>                        
+                          <span class="y">!!!=!!==;===;</span><span class="g">!$$$$$$$$</span>                        
+                           <span class="y">!!=!!==;===:</span><span class="g">!$$$$$$$$</span>                        
+                            <span class="y">!=!!=;;==;~</span><span class="g">!!$$$$$$$$</span>                       
+                               <span class="y">!=;;==;</span><span class="g">!!!!~~~~~~~</span>                       
+                                     <span class="g">!!!!$$-~~~~</span>                        
+                                     <span class="g">!!!~~~~~~~</span>                         
+                                      <span class="g">!~~~~~~</span>                           
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">!!</span>                                  
-                                    <span style="color:#E58051">!</span>=;,                                
+                                    <span class="o">!!</span>                                  
+                                    <span class="o">!</span>=;,                                
                                     !;;                                 
                                     !;;                                 
                                     !;:                                 
-                            <span style="color:#FFD56D">$$$$$$$$</span>!;~<span style="color:#FFD56D">$$$$$$</span>                           
-                          <span style="color:#FFD56D">$$$$$$$~::</span>!;~<span style="color:#FFD56D">=$$$$$$$$</span>                        
-                         <span style="color:#FFD56D">$$$$$--~~::</span>!;~<span style="color:#FFD56D">=!!!!$$$$$</span>                       
-                         <span style="color:#FFD56D">$$$$,--~::;</span>!;,<span style="color:#FFD56D">=!!!!!!$$$$</span>                      
-                        <span style="color:#FFD56D">!$$$$$$-~::;</span>=;<span style="color:#FFD56D">==!!!!$$$$$$</span>                      
-                         <span style="color:#FFD56D">!$!$$$$$$$$$$$$$$$$$$$$~-</span>                      
-                         <span style="color:#FFD56D">!!!=$!$!$$$$$$$$:$$:--~-</span>                       
-                         <span style="color:#FFD56D">!!!==!!=;;===;:~:;;:-~~-</span>                       
-                         <span style="color:#FFD56D">!!!==!!=;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">~-~~,</span>                       
-                         <span style="color:#FFD56D">!!!==!!=;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">~-~-</span>                        
-                         <span style="color:#FFD56D">!!!==!!=;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~~-</span>                        
-                          <span style="color:#FFD56D">!!==!!=;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~~</span>                         
-                          <span style="color:#FFD56D">!!==!!=;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~-</span>                         
-                          <span style="color:#FFD56D">!!!=!!=;;=</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~,</span>                         
-                          <span style="color:#FFD56D">!!!=!!=;;==</span><span style="color:#88A077">$$$$$$$$$</span>                          
-                          <span style="color:#FFD56D">!!!=!!=;;==</span><span style="color:#88A077">$$$$$$$$$</span>                          
-                           <span style="color:#FFD56D">!!=!!=;;==</span><span style="color:#88A077">!$$$$$$$$</span>                          
-                            <span style="color:#FFD56D">!=!!;;;=;</span><span style="color:#88A077">!!$$$$$$$</span>                          
-                               <span style="color:#FFD56D">!;;==</span><span style="color:#88A077">!!!~~~~~~~</span>                          
-                                    <span style="color:#88A077">!!$$$$$--~</span>                          
-                                    <span style="color:#88A077">!!~~~~~~~</span>                           
-                                    <span style="color:#88A077">!~~~~~~~</span>                            
+                            <span class="y">$$$$$$$$</span>!;~<span class="y">$$$$$$</span>                           
+                          <span class="y">$$$$$$$~::</span>!;~<span class="y">=$$$$$$$$</span>                        
+                         <span class="y">$$$$$--~~::</span>!;~<span class="y">=!!!!$$$$$</span>                       
+                         <span class="y">$$$$,--~::;</span>!;,<span class="y">=!!!!!!$$$$</span>                      
+                        <span class="y">!$$$$$$-~::;</span>=;<span class="y">==!!!!$$$$$$</span>                      
+                         <span class="y">!$!$$$$$$$$$$$$$$$$$$$$~-</span>                      
+                         <span class="y">!!!=$!$!$$$$$$$$:$$:--~-</span>                       
+                         <span class="y">!!!==!!=;;===;:~:;;:-~~-</span>                       
+                         <span class="y">!!!==!!=;;=</span><span class="g">$$$$$$$$</span><span class="y">~-~~,</span>                       
+                         <span class="y">!!!==!!=;;=</span><span class="g">$$$$$$$$</span><span class="y">~-~-</span>                        
+                         <span class="y">!!!==!!=;;=</span><span class="g">!$$$$$$$$</span><span class="y">~~-</span>                        
+                          <span class="y">!!==!!=;;=</span><span class="g">!$$$$$$$$</span><span class="y">~~</span>                         
+                          <span class="y">!!==!!=;;=</span><span class="g">!$$$$$$$$</span><span class="y">~-</span>                         
+                          <span class="y">!!!=!!=;;=</span><span class="g">!$$$$$$$$</span><span class="y">~,</span>                         
+                          <span class="y">!!!=!!=;;==</span><span class="g">$$$$$$$$$</span>                          
+                          <span class="y">!!!=!!=;;==</span><span class="g">$$$$$$$$$</span>                          
+                           <span class="y">!!=!!=;;==</span><span class="g">!$$$$$$$$</span>                          
+                            <span class="y">!=!!;;;=;</span><span class="g">!!$$$$$$$</span>                          
+                               <span class="y">!;;==</span><span class="g">!!!~~~~~~~</span>                          
+                                    <span class="g">!!$$$$$--~</span>                          
+                                    <span class="g">!!~~~~~~~</span>                           
+                                    <span class="g">!~~~~~~~</span>                            
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">!</span>                                   
+                                    <span class="o">!</span>                                   
                                     ==-                                 
                                     ==-                                 
                                     ==-                                 
                                     ==,                                 
-                            <span style="color:#FFD56D">$$$$$$$$</span>=;<span style="color:#FFD56D">$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$::;</span>=;<span style="color:#FFD56D">==$$$$$$$$</span>                        
-                        <span style="color:#FFD56D">$$$$$--~~::;</span>=;<span style="color:#FFD56D">==!!!!$$$$$</span>                       
-                        <span style="color:#FFD56D">$$$$$--~~::</span>!=:<span style="color:#FFD56D">==!!!!!$$$$,</span>                      
-                        <span style="color:#FFD56D">!!$$$$$~~::</span>!=:<span style="color:#FFD56D">==!!!!$$$$,-</span>                      
-                        <span style="color:#FFD56D">!!!$$$$$$$$$$$$$$$$$$$$~,</span>                       
-                        <span style="color:#FFD56D">!!!==!!=$$$$$$$$$$$:~-:~-</span>                       
-                         <span style="color:#FFD56D">!!==!!=;;===;;::;;:-~:--</span>                       
-                         <span style="color:#FFD56D">!!==!!=;;</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;:-~:-</span>                        
-                         <span style="color:#FFD56D">!!!=!!=;;</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;~-:~-</span>                        
-                         <span style="color:#FFD56D">!!!=!!=;;</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~-:~-</span>                        
-                          <span style="color:#FFD56D">!!=!!=;;</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">~~:-</span>                         
-                          <span style="color:#FFD56D">!!=!!=;;</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">-~:-</span>                         
-                          <span style="color:#FFD56D">!!=!!=;;</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">-:~-</span>                         
-                          <span style="color:#FFD56D">!!==!!;;</span><span style="color:#88A077">!$$$$$$$$</span><span style="color:#FFD56D">-:-</span>                          
-                          <span style="color:#FFD56D">!!!=!!;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">~:-</span>                          
-                            <span style="color:#FFD56D">!=!!;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">~~</span>                           
-                            <span style="color:#FFD56D">!=!!;;=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">:</span>                            
-                                <span style="color:#FFD56D">=;</span><span style="color:#88A077">!!~~~~~~~~</span>                            
-                                  <span style="color:#88A077">!$$$$$$$$$</span>                            
-                                  <span style="color:#88A077">!!~~~~~~~</span>                             
-                                  <span style="color:#88A077">!!~~~~~~</span>                              
+                            <span class="y">$$$$$$$$</span>=;<span class="y">$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$::;</span>=;<span class="y">==$$$$$$$$</span>                        
+                        <span class="y">$$$$$--~~::;</span>=;<span class="y">==!!!!$$$$$</span>                       
+                        <span class="y">$$$$$--~~::</span>!=:<span class="y">==!!!!!$$$$,</span>                      
+                        <span class="y">!!$$$$$~~::</span>!=:<span class="y">==!!!!$$$$,-</span>                      
+                        <span class="y">!!!$$$$$$$$$$$$$$$$$$$$~,</span>                       
+                        <span class="y">!!!==!!=$$$$$$$$$$$:~-:~-</span>                       
+                         <span class="y">!!==!!=;;===;;::;;:-~:--</span>                       
+                         <span class="y">!!==!!=;;</span><span class="g">$$$$$$$$</span><span class="y">;:-~:-</span>                        
+                         <span class="y">!!!=!!=;;</span><span class="g">$$$$$$$$</span><span class="y">;~-:~-</span>                        
+                         <span class="y">!!!=!!=;;</span><span class="g">!$$$$$$$$</span><span class="y">~-:~-</span>                        
+                          <span class="y">!!=!!=;;</span><span class="g">!$$$$$$$$</span><span class="y">~~:-</span>                         
+                          <span class="y">!!=!!=;;</span><span class="g">!$$$$$$$$</span><span class="y">-~:-</span>                         
+                          <span class="y">!!=!!=;;</span><span class="g">!$$$$$$$$</span><span class="y">-:~-</span>                         
+                          <span class="y">!!==!!;;</span><span class="g">!$$$$$$$$</span><span class="y">-:-</span>                          
+                          <span class="y">!!!=!!;;=</span><span class="g">$$$$$$$$</span><span class="y">~:-</span>                          
+                            <span class="y">!=!!;;=</span><span class="g">$$$$$$$$</span><span class="y">~~</span>                           
+                            <span class="y">!=!!;;=</span><span class="g">$$$$$$$$</span><span class="y">:</span>                            
+                                <span class="y">=;</span><span class="g">!!~~~~~~~~</span>                            
+                                  <span class="g">!$$$$$$$$$</span>                            
+                                  <span class="g">!!~~~~~~~</span>                             
+                                  <span class="g">!!~~~~~~</span>                              
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">,</span>                                   
+                                    <span class="o">,</span>                                   
                                    !;~                                  
                                    !;~                                  
                                    !;~                                  
                                    !;~                                  
-                            <span style="color:#FFD56D">$$$$$$$</span>!;~<span style="color:#FFD56D">$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$::</span>!;~<span style="color:#FFD56D">==$$$$$$$$</span>                        
-                        <span style="color:#FFD56D">$$$$$--~~::</span>!;~<span style="color:#FFD56D">==!!!!$$$$$</span>                       
-                        <span style="color:#FFD56D">$$$$,--~~::</span>!;~<span style="color:#FFD56D">==!!!!!$$$$</span>                       
-                        <span style="color:#FFD56D">$$$$$$-~~::</span>!;~<span style="color:#FFD56D">==!!!$$$$$$</span>                       
-                        <span style="color:#FFD56D">!!!$$$$$$$$$$$$$$$$$$$:--</span>                       
-                        <span style="color:#FFD56D">!!!!!!=$$$$$$$$$$$:~~:~--</span>                       
-                        <span style="color:#FFD56D">!!!=!!=;;===;:::;;:~~:~-,</span>                       
-                         <span style="color:#FFD56D">!!=!!=;</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;:~~:~-</span>                        
-                         <span style="color:#FFD56D">!!=!!=;</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;:-~:~-</span>                        
-                         <span style="color:#FFD56D">!!=!!=;</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;:-::--</span>                        
-                          <span style="color:#FFD56D">!!!!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;~-:~-</span>                         
-                          <span style="color:#FFD56D">!!=!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;~~:~-</span>                         
-                          <span style="color:#FFD56D">!!=!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;~~:~-</span>                         
-                          <span style="color:#FFD56D">!!=!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;~~:--</span>                         
-                           <span style="color:#FFD56D">!!!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">:~::,</span>                          
-                            <span style="color:#FFD56D">!!!=</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">:-:~</span>                           
-                             <span style="color:#FFD56D">=!=</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">:-:</span>                            
-                                <span style="color:#88A077">~~~~~~~~,</span>                               
-                                <span style="color:#88A077">$$$$$$$$$</span>                               
-                                <span style="color:#88A077">~~~~~~~,</span>                                
-                                 <span style="color:#88A077">~~~~~~,</span>                                
+                            <span class="y">$$$$$$$</span>!;~<span class="y">$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$::</span>!;~<span class="y">==$$$$$$$$</span>                        
+                        <span class="y">$$$$$--~~::</span>!;~<span class="y">==!!!!$$$$$</span>                       
+                        <span class="y">$$$$,--~~::</span>!;~<span class="y">==!!!!!$$$$</span>                       
+                        <span class="y">$$$$$$-~~::</span>!;~<span class="y">==!!!$$$$$$</span>                       
+                        <span class="y">!!!$$$$$$$$$$$$$$$$$$$:--</span>                       
+                        <span class="y">!!!!!!=$$$$$$$$$$$:~~:~--</span>                       
+                        <span class="y">!!!=!!=;;===;:::;;:~~:~-,</span>                       
+                         <span class="y">!!=!!=;</span><span class="g">$$$$$$$$</span><span class="y">;;:~~:~-</span>                        
+                         <span class="y">!!=!!=;</span><span class="g">$$$$$$$$</span><span class="y">;;:-~:~-</span>                        
+                         <span class="y">!!=!!=;</span><span class="g">$$$$$$$$$</span><span class="y">;:-::--</span>                        
+                          <span class="y">!!!!!=</span><span class="g">$$$$$$$$$</span><span class="y">;~-:~-</span>                         
+                          <span class="y">!!=!!=</span><span class="g">$$$$$$$$$</span><span class="y">;~~:~-</span>                         
+                          <span class="y">!!=!!=</span><span class="g">$$$$$$$$$</span><span class="y">;~~:~-</span>                         
+                          <span class="y">!!=!!=</span><span class="g">$$$$$$$$$</span><span class="y">;~~:--</span>                         
+                           <span class="y">!!!!=</span><span class="g">$$$$$$$$$</span><span class="y">:~::,</span>                          
+                            <span class="y">!!!=</span><span class="g">$$$$$$$$$</span><span class="y">:-:~</span>                           
+                             <span class="y">=!=</span><span class="g">$$$$$$$$,</span><span class="y">:-:</span>                            
+                                <span class="g">~~~~~~~~,</span>                               
+                                <span class="g">$$$$$$$$$</span>                               
+                                <span class="g">~~~~~~~,</span>                                
+                                 <span class="g">~~~~~~,</span>                                
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                    <span style="color:#E58051">,</span>                                   
+                                    <span class="o">,</span>                                   
                                   !;:                                   
                                   !;:                                   
                                   !;:                                   
                                   !;;                                   
-                            <span style="color:#FFD56D">$$$$$$</span>!;;<span style="color:#FFD56D">$$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$:;</span>;;<span style="color:#FFD56D">===$$$$$$$</span>                         
-                        <span style="color:#FFD56D">$$$$$-~~:::</span>=;<span style="color:#FFD56D">===!!!$$$$$,</span>                       
-                       <span style="color:#FFD56D">!$$$$--~~:::</span>=;<span style="color:#FFD56D">===!!!!$$$$$</span>                       
-                       <span style="color:#FFD56D">!$$$$$-~~:::</span>=;,<span style="color:#FFD56D">==!!$$$$$--</span>                       
-                        <span style="color:#FFD56D">!!$$$$$$$$$$$$$$$$$$$$~--</span>                       
-                        <span style="color:#FFD56D">!!=!!=$$$$$$$$$$$:~~::-~,</span>                       
-                        <span style="color:#FFD56D">!!=!!=;====;;:;;;:~~::-~</span>                        
-                         <span style="color:#FFD56D">!=!!==</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;:~~::-~</span>                        
-                         <span style="color:#FFD56D">!!!!!</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;;:~~::,~</span>                        
-                         <span style="color:#FFD56D">!!=!!</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;;:~~:~--</span>                        
-                          <span style="color:#FFD56D">!=!!</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;;:~::~-</span>                         
-                          <span style="color:#FFD56D">!!!!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;;:~::~~</span>                         
-                          <span style="color:#FFD56D">!!=!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;;:~::-~</span>                         
-                           <span style="color:#FFD56D">!=!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;;;:~::-~</span>                         
-                           <span style="color:#FFD56D">!!!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">:;;:~::,-</span>                         
-                            <span style="color:#FFD56D">!!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">:;;~~:~-</span>                          
-                             <span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">:;;~~:~</span>                           
-                             <span style="color:#88A077">::::::::,</span><span style="color:#FFD56D">:;;</span>                               
-                             <span style="color:#88A077">$$$$$$$$$</span>                                  
-                              <span style="color:#88A077">:::::::,</span>                                  
-                               <span style="color:#88A077">::::::,</span>                                  
+                            <span class="y">$$$$$$</span>!;;<span class="y">$$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$:;</span>;;<span class="y">===$$$$$$$</span>                         
+                        <span class="y">$$$$$-~~:::</span>=;<span class="y">===!!!$$$$$,</span>                       
+                       <span class="y">!$$$$--~~:::</span>=;<span class="y">===!!!!$$$$$</span>                       
+                       <span class="y">!$$$$$-~~:::</span>=;,<span class="y">==!!$$$$$--</span>                       
+                        <span class="y">!!$$$$$$$$$$$$$$$$$$$$~--</span>                       
+                        <span class="y">!!=!!=$$$$$$$$$$$:~~::-~,</span>                       
+                        <span class="y">!!=!!=;====;;:;;;:~~::-~</span>                        
+                         <span class="y">!=!!==</span><span class="g">$$$$$$$$</span><span class="y">;;:~~::-~</span>                        
+                         <span class="y">!!!!!</span><span class="g">$$$$$$$$,</span><span class="y">;;:~~::,~</span>                        
+                         <span class="y">!!=!!</span><span class="g">$$$$$$$$,</span><span class="y">;;:~~:~--</span>                        
+                          <span class="y">!=!!</span><span class="g">$$$$$$$$,</span><span class="y">;;:~::~-</span>                         
+                          <span class="y">!!!!</span><span class="g">$$$$$$$$</span><span class="y">;;;:~::~~</span>                         
+                          <span class="y">!!=!</span><span class="g">$$$$$$$$</span><span class="y">;;;:~::-~</span>                         
+                           <span class="y">!=!</span><span class="g">$$$$$$$$</span><span class="y">;;;:~::-~</span>                         
+                           <span class="y">!!!</span><span class="g">$$$$$$$$</span><span class="y">:;;:~::,-</span>                         
+                            <span class="y">!!</span><span class="g">$$$$$$$$</span><span class="y">:;;~~:~-</span>                          
+                             <span class="g">$$$$$$$$$</span><span class="y">:;;~~:~</span>                           
+                             <span class="g">::::::::,</span><span class="y">:;;</span>                               
+                             <span class="g">$$$$$$$$$</span>                                  
+                              <span class="g">:::::::,</span>                                  
+                               <span class="g">::::::,</span>                                  
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                   <span style="color:#E58051">,,</span>                                   
-                                 !;;<span style="color:#E58051">,</span>                                   
+                                   <span class="o">,,</span>                                   
+                                 !;;<span class="o">,</span>                                   
                                   ;;,                                   
                                   =;,                                   
                                   =;-                                   
-                            <span style="color:#FFD56D">$$$$$$</span>=;-<span style="color:#FFD56D">$$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$:</span>!;~<span style="color:#FFD56D">===$$$$$$$</span>                         
-                        <span style="color:#FFD56D">$$$$$~~~::</span>!;:<span style="color:#FFD56D">===!!!$$$$$</span>                        
-                       <span style="color:#FFD56D">$$$$,--~~::</span>!;:<span style="color:#FFD56D">===!!!!$$$$</span>                        
-                       <span style="color:#FFD56D">$$$$$$-~~::</span>=;:<span style="color:#FFD56D">===!!$$$$$$</span>                        
-                       <span style="color:#FFD56D">!!$$$$$$$$$$$$$$$$$$$$~-~</span>                        
-                        <span style="color:#FFD56D">!=!!=$$=$$$$$$$$:~~::~-~</span>                        
-                        <span style="color:#FFD56D">!=!!======;$:;=;;~~::~-~</span>                        
-                        <span style="color:#FFD56D">!!=!=</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">;=;;~~::~-~</span>                        
-                         <span style="color:#FFD56D">!=!</span><span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;=;;~~::~~-</span>                        
-                         <span style="color:#FFD56D">!!!</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;=;;~~::~~-</span>                        
-                          <span style="color:#FFD56D">!=</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;=;;~~::-~</span>                         
-                          <span style="color:#FFD56D">!=</span><span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;=;;~~::-~</span>                         
-                          <span style="color:#FFD56D">!!</span><span style="color:#88A077">$$$$$$$$</span><span style="color:#FFD56D">::=;;~~::-~</span>                         
-                           <span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;:=;;~~::-~</span>                         
-                           <span style="color:#88A077">$$$$$$$$$</span><span style="color:#FFD56D">;:=;;~~::-~</span>                         
-                           <span style="color:#88A077">$$$$$$$$,</span><span style="color:#FFD56D">;:=;;~~::-</span>                          
-                           <span style="color:#88A077">@@@@@@@,,</span><span style="color:#FFD56D">;:=;;~~::</span>                           
-                           <span style="color:#88A077">:::::::,,,</span><span style="color:#FFD56D">:=;;</span>                               
-                           <span style="color:#88A077">:--$$$$$,,</span>                                   
-                            <span style="color:#88A077">:::::::,,</span>                                   
-                             <span style="color:#88A077">::::::,,</span>                                   
+                            <span class="y">$$$$$$</span>=;-<span class="y">$$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$:</span>!;~<span class="y">===$$$$$$$</span>                         
+                        <span class="y">$$$$$~~~::</span>!;:<span class="y">===!!!$$$$$</span>                        
+                       <span class="y">$$$$,--~~::</span>!;:<span class="y">===!!!!$$$$</span>                        
+                       <span class="y">$$$$$$-~~::</span>=;:<span class="y">===!!$$$$$$</span>                        
+                       <span class="y">!!$$$$$$$$$$$$$$$$$$$$~-~</span>                        
+                        <span class="y">!=!!=$$=$$$$$$$$:~~::~-~</span>                        
+                        <span class="y">!=!!======;$:;=;;~~::~-~</span>                        
+                        <span class="y">!!=!=</span><span class="g">$$$$$$$$</span><span class="y">;=;;~~::~-~</span>                        
+                         <span class="y">!=!</span><span class="g">$$$$$$$$$</span><span class="y">;=;;~~::~~-</span>                        
+                         <span class="y">!!!</span><span class="g">$$$$$$$$,</span><span class="y">;=;;~~::~~-</span>                        
+                          <span class="y">!=</span><span class="g">$$$$$$$$,</span><span class="y">;=;;~~::-~</span>                         
+                          <span class="y">!=</span><span class="g">$$$$$$$$,</span><span class="y">;=;;~~::-~</span>                         
+                          <span class="y">!!</span><span class="g">$$$$$$$$</span><span class="y">::=;;~~::-~</span>                         
+                           <span class="g">$$$$$$$$$</span><span class="y">;:=;;~~::-~</span>                         
+                           <span class="g">$$$$$$$$$</span><span class="y">;:=;;~~::-~</span>                         
+                           <span class="g">$$$$$$$$,</span><span class="y">;:=;;~~::-</span>                          
+                           <span class="g">@@@@@@@,,</span><span class="y">;:=;;~~::</span>                           
+                           <span class="g">:::::::,,,</span><span class="y">:=;;</span>                               
+                           <span class="g">:--$$$$$,,</span>                                   
+                            <span class="g">:::::::,,</span>                                   
+                             <span class="g">::::::,,</span>                                   
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                   <span style="color:#E58051">,,</span>                                   
-                                 =;-<span style="color:#E58051">,</span>                                   
-                                 =;-<span style="color:#E58051">,</span>                                   
-                                 =;~<span style="color:#E58051">,</span>                                   
+                                   <span class="o">,,</span>                                   
+                                 =;-<span class="o">,</span>                                   
+                                 =;-<span class="o">,</span>                                   
+                                 =;~<span class="o">,</span>                                   
                                  !;:                                    
-                            <span style="color:#FFD56D">$$$$$</span>!;;<span style="color:#FFD56D">$$$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$;</span>;;,<span style="color:#FFD56D">===$$$$$$$</span>                         
-                        <span style="color:#FFD56D">$$$$$~~:::</span>=;-<span style="color:#FFD56D">===!!!$$$$$</span>                        
-                       <span style="color:#FFD56D">$$$$--~~:::</span>=;-<span style="color:#FFD56D">===!!!$$$$$</span>                        
-                       <span style="color:#FFD56D">$$$$$--~~::</span>!;~<span style="color:#FFD56D">===!$$$$$$~</span>                        
-                       <span style="color:#FFD56D">!$!$$$$$$$$$$$$$$$$$$~-~~</span>                        
-                        <span style="color:#FFD56D">!!!=$$=$$$$$$$$:$~$;:-~~</span>                        
-                        <span style="color:#FFD56D">!=!======;;;==;;:~:;:-~-</span>                        
-                        <span style="color:#FFD56D">!=!</span><span style="color:#88A077">@@@@@@@@</span><span style="color:#FFD56D">:;=;;:~:;:-~-</span>                        
-                         <span style="color:#FFD56D">!!</span><span style="color:#88A077">@@@@@@@,</span><span style="color:#FFD56D">;;=;;:~:;:-~-</span>                        
-                         <span style="color:#FFD56D">!</span><span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">;;=;;:~:;:-~-</span>                        
-                          <span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">;;=;;:~:;~-~</span>                         
-                          <span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">;;=;;:~:;~-~</span>                         
-                         <span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">;;:==;:~:;~-~</span>                         
-                         <span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">=;;;=;:~:;~-~</span>                         
-                         <span style="color:#88A077">@@@@@@@@,</span><span style="color:#FFD56D">=;;;=;:~:;~-~</span>                         
-                        <span style="color:#88A077">@@@@@@@@@,</span><span style="color:#FFD56D">=;;;=;;~:;~-</span>                          
-                        <span style="color:#88A077">@@@@@@@@,,</span><span style="color:#FFD56D">=;;;=;;~:;~</span>                           
-                        <span style="color:#88A077">:::::::,,,,</span><span style="color:#FFD56D">=;:=;;</span>                               
-                         <span style="color:#88A077">::::-@@,,,,</span>                                    
-                          <span style="color:#88A077">::::::,,,</span>                                     
-                            <span style="color:#88A077">::::::,</span>                                     
+                            <span class="y">$$$$$</span>!;;<span class="y">$$$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$;</span>;;,<span class="y">===$$$$$$$</span>                         
+                        <span class="y">$$$$$~~:::</span>=;-<span class="y">===!!!$$$$$</span>                        
+                       <span class="y">$$$$--~~:::</span>=;-<span class="y">===!!!$$$$$</span>                        
+                       <span class="y">$$$$$--~~::</span>!;~<span class="y">===!$$$$$$~</span>                        
+                       <span class="y">!$!$$$$$$$$$$$$$$$$$$~-~~</span>                        
+                        <span class="y">!!!=$$=$$$$$$$$:$~$;:-~~</span>                        
+                        <span class="y">!=!======;;;==;;:~:;:-~-</span>                        
+                        <span class="y">!=!</span><span class="g">@@@@@@@@</span><span class="y">:;=;;:~:;:-~-</span>                        
+                         <span class="y">!!</span><span class="g">@@@@@@@,</span><span class="y">;;=;;:~:;:-~-</span>                        
+                         <span class="y">!</span><span class="g">@@@@@@@@,</span><span class="y">;;=;;:~:;:-~-</span>                        
+                          <span class="g">@@@@@@@@,</span><span class="y">;;=;;:~:;~-~</span>                         
+                          <span class="g">@@@@@@@@,</span><span class="y">;;=;;:~:;~-~</span>                         
+                         <span class="g">@@@@@@@@,</span><span class="y">;;:==;:~:;~-~</span>                         
+                         <span class="g">@@@@@@@@,</span><span class="y">=;;;=;:~:;~-~</span>                         
+                         <span class="g">@@@@@@@@,</span><span class="y">=;;;=;:~:;~-~</span>                         
+                        <span class="g">@@@@@@@@@,</span><span class="y">=;;;=;;~:;~-</span>                          
+                        <span class="g">@@@@@@@@,,</span><span class="y">=;;;=;;~:;~</span>                           
+                        <span class="g">:::::::,,,,</span><span class="y">=;:=;;</span>                               
+                         <span class="g">::::-@@,,,,</span>                                    
+                          <span class="g">::::::,,,</span>                                     
+                            <span class="g">::::::,</span>                                     
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                  <span style="color:#E58051">---</span>                                   
-                                =;~<span style="color:#E58051">--</span>                                   
-                                =;:<span style="color:#E58051">--</span>                                   
-                                !;:<span style="color:#E58051">-</span>                                    
+                                  <span class="o">---</span>                                   
+                                =;~<span class="o">--</span>                                   
+                                =;:<span class="o">--</span>                                   
+                                !;:<span class="o">-</span>                                    
                                  ;;-                                    
-                            <span style="color:#FFD56D">$$$$$</span>=;-<span style="color:#FFD56D">$$$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$</span>=;~<span style="color:#FFD56D">====$$$$$$,</span>                         
-                        <span style="color:#FFD56D">$$$$~~:::</span>!;:<span style="color:#FFD56D">====!!=$$$$-</span>                        
-                      <span style="color:#FFD56D">=$$$$--~~::;</span>;;,<span style="color:#FFD56D">===!!!$$$$-</span>                        
-                      <span style="color:#FFD56D">!$$$$$-~~:::</span>=;-<span style="color:#FFD56D">====$$$$$~-</span>                        
-                       <span style="color:#FFD56D">=$$$$$$$$$$$$$$$$$$$~~~~-</span>                        
-                       <span style="color:#FFD56D">!=!=$$=$$$$$$$$:$:$;:~~~-</span>                        
-                        <span style="color:#FFD56D">=!======;;;==;;:~;;:~~~-</span>                        
-                        <span style="color:#FFD56D">!</span><span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;==;;:~:;:~~~-</span>                        
-                         <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;==;;:~:;:~~~-</span>                        
-                        <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;;;==;:~:;:~~~-</span>                        
-                        <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;;;==;;~:;:~~~-</span>                        
-                       <span style="color:#88A077">@@@@@@@@@-</span><span style="color:#FFD56D">;;;==;;::;:~~~-</span>                        
-                       <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">==;;;=;;::;;~~~-</span>                        
-                       <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">==;;;=;;:~;;~~~-</span>                        
-                      <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">==;;;==;:~;;~-~</span>                         
-                      <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">====;;==;:~:;:-~</span>                         
-                     <span style="color:#88A077">@@@@@@@@---</span><span style="color:#FFD56D">===;;==;;~:;:</span>                           
-                     <span style="color:#88A077">:::::::-----</span> <span style="color:#FFD56D">=;;;==;:</span>                              
-                       <span style="color:#88A077">:::::------</span>                                      
-                         <span style="color:#88A077">:::::----</span>                                      
-                           <span style="color:#88A077">:::::--</span>                                      
+                            <span class="y">$$$$$</span>=;-<span class="y">$$$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$</span>=;~<span class="y">====$$$$$$,</span>                         
+                        <span class="y">$$$$~~:::</span>!;:<span class="y">====!!=$$$$-</span>                        
+                      <span class="y">=$$$$--~~::;</span>;;,<span class="y">===!!!$$$$-</span>                        
+                      <span class="y">!$$$$$-~~:::</span>=;-<span class="y">====$$$$$~-</span>                        
+                       <span class="y">=$$$$$$$$$$$$$$$$$$$~~~~-</span>                        
+                       <span class="y">!=!=$$=$$$$$$$$:$:$;:~~~-</span>                        
+                        <span class="y">=!======;;;==;;:~;;:~~~-</span>                        
+                        <span class="y">!</span><span class="g">@@@@@@@@-</span><span class="y">;==;;:~:;:~~~-</span>                        
+                         <span class="g">@@@@@@@@-</span><span class="y">;==;;:~:;:~~~-</span>                        
+                        <span class="g">@@@@@@@@-</span><span class="y">;;;==;:~:;:~~~-</span>                        
+                        <span class="g">@@@@@@@@-</span><span class="y">;;;==;;~:;:~~~-</span>                        
+                       <span class="g">@@@@@@@@@-</span><span class="y">;;;==;;::;:~~~-</span>                        
+                       <span class="g">@@@@@@@@-</span><span class="y">==;;;=;;::;;~~~-</span>                        
+                       <span class="g">@@@@@@@@-</span><span class="y">==;;;=;;:~;;~~~-</span>                        
+                      <span class="g">@@@@@@@@--</span><span class="y">==;;;==;:~;;~-~</span>                         
+                      <span class="g">@@@@@@@@-</span><span class="y">====;;==;:~:;:-~</span>                         
+                     <span class="g">@@@@@@@@---</span><span class="y">===;;==;;~:;:</span>                           
+                     <span class="g">:::::::-----</span> <span class="y">=;;;==;:</span>                              
+                       <span class="g">:::::------</span>                                      
+                         <span class="g">:::::----</span>                                      
+                           <span class="g">:::::--</span>                                      
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                  <span style="color:#E58051">----</span>                                  
-                               =;:<span style="color:#E58051">---</span>                                   
-                               =;:<span style="color:#E58051">---</span>                                   
-                                =;-<span style="color:#E58051">-</span>                                    
-                                =;~<span style="color:#E58051">-</span>                                    
-                            <span style="color:#FFD56D">$$$$</span>=;:<span style="color:#FFD56D">$$$$$$$$$$</span>                           
-                         <span style="color:#FFD56D">$$$$$$$$</span>;;-<span style="color:#FFD56D">===$$$$$$$</span>                          
-                       <span style="color:#FFD56D">$$$$$~~:::</span>=;~<span style="color:#FFD56D">======$$$$$-</span>                        
-                      <span style="color:#FFD56D">$$$$,-~~:::</span>=;:<span style="color:#FFD56D">======$$$$$-</span>                        
-                      <span style="color:#FFD56D">=$$$$-~~~::;</span>;:<span style="color:#FFD56D">====$$$$$:~-</span>                        
-                      <span style="color:#FFD56D">=$$$$$$$$$$$$$$$$$$$$~~:~-</span>                        
-                       <span style="color:#FFD56D">====$=$$$$$$$$:::$;:~~:~-</span>                        
-                       <span style="color:#FFD56D">=</span><span style="color:#88A077">@</span><span style="color:#FFD56D">======;;;==;;::;;:~~:~-</span>                        
-                       <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;;==;;:::;;~~:~-</span>                        
-                       <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">;;===;:::;;:~:~~</span>                        
-                      <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">;;;==;:::;;:-:~~</span>                        
-                      <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">==;;==;;::;;:-:~~</span>                        
-                     <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">==;;==;;::;;:~~~~</span>                        
-                     <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">===;;;==;:::;:~~:~</span>                        
-                    <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">====;;==;;::;;~~:-</span>                        
-                    <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">====;;==;;::;;~~:</span>                         
-                   <span style="color:#88A077">@@@@@@@@@-</span><span style="color:#FFD56D">======;;==;::;;:~:</span>                         
-                   <span style="color:#88A077">:@@@@@@@---</span><span style="color:#FFD56D">=====;;==;::;;:</span>                           
-                   <span style="color:#88A077">@::::::------</span>  <span style="color:#FFD56D">=;;==;;:</span>                              
-                     <span style="color:#88A077">::::::------</span>                                       
-                        <span style="color:#88A077">::::----</span>                                        
-                            <span style="color:#88A077">::--</span>                                        
+                                  <span class="o">----</span>                                  
+                               =;:<span class="o">---</span>                                   
+                               =;:<span class="o">---</span>                                   
+                                =;-<span class="o">-</span>                                    
+                                =;~<span class="o">-</span>                                    
+                            <span class="y">$$$$</span>=;:<span class="y">$$$$$$$$$$</span>                           
+                         <span class="y">$$$$$$$$</span>;;-<span class="y">===$$$$$$$</span>                          
+                       <span class="y">$$$$$~~:::</span>=;~<span class="y">======$$$$$-</span>                        
+                      <span class="y">$$$$,-~~:::</span>=;:<span class="y">======$$$$$-</span>                        
+                      <span class="y">=$$$$-~~~::;</span>;:<span class="y">====$$$$$:~-</span>                        
+                      <span class="y">=$$$$$$$$$$$$$$$$$$$$~~:~-</span>                        
+                       <span class="y">====$=$$$$$$$$:::$;:~~:~-</span>                        
+                       <span class="y">=</span><span class="g">@</span><span class="y">======;;;==;;::;;:~~:~-</span>                        
+                       <span class="g">@@@@@@@@-</span><span class="y">;;==;;:::;;~~:~-</span>                        
+                       <span class="g">@@@@@@@@-</span><span class="y">;;===;:::;;:~:~~</span>                        
+                      <span class="g">@@@@@@@@--</span><span class="y">;;;==;:::;;:-:~~</span>                        
+                      <span class="g">@@@@@@@@-</span><span class="y">==;;==;;::;;:-:~~</span>                        
+                     <span class="g">@@@@@@@@--</span><span class="y">==;;==;;::;;:~~~~</span>                        
+                     <span class="g">@@@@@@@@-</span><span class="y">===;;;==;:::;:~~:~</span>                        
+                    <span class="g">@@@@@@@@--</span><span class="y">====;;==;;::;;~~:-</span>                        
+                    <span class="g">@@@@@@@@--</span><span class="y">====;;==;;::;;~~:</span>                         
+                   <span class="g">@@@@@@@@@-</span><span class="y">======;;==;::;;:~:</span>                         
+                   <span class="g">:@@@@@@@---</span><span class="y">=====;;==;::;;:</span>                           
+                   <span class="g">@::::::------</span>  <span class="y">=;;==;;:</span>                              
+                     <span class="g">::::::------</span>                                       
+                        <span class="g">::::----</span>                                        
+                            <span class="g">::--</span>                                        
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                 <span style="color:#E58051">-----</span>                                  
-                              =;;<span style="color:#E58051">----</span>                                   
-                               =;-<span style="color:#E58051">---</span>                                   
-                               =;:<span style="color:#E58051">--</span>                                    
-                               =;;<span style="color:#E58051">-</span>                                     
-                            <span style="color:#FFD56D">$$$$</span>=;-<span style="color:#FFD56D">$$$$$$$$$</span>                            
-                         <span style="color:#FFD56D">$$$$$$$</span>=;:<span style="color:#FFD56D">====$$$$$$$</span>                          
-                       <span style="color:#FFD56D">$$$$$~:::</span>=;;-<span style="color:#FFD56D">======$$$$$</span>                         
-                      <span style="color:#FFD56D">$$$$-~~~::;</span>=;~<span style="color:#FFD56D">======$$$$$</span>                         
-                      <span style="color:#FFD56D">$$$$$-~~:::</span>=;:<span style="color:#FFD56D">===$$$$$$~~</span>                         
-                      <span style="color:#FFD56D">==$$$$$$$$$$$$$$$$$$~~::~</span>                         
-                       <span style="color:#FFD56D">==$$=$$$$$$$$;$:$$;~~::--</span>                        
-                      <span style="color:#88A077">@@@</span><span style="color:#FFD56D">=====;;===;;::;;;~~::--</span>                        
-                      <span style="color:#88A077">@@@@@@@--</span><span style="color:#FFD56D">;;===;::;;;:~::--</span>                        
-                     <span style="color:#88A077">@@@@@@@@-</span><span style="color:#FFD56D">=;;===;;::;;:~::~~</span>                        
-                    <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">=;;;==;;::;;;~~:~~</span>                        
-                    <span style="color:#88A077">@@@@@@@--</span><span style="color:#FFD56D">===;;===;::;;;~~:~~</span>                        
-                   <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">===;;;==;;::;;~~:~~</span>                        
-                   <span style="color:#88A077">@@@@@@@---</span><span style="color:#FFD56D">====;;==;;::;;:~::~</span>                        
-                  <span style="color:#88A077">@@@@@@@@--</span><span style="color:#FFD56D">=====;;===;::;;:~::-</span>                        
-                  <span style="color:#88A077">@@@@@@@---</span><span style="color:#FFD56D">======;;==;;:;;;~::-</span>                        
-                 <span style="color:#88A077">@@@@@@@@--</span>  <span style="color:#FFD56D">=====;;==;;::;;~~:</span>                         
-                <span style="color:#88A077">::::@@@------</span> <span style="color:#FFD56D">=====;;==;::;;:</span>                           
-                 <span style="color:#88A077">@@@:::-------</span>    <span style="color:#FFD56D">=;;==;;:</span>                              
-                    <span style="color:#88A077">:::::------</span>                                         
-                      <span style="color:#88A077">:::::----</span>                                         
-                            <span style="color:#88A077">:-</span>                                          
+                                 <span class="o">-----</span>                                  
+                              =;;<span class="o">----</span>                                   
+                               =;-<span class="o">---</span>                                   
+                               =;:<span class="o">--</span>                                    
+                               =;;<span class="o">-</span>                                     
+                            <span class="y">$$$$</span>=;-<span class="y">$$$$$$$$$</span>                            
+                         <span class="y">$$$$$$$</span>=;:<span class="y">====$$$$$$$</span>                          
+                       <span class="y">$$$$$~:::</span>=;;-<span class="y">======$$$$$</span>                         
+                      <span class="y">$$$$-~~~::;</span>=;~<span class="y">======$$$$$</span>                         
+                      <span class="y">$$$$$-~~:::</span>=;:<span class="y">===$$$$$$~~</span>                         
+                      <span class="y">==$$$$$$$$$$$$$$$$$$~~::~</span>                         
+                       <span class="y">==$$=$$$$$$$$;$:$$;~~::--</span>                        
+                      <span class="g">@@@</span><span class="y">=====;;===;;::;;;~~::--</span>                        
+                      <span class="g">@@@@@@@--</span><span class="y">;;===;::;;;:~::--</span>                        
+                     <span class="g">@@@@@@@@-</span><span class="y">=;;===;;::;;:~::~~</span>                        
+                    <span class="g">@@@@@@@@--</span><span class="y">=;;;==;;::;;;~~:~~</span>                        
+                    <span class="g">@@@@@@@--</span><span class="y">===;;===;::;;;~~:~~</span>                        
+                   <span class="g">@@@@@@@@--</span><span class="y">===;;;==;;::;;~~:~~</span>                        
+                   <span class="g">@@@@@@@---</span><span class="y">====;;==;;::;;:~::~</span>                        
+                  <span class="g">@@@@@@@@--</span><span class="y">=====;;===;::;;:~::-</span>                        
+                  <span class="g">@@@@@@@---</span><span class="y">======;;==;;:;;;~::-</span>                        
+                 <span class="g">@@@@@@@@--</span>  <span class="y">=====;;==;;::;;~~:</span>                         
+                <span class="g">::::@@@------</span> <span class="y">=====;;==;::;;:</span>                           
+                 <span class="g">@@@:::-------</span>    <span class="y">=;;==;;:</span>                              
+                    <span class="g">:::::------</span>                                         
+                      <span class="g">:::::----</span>                                         
+                            <span class="g">:-</span>                                          
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                <span style="color:#E58051">~~~~~~</span>                                  
-                              =;-<span style="color:#E58051">~~~~</span>                                   
-                              =;:<span style="color:#E58051">~~~</span>                                    
-                              =;:-<span style="color:#E58051">~~</span>                                    
-                               =;~<span style="color:#E58051">~</span>                                     
-                            <span style="color:#FFD56D">@@@</span>=;:<span style="color:#FFD56D">@@@@@@@@@@</span>                            
-                        <span style="color:#FFD56D">@@@@@@@@</span>;;-<span style="color:#FFD56D">====@@@@@@@</span>                          
-                       <span style="color:#FFD56D">@@@@@::::</span>=;~<span style="color:#FFD56D">=======@@@@-</span>                         
-                      <span style="color:#FFD56D">@@@@-~~:::</span>==;-<span style="color:#FFD56D">=====@@@@-~</span>                         
-                     <span style="color:#FFD56D">=@@@@@~~~::;</span>=;~<span style="color:#FFD56D">==@@@@@@:-~</span>                         
-                      <span style="color:#FFD56D">@@@@@@@@@@@@@@@@@@@~~::~~</span>                         
-                      <span style="color:#FFD56D">==@@=@@@@=@@@;@:@@;:~::~~</span>                         
-                    <span style="color:#88A077">@@@@@</span><span style="color:#FFD56D">====;;===;;::;;;:~::~~-</span>                        
-                    <span style="color:#88A077">@@@@@@@~~</span><span style="color:#FFD56D">=;;==;;;:;;;:~:::~-</span>                        
-                   <span style="color:#88A077">@@@@@@@@~~</span><span style="color:#FFD56D">=;;===;;::;;;~~::-~</span>                        
-                   <span style="color:#88A077">@@@@@@@~~</span><span style="color:#FFD56D">===;;==;;::;;;:~::-~</span>                        
-                  <span style="color:#88A077">@@@@@@@@~~</span><span style="color:#FFD56D">====;===;;:;;;:~::~~</span>                        
-                 <span style="color:#88A077">@@@@@@@@~~</span><span style="color:#FFD56D">=====;;==;;::;;:~::~~</span>                        
-                 <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">======;===;;:;;;~~::~</span>                        
-                <span style="color:#88A077">@@@@@@@~~~</span>  <span style="color:#FFD56D">=====;;==;;:;;;:~::--</span>                       
-               <span style="color:#88A077">@@@@@@@@~~~</span>  <span style="color:#FFD56D">======;===;::;;:~::-</span>                        
-               <span style="color:#88A077">@@@@@@@~~~</span>    <span style="color:#FFD56D">======;==;;:;;;~::~</span>                        
-              <span style="color:#88A077">::::::~~~~~~~</span>   <span style="color:#FFD56D">=====;==;;:;;;:</span>                           
-                <span style="color:#88A077">:@@@~~~~~~~~~</span>    <span style="color:#FFD56D">==;;==;;:</span>                              
-                   <span style="color:#88A077">::::~~~~~~~</span>                                          
-                      <span style="color:#88A077">:::~~~~</span>                                           
-                           <span style="color:#88A077">~~</span>                                           
+                                <span class="o">~~~~~~</span>                                  
+                              =;-<span class="o">~~~~</span>                                   
+                              =;:<span class="o">~~~</span>                                    
+                              =;:-<span class="o">~~</span>                                    
+                               =;~<span class="o">~</span>                                     
+                            <span class="y">@@@</span>=;:<span class="y">@@@@@@@@@@</span>                            
+                        <span class="y">@@@@@@@@</span>;;-<span class="y">====@@@@@@@</span>                          
+                       <span class="y">@@@@@::::</span>=;~<span class="y">=======@@@@-</span>                         
+                      <span class="y">@@@@-~~:::</span>==;-<span class="y">=====@@@@-~</span>                         
+                     <span class="y">=@@@@@~~~::;</span>=;~<span class="y">==@@@@@@:-~</span>                         
+                      <span class="y">@@@@@@@@@@@@@@@@@@@~~::~~</span>                         
+                      <span class="y">==@@=@@@@=@@@;@:@@;:~::~~</span>                         
+                    <span class="g">@@@@@</span><span class="y">====;;===;;::;;;:~::~~-</span>                        
+                    <span class="g">@@@@@@@~~</span><span class="y">=;;==;;;:;;;:~:::~-</span>                        
+                   <span class="g">@@@@@@@@~~</span><span class="y">=;;===;;::;;;~~::-~</span>                        
+                   <span class="g">@@@@@@@~~</span><span class="y">===;;==;;::;;;:~::-~</span>                        
+                  <span class="g">@@@@@@@@~~</span><span class="y">====;===;;:;;;:~::~~</span>                        
+                 <span class="g">@@@@@@@@~~</span><span class="y">=====;;==;;::;;:~::~~</span>                        
+                 <span class="g">@@@@@@@~~~</span><span class="y">======;===;;:;;;~~::~</span>                        
+                <span class="g">@@@@@@@~~~</span>  <span class="y">=====;;==;;:;;;:~::--</span>                       
+               <span class="g">@@@@@@@@~~~</span>  <span class="y">======;===;::;;:~::-</span>                        
+               <span class="g">@@@@@@@~~~</span>    <span class="y">======;==;;:;;;~::~</span>                        
+              <span class="g">::::::~~~~~~~</span>   <span class="y">=====;==;;:;;;:</span>                           
+                <span class="g">:@@@~~~~~~~~~</span>    <span class="y">==;;==;;:</span>                              
+                   <span class="g">::::~~~~~~~</span>                                          
+                      <span class="g">:::~~~~</span>                                           
+                           <span class="g">~~</span>                                           
                                                                         
 `,
 `\
                                                                         
                                                                         
-                                <span style="color:#E58051">~~~~~~</span>                                  
-                             =;:<span style="color:#E58051">~~~~~</span>                                   
-                             =;;~<span style="color:#E58051">~~~</span>                                    
-                              =;~<span style="color:#E58051">~~~</span>                                    
-                              =;:<span style="color:#E58051">~~</span>                                     
-                            <span style="color:#FFD56D">@@@</span>=;-<span style="color:#FFD56D">@@@@@@@@@@</span>                            
-                        <span style="color:#FFD56D">@@@@@@@</span>=;:<span style="color:#FFD56D">=====@@@@@@@</span>                          
-                       <span style="color:#FFD56D">@@@@@:::;</span>;;-<span style="color:#FFD56D">=======@@@@</span><span style="color:#E58051">@</span>                         
-                      <span style="color:#FFD56D">@@@-~~:::;</span>=;:<span style="color:#FFD56D">=====@@@@@@-</span><span style="color:#E58051">~</span>                        
-                     <span style="color:#FFD56D">=@@@@-~~:::;</span>;;-<span style="color:#FFD56D">==@@@@@:~~-</span><span style="color:#E58051">~</span>                        
-                     <span style="color:#FFD56D">==@@@@@@@@@@@@@@@@@:~::~~~</span><span style="color:#E58051">~~</span>                       
-                      <span style="color:#FFD56D">==@=@@@@=@@@;@;@@;:~:;:-~</span><span style="color:#E58051">~~</span>                       
-                   <span style="color:#88A077">@@@@@@</span><span style="color:#FFD56D">====;===;;:;;;;:~:;:-~</span><span style="color:#E58051">~</span>                        
-                  <span style="color:#88A077">@@@@@@@@~~</span><span style="color:#FFD56D">=;;===;;:;;;;::::~~-</span>                        
-                  <span style="color:#88A077">@@@@@@@~~</span><span style="color:#FFD56D">===;===;;:;;;;:~:::~~</span>                        
-                 <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">====;===;;:;;;:~:;:-~</span>                        
-                <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">=====;===;;:;;;;::;:-~</span>                        
-               <span style="color:#88A077">@@@@@@@@~~</span> <span style="color:#FFD56D">======;===;;;;;;:~::~~</span>                        
-               <span style="color:#88A077">@@@@@@@~~~</span>  <span style="color:#FFD56D">=========;;:;;;:~:;:~-</span>                       
-              <span style="color:#88A077">@@@@@@@@~~</span>    <span style="color:#FFD56D">=====;===;;;;;;::;:~~</span>                       
-             <span style="color:#88A077">@@@@@@@@~~</span>      <span style="color:#FFD56D">=========;:;;;:~::-</span>                        
-            <span style="color:#88A077">:@@@@@@~~~~</span>      <span style="color:#FFD56D">=====;===;;;;;;~::~</span>                        
-            <span style="color:#88A077">@:::::~~~~~~~~</span>     <span style="color:#FFD56D">====;==;;:;;;::</span>                          
-               <span style="color:#88A077">::@@~~~~~~~~~</span>      <span style="color:#FFD56D">=;;==;;;</span>                              
-                  <span style="color:#88A077">:::~~~~~~~</span>                                            
-                     <span style="color:#88A077">:::~~~~</span>                                            
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                               <span style="color:#E58051">~~~~~~~</span>                                  
-                            =;;<span style="color:#E58051">~~~~~~</span>                                   
-                             =;~<span style="color:#E58051">~~~~</span>                                    
-                             =;:<span style="color:#E58051">~~~</span>                                     
-                              =;~<span style="color:#E58051">~</span>                                      
-                            <span style="color:#FFD56D">@@</span>=;:-<span style="color:#FFD56D">@@@@@@@@@-</span>                            
-                        <span style="color:#FFD56D">@@@@@@@</span>=;~<span style="color:#FFD56D">=====@@@@@@~</span>                          
-                      <span style="color:#FFD56D">@@@@@@::;</span>=;:<span style="color:#FFD56D">=======@@@@-</span><span style="color:#E58051">@@</span>                        
-                      <span style="color:#FFD56D">@@@-~~:::;</span>=;~<span style="color:#FFD56D">=====@@@@~~</span><span style="color:#E58051">@~~</span>                       
-                     <span style="color:#FFD56D">@@@@@-~~::;</span>=;:-<span style="color:#FFD56D">=@@@@@;:~:</span><span style="color:#E58051">::~</span>                       
-                     <span style="color:#FFD56D">@@@@@@@@@@@@@@@@@@::;;:~:-</span><span style="color:#E58051">:~~</span>                      
-                      <span style="color:#FFD56D">=@=@=@@=@@=;@;@;;:::;:~:~</span><span style="color:#E58051">@:~</span>                      
-                  <span style="color:#88A077">@@@@@@</span><span style="color:#FFD56D">=========;;;==;;::;:~~~</span><span style="color:#E58051">~~</span>                       
-                 <span style="color:#88A077">@@@@@@@~~</span><span style="color:#FFD56D">========;;;=;;::;;:-:-</span><span style="color:#E58051">~</span>                       
-                <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">========;;;=;;:::;:~:~</span>                        
-               <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">==========;;;=;;::;;~~~</span>                        
-              <span style="color:#88A077">@@@@@@@~~~</span>  <span style="color:#FFD56D">=========;;;==;::;;:~:</span>                        
-              <span style="color:#88A077">@@@@@@~~~~</span>   <span style="color:#FFD56D">=========;;;=;;::;:~:-</span>                       
-             <span style="color:#88A077">@@@@@@@~~~</span>    <span style="color:#FFD56D">=========;;;=;;::;;~:~</span>                       
-            <span style="color:#88A077">@@@@@@@~~~</span>      <span style="color:#FFD56D">========;;;;=;;::;:~~</span>                       
-           <span style="color:#88A077">@@@@@@@~~~</span>        <span style="color:#FFD56D">=========;;==;::;:-:</span>                       
-          <span style="color:#88A077">:::@@@~~~~~~</span>        <span style="color:#FFD56D">========;;;=;::;;~</span>                        
-           <span style="color:#88A077">@@:::~~~~~~~~</span>       <span style="color:#FFD56D">=======;;;=;;::</span>                          
-               <span style="color:#88A077">::~~~~~~~~~~</span>       <span style="color:#FFD56D">=====;;==</span>                             
-                  <span style="color:#88A077">::~~~~~~~</span>                                             
-                     <span style="color:#88A077">::~~~</span>                                              
+                                <span class="o">~~~~~~</span>                                  
+                             =;:<span class="o">~~~~~</span>                                   
+                             =;;~<span class="o">~~~</span>                                    
+                              =;~<span class="o">~~~</span>                                    
+                              =;:<span class="o">~~</span>                                     
+                            <span class="y">@@@</span>=;-<span class="y">@@@@@@@@@@</span>                            
+                        <span class="y">@@@@@@@</span>=;:<span class="y">=====@@@@@@@</span>                          
+                       <span class="y">@@@@@:::;</span>;;-<span class="y">=======@@@@</span><span class="o">@</span>                         
+                      <span class="y">@@@-~~:::;</span>=;:<span class="y">=====@@@@@@-</span><span class="o">~</span>                        
+                     <span class="y">=@@@@-~~:::;</span>;;-<span class="y">==@@@@@:~~-</span><span class="o">~</span>                        
+                     <span class="y">==@@@@@@@@@@@@@@@@@:~::~~~</span><span class="o">~~</span>                       
+                      <span class="y">==@=@@@@=@@@;@;@@;:~:;:-~</span><span class="o">~~</span>                       
+                   <span class="g">@@@@@@</span><span class="y">====;===;;:;;;;:~:;:-~</span><span class="o">~</span>                        
+                  <span class="g">@@@@@@@@~~</span><span class="y">=;;===;;:;;;;::::~~-</span>                        
+                  <span class="g">@@@@@@@~~</span><span class="y">===;===;;:;;;;:~:::~~</span>                        
+                 <span class="g">@@@@@@@~~~</span><span class="y">====;===;;:;;;:~:;:-~</span>                        
+                <span class="g">@@@@@@@~~~</span><span class="y">=====;===;;:;;;;::;:-~</span>                        
+               <span class="g">@@@@@@@@~~</span> <span class="y">======;===;;;;;;:~::~~</span>                        
+               <span class="g">@@@@@@@~~~</span>  <span class="y">=========;;:;;;:~:;:~-</span>                       
+              <span class="g">@@@@@@@@~~</span>    <span class="y">=====;===;;;;;;::;:~~</span>                       
+             <span class="g">@@@@@@@@~~</span>      <span class="y">=========;:;;;:~::-</span>                        
+            <span class="g">:@@@@@@~~~~</span>      <span class="y">=====;===;;;;;;~::~</span>                        
+            <span class="g">@:::::~~~~~~~~</span>     <span class="y">====;==;;:;;;::</span>                          
+               <span class="g">::@@~~~~~~~~~</span>      <span class="y">=;;==;;;</span>                              
+                  <span class="g">:::~~~~~~~</span>                                            
+                     <span class="g">:::~~~~</span>                                            
                                                                         
                                                                         
 `,
 `\
                                                                         
                                                                         
-                               <span style="color:#E58051">~~~~~~~</span>                                  
-                            =;~<span style="color:#E58051">~~~~~~</span>                                   
-                            =;:<span style="color:#E58051">~~~~~</span>                                    
-                             =;~<span style="color:#E58051">~~~</span>                                     
-                             =;;-<span style="color:#E58051">~</span>                                      
-                            <span style="color:#FFD56D">@@</span>=;~<span style="color:#FFD56D">@@@@@@@@@@-</span>                            
-                         <span style="color:#FFD56D">@@@@@</span>=;;~<span style="color:#FFD56D">=====@@@@@@</span>                           
-                      <span style="color:#FFD56D">@@@@@@::;</span>=;~<span style="color:#FFD56D">=======@@@@-</span><span style="color:#E58051">@@@</span>                       
-                      <span style="color:#FFD56D">@@@~~:::;</span>=;;~<span style="color:#FFD56D">====@@@@~:~</span><span style="color:#E58051">@@~~</span>                      
-                     <span style="color:#FFD56D">@@@@@~~:::;</span>=;:<span style="color:#FFD56D">=@@@@@@:~:~</span><span style="color:#E58051">:::~</span>                      
-                     <span style="color:#FFD56D">=@@@@@@@@@@@@@@@@::;;:~::~</span><span style="color:#E58051">::~~</span>                     
-                      <span style="color:#FFD56D">=@@==@=@=;@@=@;;::;;;:~:~</span><span style="color:#E58051">@::~</span>                     
-                <span style="color:#88A077">@@@@@@@</span><span style="color:#FFD56D">=========;;;==;;::;;:~:~</span><span style="color:#E58051">@~~</span>                      
-               <span style="color:#88A077">@@@@@@@~~~</span><span style="color:#FFD56D">=======;;;;=;;::;;;~~:~</span><span style="color:#E58051">~~</span>                      
-               <span style="color:#88A077">@@@@@@@~~</span><span style="color:#FFD56D">=========;;;==;;::;;:~:~</span><span style="color:#E58051">~</span>                       
-              <span style="color:#88A077">@@@@@@@~~</span>  <span style="color:#FFD56D">========;;;;=;;::;;:~:~</span>                        
-             <span style="color:#88A077">@@@@@@~~~~</span>   <span style="color:#FFD56D">========;;;==;;::;;~~:~</span>                       
-            <span style="color:#88A077">@@@@@@@~~~</span>     <span style="color:#FFD56D">========;;;=;;::;;:~:~</span>                       
-           <span style="color:#88A077">@@@@@@@~~~</span>      <span style="color:#FFD56D">========;;;;=;;::;:~:~</span>                       
-          <span style="color:#88A077">@@@@@@@~~~</span>        <span style="color:#FFD56D">========;;;=;;::;;:~:</span>                       
-         <span style="color:#88A077">@@@@@@@@~~</span>          <span style="color:#FFD56D">========;;==;;:;;:~:</span>                       
-         <span style="color:#88A077">::::@~~~~~~~</span>         <span style="color:#FFD56D">=======;;;=;;::;;~</span>                        
-           <span style="color:#88A077">@@:~~~~~~~~~~</span>       <span style="color:#FFD56D">=======;;==;;:;</span>                          
-              <span style="color:#88A077">::~~~~~~~~~~</span>       <span style="color:#FFD56D">=====;;;;;;</span>                            
-                 <span style="color:#88A077">::~~~~~~~</span>                                              
-                     <span style="color:#88A077">:~~~</span>                                               
+                               <span class="o">~~~~~~~</span>                                  
+                            =;;<span class="o">~~~~~~</span>                                   
+                             =;~<span class="o">~~~~</span>                                    
+                             =;:<span class="o">~~~</span>                                     
+                              =;~<span class="o">~</span>                                      
+                            <span class="y">@@</span>=;:-<span class="y">@@@@@@@@@-</span>                            
+                        <span class="y">@@@@@@@</span>=;~<span class="y">=====@@@@@@~</span>                          
+                      <span class="y">@@@@@@::;</span>=;:<span class="y">=======@@@@-</span><span class="o">@@</span>                        
+                      <span class="y">@@@-~~:::;</span>=;~<span class="y">=====@@@@~~</span><span class="o">@~~</span>                       
+                     <span class="y">@@@@@-~~::;</span>=;:-<span class="y">=@@@@@;:~:</span><span class="o">::~</span>                       
+                     <span class="y">@@@@@@@@@@@@@@@@@@::;;:~:-</span><span class="o">:~~</span>                      
+                      <span class="y">=@=@=@@=@@=;@;@;;:::;:~:~</span><span class="o">@:~</span>                      
+                  <span class="g">@@@@@@</span><span class="y">=========;;;==;;::;:~~~</span><span class="o">~~</span>                       
+                 <span class="g">@@@@@@@~~</span><span class="y">========;;;=;;::;;:-:-</span><span class="o">~</span>                       
+                <span class="g">@@@@@@@~~~</span><span class="y">========;;;=;;:::;:~:~</span>                        
+               <span class="g">@@@@@@@~~~</span><span class="y">==========;;;=;;::;;~~~</span>                        
+              <span class="g">@@@@@@@~~~</span>  <span class="y">=========;;;==;::;;:~:</span>                        
+              <span class="g">@@@@@@~~~~</span>   <span class="y">=========;;;=;;::;:~:-</span>                       
+             <span class="g">@@@@@@@~~~</span>    <span class="y">=========;;;=;;::;;~:~</span>                       
+            <span class="g">@@@@@@@~~~</span>      <span class="y">========;;;;=;;::;:~~</span>                       
+           <span class="g">@@@@@@@~~~</span>        <span class="y">=========;;==;::;:-:</span>                       
+          <span class="g">:::@@@~~~~~~</span>        <span class="y">========;;;=;::;;~</span>                        
+           <span class="g">@@:::~~~~~~~~</span>       <span class="y">=======;;;=;;::</span>                          
+               <span class="g">::~~~~~~~~~~</span>       <span class="y">=====;;==</span>                             
+                  <span class="g">::~~~~~~~</span>                                             
+                     <span class="g">::~~~</span>                                              
                                                                         
                                                                         
 `,
 `\
                                                                         
                                                                         
-                              <span style="color:#E58051">::::::::</span>                                  
-                           ==:<span style="color:#E58051">:::::::</span>                                   
-                           ==;~<span style="color:#E58051">:::::</span>                                    
-                            ==:<span style="color:#E58051">::::</span>                                     
-                             ==~<span style="color:#E58051">::</span>                                      
-                            <span style="color:#FFD56D">@</span>==;-<span style="color:#FFD56D">@@@@@@@@@@-</span>                            
-                         <span style="color:#FFD56D">@@@@@</span>==:<span style="color:#FFD56D">======@@@@@@</span>                           
-                      <span style="color:#FFD56D">@@@@@@:;;</span>=;~<span style="color:#FFD56D">======@@@@~-</span><span style="color:#E58051">@@@@</span>                      
-                     <span style="color:#FFD56D">@@@@@~::;;</span>==:<span style="color:#FFD56D">=====@@@@@:~</span><span style="color:#E58051">@@@::</span>                     
-                    <span style="color:#FFD56D">=@@@@-~:::;;</span>==-<span style="color:#FFD56D">@@@@@@;~::~</span><span style="color:#E58051">::::::</span>                    
-                     <span style="color:#FFD56D">=@@@@@@@@@@@@@@@::;;;~~:~~</span><span style="color:#E58051">:::::</span>                    
-                     <span style="color:#FFD56D">=====@=@==@@=@=;::;;;:~::~</span><span style="color:#E58051">@::::</span>                    
-               <span style="color:#88A077">@@@@@@:</span><span style="color:#FFD56D">=========;;;==;;::;;;~::~</span><span style="color:#E58051">@@:::</span>                    
-              <span style="color:#88A077">@@@@@@:::</span><span style="color:#FFD56D">=========;;===;;:;;;:~::~</span><span style="color:#E58051">:::</span>                     
-             <span style="color:#88A077">@@@@@@@:::</span> <span style="color:#FFD56D">========;;;==;;::;;;~::-</span><span style="color:#E58051">::</span>                      
-            <span style="color:#88A077">@@@@@@@:::</span>   <span style="color:#FFD56D">========;;;==;;:;;;:~:~</span><span style="color:#E58051">:</span>                       
-           <span style="color:#88A077">@@@@@@@:::</span>     <span style="color:#FFD56D">========;;===;::;;:~::~</span>                       
-          <span style="color:#88A077">@@@@@@::::</span>       <span style="color:#FFD56D">=======;;;==;;:;;;:~:~</span>                       
-          <span style="color:#88A077">@@@@@@:::</span>        <span style="color:#FFD56D">=========;===;::;;:~:~</span>                       
-        <span style="color:#88A077">@@@@@@@:::</span>          <span style="color:#FFD56D">========;;==;;:;;;~::</span>                       
-       <span style="color:#88A077">:@@@@@:::::</span>           <span style="color:#FFD56D">========;;==;::;;:~:</span>                       
-       <span style="color:#88A077">@::::::::::::</span>          <span style="color:#FFD56D">=======;;===;:;;;~</span>                        
-           <span style="color:#88A077">@@::::::::::</span>        <span style="color:#FFD56D">=======;;===;:;;</span>                         
-              <span style="color:#88A077">:::::::::::</span>        <span style="color:#FFD56D">=====;;;==;</span>                            
-                 <span style="color:#88A077">:::::::</span>                                                
-                     <span style="color:#88A077">::</span>                                                 
+                               <span class="o">~~~~~~~</span>                                  
+                            =;~<span class="o">~~~~~~</span>                                   
+                            =;:<span class="o">~~~~~</span>                                    
+                             =;~<span class="o">~~~</span>                                     
+                             =;;-<span class="o">~</span>                                      
+                            <span class="y">@@</span>=;~<span class="y">@@@@@@@@@@-</span>                            
+                         <span class="y">@@@@@</span>=;;~<span class="y">=====@@@@@@</span>                           
+                      <span class="y">@@@@@@::;</span>=;~<span class="y">=======@@@@-</span><span class="o">@@@</span>                       
+                      <span class="y">@@@~~:::;</span>=;;~<span class="y">====@@@@~:~</span><span class="o">@@~~</span>                      
+                     <span class="y">@@@@@~~:::;</span>=;:<span class="y">=@@@@@@:~:~</span><span class="o">:::~</span>                      
+                     <span class="y">=@@@@@@@@@@@@@@@@::;;:~::~</span><span class="o">::~~</span>                     
+                      <span class="y">=@@==@=@=;@@=@;;::;;;:~:~</span><span class="o">@::~</span>                     
+                <span class="g">@@@@@@@</span><span class="y">=========;;;==;;::;;:~:~</span><span class="o">@~~</span>                      
+               <span class="g">@@@@@@@~~~</span><span class="y">=======;;;;=;;::;;;~~:~</span><span class="o">~~</span>                      
+               <span class="g">@@@@@@@~~</span><span class="y">=========;;;==;;::;;:~:~</span><span class="o">~</span>                       
+              <span class="g">@@@@@@@~~</span>  <span class="y">========;;;;=;;::;;:~:~</span>                        
+             <span class="g">@@@@@@~~~~</span>   <span class="y">========;;;==;;::;;~~:~</span>                       
+            <span class="g">@@@@@@@~~~</span>     <span class="y">========;;;=;;::;;:~:~</span>                       
+           <span class="g">@@@@@@@~~~</span>      <span class="y">========;;;;=;;::;:~:~</span>                       
+          <span class="g">@@@@@@@~~~</span>        <span class="y">========;;;=;;::;;:~:</span>                       
+         <span class="g">@@@@@@@@~~</span>          <span class="y">========;;==;;:;;:~:</span>                       
+         <span class="g">::::@~~~~~~~</span>         <span class="y">=======;;;=;;::;;~</span>                        
+           <span class="g">@@:~~~~~~~~~~</span>       <span class="y">=======;;==;;:;</span>                          
+              <span class="g">::~~~~~~~~~~</span>       <span class="y">=====;;;;;;</span>                            
+                 <span class="g">::~~~~~~~</span>                                              
+                     <span class="g">:~~~</span>                                               
                                                                         
                                                                         
 `,
 `\
                                                                         
                                                                         
-                              <span style="color:#E58051">::::::::</span>                                  
-                           =;~<span style="color:#E58051">:::::::</span>                                   
-                           =;:<span style="color:#E58051">::::::</span>                                    
-                            =;~<span style="color:#E58051">::::</span>                                     
-                            =;;~<span style="color:#E58051">:</span>                                       
-                            <span style="color:#FFD56D">@</span>=;:<span style="color:#FFD56D">@@@@@@@@@@@</span>                             
-                         <span style="color:#FFD56D">@@@@@</span>=;~<span style="color:#FFD56D">======@@@@@~</span>                           
-                      <span style="color:#FFD56D">@@@@@@;;</span>==;~<span style="color:#FFD56D">======@@@@~</span> <span style="color:#E58051">@@@@@</span>                     
-                     <span style="color:#FFD56D">@@@@~:::;;</span>=;:<span style="color:#FFD56D">====@@@@::~~</span><span style="color:#E58051">@@@@::</span>                    
-                    <span style="color:#FFD56D">=@@@@~~:::;;</span>=;<span style="color:#FFD56D">@@@@@@;:::~~</span><span style="color:#E58051">:::::::</span>                   
-                     <span style="color:#FFD56D">=@@@@@@@@@@@@@@;:@;;:~::~-</span><span style="color:#E58051">::::::</span>                   
-               <span style="color:#88A077">@</span>     <span style="color:#FFD56D">==@=@=@==@@=@==;:;;;;~::~~</span><span style="color:#E58051">@::::::</span>                  
-              <span style="color:#88A077">@@@@@@:</span> <span style="color:#FFD56D">=========;====;;:;;;:~::-</span><span style="color:#E58051">@@@:::</span>                   
-             <span style="color:#88A077">@@@@@@:::</span> <span style="color:#FFD56D">========;;====;:;;;;~::~~</span><span style="color:#E58051">@:::</span>                    
-            <span style="color:#88A077">@@@@@::::</span>   <span style="color:#FFD56D">========;;===;;:;;;:~::~</span><span style="color:#E58051">:::</span>                     
-           <span style="color:#88A077">@@@@@@::::</span>    <span style="color:#FFD56D">=======;;;===;:;;;;~::~~</span><span style="color:#E58051">:</span>                      
-          <span style="color:#88A077">@@@@@@::::</span>      <span style="color:#FFD56D">========;====;:;;;:::~~</span><span style="color:#E58051">~</span>                      
-         <span style="color:#88A077">@@@@@@::::</span>        <span style="color:#FFD56D">=======;;===;;;;;;~::~</span>                       
-        <span style="color:#88A077">@@@@@@::::</span>         <span style="color:#FFD56D">========;;===;:;;;:::~~</span>                      
-       <span style="color:#88A077">@@@@@@::::</span>           <span style="color:#FFD56D">========;====;:;;;~::~</span>                      
-      <span style="color:#88A077">::@@@::::::</span>            <span style="color:#FFD56D">=======;;===;:;;;:::~</span>                      
-       <span style="color:#88A077">@:::::::::::</span>           <span style="color:#FFD56D">=======;;===;:;;;~</span>                        
-           <span style="color:#88A077">:::::::::::</span>         <span style="color:#FFD56D">=======;;===;;;;</span>                         
-              <span style="color:#88A077">::::::::::</span>         <span style="color:#FFD56D">=====;;===;</span>                            
-                 <span style="color:#88A077">::::::</span>                                                 
-                     <span style="color:#88A077">:</span>                                                  
+                              <span class="o">::::::::</span>                                  
+                           ==:<span class="o">:::::::</span>                                   
+                           ==;~<span class="o">:::::</span>                                    
+                            ==:<span class="o">::::</span>                                     
+                             ==~<span class="o">::</span>                                      
+                            <span class="y">@</span>==;-<span class="y">@@@@@@@@@@-</span>                            
+                         <span class="y">@@@@@</span>==:<span class="y">======@@@@@@</span>                           
+                      <span class="y">@@@@@@:;;</span>=;~<span class="y">======@@@@~-</span><span class="o">@@@@</span>                      
+                     <span class="y">@@@@@~::;;</span>==:<span class="y">=====@@@@@:~</span><span class="o">@@@::</span>                     
+                    <span class="y">=@@@@-~:::;;</span>==-<span class="y">@@@@@@;~::~</span><span class="o">::::::</span>                    
+                     <span class="y">=@@@@@@@@@@@@@@@::;;;~~:~~</span><span class="o">:::::</span>                    
+                     <span class="y">=====@=@==@@=@=;::;;;:~::~</span><span class="o">@::::</span>                    
+               <span class="g">@@@@@@:</span><span class="y">=========;;;==;;::;;;~::~</span><span class="o">@@:::</span>                    
+              <span class="g">@@@@@@:::</span><span class="y">=========;;===;;:;;;:~::~</span><span class="o">:::</span>                     
+             <span class="g">@@@@@@@:::</span> <span class="y">========;;;==;;::;;;~::-</span><span class="o">::</span>                      
+            <span class="g">@@@@@@@:::</span>   <span class="y">========;;;==;;:;;;:~:~</span><span class="o">:</span>                       
+           <span class="g">@@@@@@@:::</span>     <span class="y">========;;===;::;;:~::~</span>                       
+          <span class="g">@@@@@@::::</span>       <span class="y">=======;;;==;;:;;;:~:~</span>                       
+          <span class="g">@@@@@@:::</span>        <span class="y">=========;===;::;;:~:~</span>                       
+        <span class="g">@@@@@@@:::</span>          <span class="y">========;;==;;:;;;~::</span>                       
+       <span class="g">:@@@@@:::::</span>           <span class="y">========;;==;::;;:~:</span>                       
+       <span class="g">@::::::::::::</span>          <span class="y">=======;;===;:;;;~</span>                        
+           <span class="g">@@::::::::::</span>        <span class="y">=======;;===;:;;</span>                         
+              <span class="g">:::::::::::</span>        <span class="y">=====;;;==;</span>                            
+                 <span class="g">:::::::</span>                                                
+                     <span class="g">::</span>                                                 
                                                                         
                                                                         
 `,
 `\
                                                                         
                                                                         
-                             <span style="color:#E58051">:::::::::</span>                                  
-                          ==:<span style="color:#E58051">::::::::</span>                                   
-                          ===-<span style="color:#E58051">::::::</span>                                    
-                           ==;-<span style="color:#E58051">::::</span>                                     
-                            ==~<span style="color:#E58051">::</span>                                       
-                            <span style="color:#FFD56D">@</span>==~<span style="color:#FFD56D">@@@@@@@@@@@</span>                             
-                         <span style="color:#FFD56D">@@@@</span>==;-<span style="color:#FFD56D">======@@@@@-</span>                           
-                      <span style="color:#FFD56D">@@@@@@;;</span>==:<span style="color:#FFD56D">======@@@@~~</span> <span style="color:#E58051">@@@@@@</span>                    
-                     <span style="color:#FFD56D">@@@~:::;;;</span>==-<span style="color:#FFD56D">===@@@@:;::</span> <span style="color:#E58051">@@@@@::</span>                   
-                    <span style="color:#FFD56D">@@@@@~:::;;</span>==<span style="color:#FFD56D">@@@@@@;::;:~~</span> <span style="color:#E58051">:::::::</span>                  
-                    <span style="color:#FFD56D">=@@@@@@@@@@@@@@;;@=;;:;;~:</span>  <span style="color:#E58051">::::::</span>                  
-              <span style="color:#88A077">@@</span>     <span style="color:#FFD56D">=@=@=@==@@=@==;;;==;::;:~~</span> <span style="color:#E58051">@::::::</span>                 
-             <span style="color:#88A077">@@@@@@::</span> <span style="color:#FFD56D">=============;;;;=;;:;;~:</span> <span style="color:#E58051">@@@:::</span>                  
-            <span style="color:#88A077">@@@@@@:::</span>  <span style="color:#FFD56D">=============;;;;=;::;:~~</span><span style="color:#E58051">@@:::</span>                   
-           <span style="color:#88A077">@@@@@@:::</span>    <span style="color:#FFD56D">=============;;;==;::;~:</span><span style="color:#E58051">@:::</span>                    
-         <span style="color:#88A077">@@@@@@@:::</span>      <span style="color:#FFD56D">============;;;;=;::;:~~</span><span style="color:#E58051">~:</span>                     
-        <span style="color:#88A077">@@@@@@@:::</span>        <span style="color:#FFD56D">============;;;==;::;~~</span><span style="color:#E58051">~:</span>                     
-        <span style="color:#88A077">@@@@@@:::</span>         <span style="color:#FFD56D">=============;;;=;;:;:~~</span>                      
-      <span style="color:#88A077">@@@@@@@:::</span>           <span style="color:#FFD56D">============;;;;=;::;~~</span>                      
-     <span style="color:#88A077">@@@@@@@:::</span>             <span style="color:#FFD56D">============;;;=;;:;:~</span>                      
-     <span style="color:#88A077">:::::::::::</span>             <span style="color:#FFD56D">============;;;=;::;~</span>                      
-       <span style="color:#88A077">@:@:::::::::</span>           <span style="color:#FFD56D">===========;;;;=;:;</span>                       
-           <span style="color:#88A077">:::::::::::</span>         <span style="color:#FFD56D">===========;;;=;</span>                         
-              <span style="color:#88A077">:::::::::</span>          <span style="color:#FFD56D">==========;</span>                            
-                 <span style="color:#88A077">:::::</span>                                                  
-                                                                        
+                              <span class="o">::::::::</span>                                  
+                           =;~<span class="o">:::::::</span>                                   
+                           =;:<span class="o">::::::</span>                                    
+                            =;~<span class="o">::::</span>                                     
+                            =;;~<span class="o">:</span>                                       
+                            <span class="y">@</span>=;:<span class="y">@@@@@@@@@@@</span>                             
+                         <span class="y">@@@@@</span>=;~<span class="y">======@@@@@~</span>                           
+                      <span class="y">@@@@@@;;</span>==;~<span class="y">======@@@@~</span> <span class="o">@@@@@</span>                     
+                     <span class="y">@@@@~:::;;</span>=;:<span class="y">====@@@@::~~</span><span class="o">@@@@::</span>                    
+                    <span class="y">=@@@@~~:::;;</span>=;<span class="y">@@@@@@;:::~~</span><span class="o">:::::::</span>                   
+                     <span class="y">=@@@@@@@@@@@@@@;:@;;:~::~-</span><span class="o">::::::</span>                   
+               <span class="g">@</span>     <span class="y">==@=@=@==@@=@==;:;;;;~::~~</span><span class="o">@::::::</span>                  
+              <span class="g">@@@@@@:</span> <span class="y">=========;====;;:;;;:~::-</span><span class="o">@@@:::</span>                   
+             <span class="g">@@@@@@:::</span> <span class="y">========;;====;:;;;;~::~~</span><span class="o">@:::</span>                    
+            <span class="g">@@@@@::::</span>   <span class="y">========;;===;;:;;;:~::~</span><span class="o">:::</span>                     
+           <span class="g">@@@@@@::::</span>    <span class="y">=======;;;===;:;;;;~::~~</span><span class="o">:</span>                      
+          <span class="g">@@@@@@::::</span>      <span class="y">========;====;:;;;:::~~</span><span class="o">~</span>                      
+         <span class="g">@@@@@@::::</span>        <span class="y">=======;;===;;;;;;~::~</span>                       
+        <span class="g">@@@@@@::::</span>         <span class="y">========;;===;:;;;:::~~</span>                      
+       <span class="g">@@@@@@::::</span>           <span class="y">========;====;:;;;~::~</span>                      
+      <span class="g">::@@@::::::</span>            <span class="y">=======;;===;:;;;:::~</span>                      
+       <span class="g">@:::::::::::</span>           <span class="y">=======;;===;:;;;~</span>                        
+           <span class="g">:::::::::::</span>         <span class="y">=======;;===;;;;</span>                         
+              <span class="g">::::::::::</span>         <span class="y">=====;;===;</span>                            
+                 <span class="g">::::::</span>                                                 
+                     <span class="g">:</span>                                                  
                                                                         
                                                                         
 `,
 `\
                                                                         
                                                                         
-                             <span style="color:#E58051">:::::::::</span>                                  
-                          ==:<span style="color:#E58051">::::::::</span>                                   
-                          ==;<span style="color:#E58051">:::::::</span>                                    
-                           ==~<span style="color:#E58051">::::</span>                                      
-                            ==~<span style="color:#E58051">::</span>                                       
-                            ==;~<span style="color:#FFD56D">@@@@@@@@@@@</span>                             
-                         <span style="color:#FFD56D">@@@@</span>==:<span style="color:#FFD56D">@=====@@@@@@</span>                            
-                      <span style="color:#FFD56D">@@@@@@;;</span>==:<span style="color:#FFD56D">======@@@@:~</span>  <span style="color:#E58051">@@@@@@</span>                   
-                     <span style="color:#FFD56D">@@@~:::;;</span>===~<span style="color:#FFD56D">==@@@@;@:~:</span>  <span style="color:#E58051">@@@@@::</span>                  
-                    <span style="color:#FFD56D">@@@@@~::;;;</span>==<span style="color:#FFD56D">@@@@@;::;;:::</span>  <span style="color:#E58051">::::::</span>                  
-                    <span style="color:#FFD56D">==@@@@@@@@@@@@;;@==;:;;:~:</span>   <span style="color:#E58051">::::::</span>                 
-             <span style="color:#88A077">@@@</span>     <span style="color:#FFD56D">==@=@==@@=@==;;;==;::;;:~~</span>   <span style="color:#E58051">::::::</span>                
-            <span style="color:#88A077">@@@@@:::</span>  <span style="color:#FFD56D">=============;;===;::;;::</span>  <span style="color:#E58051">@@@:::</span>                 
-           <span style="color:#88A077">@@@@@::::</span>   <span style="color:#FFD56D">============;;;===::;;::~</span><span style="color:#E58051">@@@:::</span>                  
-          <span style="color:#88A077">@@@@@::::</span>     <span style="color:#FFD56D">============;;;==;::;;~:</span><span style="color:#E58051">@@:::</span>                   
-        <span style="color:#88A077">@@@@@@::::</span>       <span style="color:#FFD56D">============;;===;:;;:~:</span><span style="color:#E58051">::::</span>                   
-       <span style="color:#88A077">@@@@@@::::</span>        <span style="color:#FFD56D">=============;;==;::;;::</span><span style="color:#E58051">~::</span>                    
-      <span style="color:#88A077">@@@@@@::::</span>          <span style="color:#FFD56D">============;;;==;::;:~~</span>                      
-     <span style="color:#88A077">@@@@@@::::</span>            <span style="color:#FFD56D">============;;===;:;;~:</span>                      
-    <span style="color:#88A077">:@@@:@::::</span>              <span style="color:#FFD56D">============;;==;::;:~</span>                      
-     <span style="color:#88A077">:::::::::::</span>             <span style="color:#FFD56D">============;;==;:;;:</span>                      
-        <span style="color:#88A077">:::::::::::</span>           <span style="color:#FFD56D">===========;;;==::;</span>                       
-           <span style="color:#88A077">::::::::::</span>          <span style="color:#FFD56D">===========;;==;</span>                         
-              <span style="color:#88A077">::::::::</span>           <span style="color:#FFD56D">==========;</span>                            
-                 <span style="color:#88A077">:::</span>                                                    
+                             <span class="o">:::::::::</span>                                  
+                          ==:<span class="o">::::::::</span>                                   
+                          ===-<span class="o">::::::</span>                                    
+                           ==;-<span class="o">::::</span>                                     
+                            ==~<span class="o">::</span>                                       
+                            <span class="y">@</span>==~<span class="y">@@@@@@@@@@@</span>                             
+                         <span class="y">@@@@</span>==;-<span class="y">======@@@@@-</span>                           
+                      <span class="y">@@@@@@;;</span>==:<span class="y">======@@@@~~</span> <span class="o">@@@@@@</span>                    
+                     <span class="y">@@@~:::;;;</span>==-<span class="y">===@@@@:;::</span> <span class="o">@@@@@::</span>                   
+                    <span class="y">@@@@@~:::;;</span>==<span class="y">@@@@@@;::;:~~</span> <span class="o">:::::::</span>                  
+                    <span class="y">=@@@@@@@@@@@@@@;;@=;;:;;~:</span>  <span class="o">::::::</span>                  
+              <span class="g">@@</span>     <span class="y">=@=@=@==@@=@==;;;==;::;:~~</span> <span class="o">@::::::</span>                 
+             <span class="g">@@@@@@::</span> <span class="y">=============;;;;=;;:;;~:</span> <span class="o">@@@:::</span>                  
+            <span class="g">@@@@@@:::</span>  <span class="y">=============;;;;=;::;:~~</span><span class="o">@@:::</span>                   
+           <span class="g">@@@@@@:::</span>    <span class="y">=============;;;==;::;~:</span><span class="o">@:::</span>                    
+         <span class="g">@@@@@@@:::</span>      <span class="y">============;;;;=;::;:~~</span><span class="o">~:</span>                     
+        <span class="g">@@@@@@@:::</span>        <span class="y">============;;;==;::;~~</span><span class="o">~:</span>                     
+        <span class="g">@@@@@@:::</span>         <span class="y">=============;;;=;;:;:~~</span>                      
+      <span class="g">@@@@@@@:::</span>           <span class="y">============;;;;=;::;~~</span>                      
+     <span class="g">@@@@@@@:::</span>             <span class="y">============;;;=;;:;:~</span>                      
+     <span class="g">:::::::::::</span>             <span class="y">============;;;=;::;~</span>                      
+       <span class="g">@:@:::::::::</span>           <span class="y">===========;;;;=;:;</span>                       
+           <span class="g">:::::::::::</span>         <span class="y">===========;;;=;</span>                         
+              <span class="g">:::::::::</span>          <span class="y">==========;</span>                            
+                 <span class="g">:::::</span>                                                  
                                                                         
                                                                         
                                                                         
@@ -2850,31 +2818,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                            <span style="color:#E58051">;;;;;;;;;;</span>                                  
-                         ==:<span style="color:#E58051">;;;;;;;;;</span>                                   
-                          ==~<span style="color:#E58051">;;;;;;;</span>                                    
-                          ==;~<span style="color:#E58051">;;;;</span>                                      
-                           ==:<span style="color:#E58051">;;;</span>                                       
-                            ==:<span style="color:#FFD56D">@@@@@@@@@@@@</span>                             
-                         <span style="color:#FFD56D">@@@@</span>==~<span style="color:#FFD56D">@=====@@@@@:</span>                            
-                      <span style="color:#FFD56D">@@@@@@;</span>==;~<span style="color:#FFD56D">=====@@@@~:</span>    <span style="color:#E58051">@@@@@;</span>                  
-                     <span style="color:#FFD56D">@@@~::;;;</span>==;~<span style="color:#FFD56D">==@@@@@;:::</span>   <span style="color:#E58051">@@@@@;;</span>                 
-                    <span style="color:#FFD56D">@@@@@~::;;;@@@@@@=;:;;;~:~</span>   <span style="color:#E58051">::::;;</span>                 
-                    <span style="color:#FFD56D">@@@@@@@@@@@@;;;@==;::;;:~:</span>    <span style="color:#E58051">:::;;;</span>                
-            <span style="color:#88A077">@@@@</span>     <span style="color:#FFD56D">;=@===@@=@==;;====;:;;;::~</span>    <span style="color:#E58051">:::;;;</span>               
-           <span style="color:#88A077">@@@@@;;;</span>  <span style="color:#FFD56D">=============;;===;::;;:~:</span>   <span style="color:#E58051">@@@;;;;</span>               
-          <span style="color:#88A077">@@@@@;;;;</span>    <span style="color:#FFD56D">============;;===;:;;;::~</span> <span style="color:#E58051">@@@;;;;</span>                
-        <span style="color:#88A077">@@@@@@;;;;</span>     <span style="color:#FFD56D">;============;;===;:;;:~:</span><span style="color:#E58051">@@@;;;;</span>                 
-       <span style="color:#88A077">@@@@@@;;;</span>        <span style="color:#FFD56D">;===========;;===;::;;::~</span><span style="color:#E58051">@;;;;</span>                  
-      <span style="color:#88A077">@@@@@@;;;;</span>         <span style="color:#FFD56D">;===========;;===;:;;;~:</span><span style="color:#E58051">--;;</span>                   
-     <span style="color:#88A077">@@@@@;;;;</span>            <span style="color:#FFD56D">;===========;;===;:;;:::</span>                      
-   <span style="color:#88A077">@@@@@@;;;;</span>              <span style="color:#FFD56D">============;;==;::;;::</span>                      
-   <span style="color:#88A077">::@;;;;;;;</span>               <span style="color:#FFD56D">============;===;:;;:~~</span>                     
-     <span style="color:#88A077">:;;;;;;;;;;</span>             <span style="color:#FFD56D">===========;;===;:;;:</span>                      
-        <span style="color:#88A077">;;;;;;;;;;;</span>           <span style="color:#FFD56D">===========;;==;:;;</span>                       
-           <span style="color:#88A077">;;;;;;;;;;</span>           <span style="color:#FFD56D">==========;;==;</span>                         
-              <span style="color:#88A077">:;;;;;</span>             <span style="color:#FFD56D">==========;</span>                            
-                 <span style="color:#88A077">;;</span>                                                     
+                             <span class="o">:::::::::</span>                                  
+                          ==:<span class="o">::::::::</span>                                   
+                          ==;<span class="o">:::::::</span>                                    
+                           ==~<span class="o">::::</span>                                      
+                            ==~<span class="o">::</span>                                       
+                            ==;~<span class="y">@@@@@@@@@@@</span>                             
+                         <span class="y">@@@@</span>==:<span class="y">@=====@@@@@@</span>                            
+                      <span class="y">@@@@@@;;</span>==:<span class="y">======@@@@:~</span>  <span class="o">@@@@@@</span>                   
+                     <span class="y">@@@~:::;;</span>===~<span class="y">==@@@@;@:~:</span>  <span class="o">@@@@@::</span>                  
+                    <span class="y">@@@@@~::;;;</span>==<span class="y">@@@@@;::;;:::</span>  <span class="o">::::::</span>                  
+                    <span class="y">==@@@@@@@@@@@@;;@==;:;;:~:</span>   <span class="o">::::::</span>                 
+             <span class="g">@@@</span>     <span class="y">==@=@==@@=@==;;;==;::;;:~~</span>   <span class="o">::::::</span>                
+            <span class="g">@@@@@:::</span>  <span class="y">=============;;===;::;;::</span>  <span class="o">@@@:::</span>                 
+           <span class="g">@@@@@::::</span>   <span class="y">============;;;===::;;::~</span><span class="o">@@@:::</span>                  
+          <span class="g">@@@@@::::</span>     <span class="y">============;;;==;::;;~:</span><span class="o">@@:::</span>                   
+        <span class="g">@@@@@@::::</span>       <span class="y">============;;===;:;;:~:</span><span class="o">::::</span>                   
+       <span class="g">@@@@@@::::</span>        <span class="y">=============;;==;::;;::</span><span class="o">~::</span>                    
+      <span class="g">@@@@@@::::</span>          <span class="y">============;;;==;::;:~~</span>                      
+     <span class="g">@@@@@@::::</span>            <span class="y">============;;===;:;;~:</span>                      
+    <span class="g">:@@@:@::::</span>              <span class="y">============;;==;::;:~</span>                      
+     <span class="g">:::::::::::</span>             <span class="y">============;;==;:;;:</span>                      
+        <span class="g">:::::::::::</span>           <span class="y">===========;;;==::;</span>                       
+           <span class="g">::::::::::</span>          <span class="y">===========;;==;</span>                         
+              <span class="g">::::::::</span>           <span class="y">==========;</span>                            
+                 <span class="g">:::</span>                                                    
                                                                         
                                                                         
                                                                         
@@ -2882,31 +2850,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                           <span style="color:#E58051">;;;;;;;;;;;</span>                                  
-                         ==:<span style="color:#E58051">;;;;;;;;;</span>                                   
-                         ==;:<span style="color:#E58051">;;;;;;</span>                                     
-                          ==:<span style="color:#E58051">;;;;;</span>                                      
-                           ==:<span style="color:#E58051">;;</span>                                        
-                            ==:<span style="color:#FFD56D">$$$$$$$$$$$$</span>                             
-                         <span style="color:#FFD56D">$$$</span>===:<span style="color:#FFD56D">======$$$$$~</span>                            
-                      <span style="color:#FFD56D">$$$$$$;</span>==;:<span style="color:#FFD56D">=====$$$$::</span>     <span style="color:#E58051">@@@@@</span>                  
-                     <span style="color:#FFD56D">$$$~::;;;</span>==;<span style="color:#FFD56D">==$$$$;;:~:~</span>    <span style="color:#E58051">@@@@@;</span>                 
-                    <span style="color:#FFD56D">$$$$~~:;;;$$$$$$=;:;;;:::</span>    <span style="color:#E58051">::::;;;</span>                
-                    <span style="color:#FFD56D">$$$$$$$$$$$==;$==;;;;;;:::</span>    <span style="color:#E58051">::::;;;</span>               
-           <span style="color:#88A077">@@@@;</span>    <span style="color:#FFD56D">;=$=$==$=====;====;:;;;:~:-</span>     <span style="color:#E58051">:::;;;</span>              
-          <span style="color:#88A077">@@@@@;;;</span>   <span style="color:#FFD56D">;============;====;:;;;:::</span>    <span style="color:#E58051">@@@;;;;</span>              
-         <span style="color:#88A077">@@@@@;;;;</span>    <span style="color:#FFD56D">=============;====;:;;;::~</span>  <span style="color:#E58051">@@@;;;;</span>               
-        <span style="color:#88A077">@@@@@;;;;</span>      <span style="color:#FFD56D">=============;===;;;;;:~:</span> <span style="color:#E58051">@@@;;;;</span>                
-      <span style="color:#88A077">@@@@@@;;;</span>         <span style="color:#FFD56D">============;====;:;;;:::</span><span style="color:#E58051">@@;;;;</span>                 
-     <span style="color:#88A077">@@@@@@;;;</span>           <span style="color:#FFD56D">;===========;====;:;;;~:</span><span style="color:#E58051">---;;</span>                  
-    <span style="color:#88A077">@@@@@;;;;</span>             <span style="color:#FFD56D">;===========;===;;;;;:::</span>                      
-   <span style="color:#88A077">@@@@@;;;;</span>                <span style="color:#FFD56D">===========;===;:;;;::~</span>                     
-   <span style="color:#88A077">::;;;;;;;;</span>                <span style="color:#FFD56D">===========;===;:;;:~:</span>                     
-     <span style="color:#88A077">@;;;;;;;;;;</span>              <span style="color:#FFD56D">==========;====;;;;:</span>                      
-        <span style="color:#88A077">:;;;;;;;;;</span>             <span style="color:#FFD56D">==========;===;:;;;</span>                      
-           <span style="color:#88A077">;;;;;;;;;</span>            <span style="color:#FFD56D">==========;===;</span>                         
-              <span style="color:#88A077">:;;;;</span>              <span style="color:#FFD56D">==========;</span>                            
-                                                                        
+                            <span class="o">;;;;;;;;;;</span>                                  
+                         ==:<span class="o">;;;;;;;;;</span>                                   
+                          ==~<span class="o">;;;;;;;</span>                                    
+                          ==;~<span class="o">;;;;</span>                                      
+                           ==:<span class="o">;;;</span>                                       
+                            ==:<span class="y">@@@@@@@@@@@@</span>                             
+                         <span class="y">@@@@</span>==~<span class="y">@=====@@@@@:</span>                            
+                      <span class="y">@@@@@@;</span>==;~<span class="y">=====@@@@~:</span>    <span class="o">@@@@@;</span>                  
+                     <span class="y">@@@~::;;;</span>==;~<span class="y">==@@@@@;:::</span>   <span class="o">@@@@@;;</span>                 
+                    <span class="y">@@@@@~::;;;@@@@@@=;:;;;~:~</span>   <span class="o">::::;;</span>                 
+                    <span class="y">@@@@@@@@@@@@;;;@==;::;;:~:</span>    <span class="o">:::;;;</span>                
+            <span class="g">@@@@</span>     <span class="y">;=@===@@=@==;;====;:;;;::~</span>    <span class="o">:::;;;</span>               
+           <span class="g">@@@@@;;;</span>  <span class="y">=============;;===;::;;:~:</span>   <span class="o">@@@;;;;</span>               
+          <span class="g">@@@@@;;;;</span>    <span class="y">============;;===;:;;;::~</span> <span class="o">@@@;;;;</span>                
+        <span class="g">@@@@@@;;;;</span>     <span class="y">;============;;===;:;;:~:</span><span class="o">@@@;;;;</span>                 
+       <span class="g">@@@@@@;;;</span>        <span class="y">;===========;;===;::;;::~</span><span class="o">@;;;;</span>                  
+      <span class="g">@@@@@@;;;;</span>         <span class="y">;===========;;===;:;;;~:</span><span class="o">--;;</span>                   
+     <span class="g">@@@@@;;;;</span>            <span class="y">;===========;;===;:;;:::</span>                      
+   <span class="g">@@@@@@;;;;</span>              <span class="y">============;;==;::;;::</span>                      
+   <span class="g">::@;;;;;;;</span>               <span class="y">============;===;:;;:~~</span>                     
+     <span class="g">:;;;;;;;;;;</span>             <span class="y">===========;;===;:;;:</span>                      
+        <span class="g">;;;;;;;;;;;</span>           <span class="y">===========;;==;:;;</span>                       
+           <span class="g">;;;;;;;;;;</span>           <span class="y">==========;;==;</span>                         
+              <span class="g">:;;;;;</span>             <span class="y">==========;</span>                            
+                 <span class="g">;;</span>                                                     
                                                                         
                                                                         
                                                                         
@@ -2914,30 +2882,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                           <span style="color:#E58051">;;;;;;;;;;;</span>                                  
-                        ==;<span style="color:#E58051">;;;;;;;;;;</span>                                   
-                         ==;<span style="color:#E58051">;;;;;;;</span>                                     
-                          ==:<span style="color:#E58051">;;;;;</span>                                      
-                           ==~<span style="color:#E58051">;;</span>                                        
-                           ===<span style="color:#E58051">;</span><span style="color:#FFD56D">$$$$$$$$$$$$</span>                             
-                         <span style="color:#FFD56D">$$$</span>==;~<span style="color:#FFD56D">======$$$$:</span>                             
-                      <span style="color:#FFD56D">$$$$$$=</span>==;-<span style="color:#FFD56D">====$$$$:;:</span>      <span style="color:#E58051">@@@@@</span>                 
-                     <span style="color:#FFD56D">$$$::;;;=</span>==~<span style="color:#FFD56D">=$$$$$=;:;;~</span>     <span style="color:#E58051">@@@@@;</span>                
-                    <span style="color:#FFD56D">$$$$~::;;$$$$$$==;;=;::;:</span>     <span style="color:#E58051">::::;;;</span>               
-            <span style="color:#88A077">@</span>       <span style="color:#FFD56D">$$$$$$$$$$===$===;;==;::;~</span>     <span style="color:#E58051">::::;;;</span>              
-          <span style="color:#88A077">@@@@@;</span>    <span style="color:#FFD56D">===$==$===========;;==;:;:~</span>     <span style="color:#E58051">::::;;;</span>             
-         <span style="color:#88A077">@@@@@;;;;</span>   <span style="color:#FFD56D">=================;;;=;:~;:</span>     <span style="color:#E58051">@@@@:;;</span>             
-        <span style="color:#88A077">@@@@@;;;;</span>      <span style="color:#FFD56D">================;;;=;:::~</span>   <span style="color:#E58051">@@@;;;;</span>              
-       <span style="color:#88A077">@@@@;;;;;</span>       <span style="color:#FFD56D">;================;;==;:;:</span>  <span style="color:#E58051">@@@;;;;</span>               
-     <span style="color:#88A077">@@@@@;;;;</span>           <span style="color:#FFD56D">================;;==::;:</span><span style="color:#E58051">@@@;;;;</span>                
-    <span style="color:#88A077">@@@@@;;;;</span>             <span style="color:#FFD56D">===============;;;=;:::~</span><span style="color:#E58051">--;;;</span>                 
-   <span style="color:#88A077">@@@@@;;;;</span>               <span style="color:#FFD56D">===============;;==;:;:</span>                      
-  <span style="color:#88A077">:@;;;;;;;</span>                 <span style="color:#FFD56D">===============;;==:~;~</span>                     
-   <span style="color:#88A077">:;;;;;;;;;</span>                <span style="color:#FFD56D">===============;;=;:;:</span>                     
-      <span style="color:#88A077">;;;;;;;;;;</span>              <span style="color:#FFD56D">==============;;;=;:</span>                      
-         <span style="color:#88A077">;;;;;;;;;</span>             <span style="color:#FFD56D">==============;;==:</span>                      
-            <span style="color:#88A077">;;;;;;;</span>             <span style="color:#FFD56D">==============;</span>                         
-               <span style="color:#88A077">;;;</span>               <span style="color:#FFD56D">============</span>                           
+                           <span class="o">;;;;;;;;;;;</span>                                  
+                         ==:<span class="o">;;;;;;;;;</span>                                   
+                         ==;:<span class="o">;;;;;;</span>                                     
+                          ==:<span class="o">;;;;;</span>                                      
+                           ==:<span class="o">;;</span>                                        
+                            ==:<span class="y">$$$$$$$$$$$$</span>                             
+                         <span class="y">$$$</span>===:<span class="y">======$$$$$~</span>                            
+                      <span class="y">$$$$$$;</span>==;:<span class="y">=====$$$$::</span>     <span class="o">@@@@@</span>                  
+                     <span class="y">$$$~::;;;</span>==;<span class="y">==$$$$;;:~:~</span>    <span class="o">@@@@@;</span>                 
+                    <span class="y">$$$$~~:;;;$$$$$$=;:;;;:::</span>    <span class="o">::::;;;</span>                
+                    <span class="y">$$$$$$$$$$$==;$==;;;;;;:::</span>    <span class="o">::::;;;</span>               
+           <span class="g">@@@@;</span>    <span class="y">;=$=$==$=====;====;:;;;:~:-</span>     <span class="o">:::;;;</span>              
+          <span class="g">@@@@@;;;</span>   <span class="y">;============;====;:;;;:::</span>    <span class="o">@@@;;;;</span>              
+         <span class="g">@@@@@;;;;</span>    <span class="y">=============;====;:;;;::~</span>  <span class="o">@@@;;;;</span>               
+        <span class="g">@@@@@;;;;</span>      <span class="y">=============;===;;;;;:~:</span> <span class="o">@@@;;;;</span>                
+      <span class="g">@@@@@@;;;</span>         <span class="y">============;====;:;;;:::</span><span class="o">@@;;;;</span>                 
+     <span class="g">@@@@@@;;;</span>           <span class="y">;===========;====;:;;;~:</span><span class="o">---;;</span>                  
+    <span class="g">@@@@@;;;;</span>             <span class="y">;===========;===;;;;;:::</span>                      
+   <span class="g">@@@@@;;;;</span>                <span class="y">===========;===;:;;;::~</span>                     
+   <span class="g">::;;;;;;;;</span>                <span class="y">===========;===;:;;:~:</span>                     
+     <span class="g">@;;;;;;;;;;</span>              <span class="y">==========;====;;;;:</span>                      
+        <span class="g">:;;;;;;;;;</span>             <span class="y">==========;===;:;;;</span>                      
+           <span class="g">;;;;;;;;;</span>            <span class="y">==========;===;</span>                         
+              <span class="g">:;;;;</span>              <span class="y">==========;</span>                            
                                                                         
                                                                         
                                                                         
@@ -2946,30 +2914,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          <span style="color:#E58051">;;;;;;;;;;;;</span>                                  
-                        !=:<span style="color:#E58051">;;;;;;;;;;</span>                                   
-                         ==:<span style="color:#E58051">;;;;;;;</span>                                     
-                         ;==:<span style="color:#E58051">;;;;;</span>                                      
-                          ===:<span style="color:#E58051">;;</span>                                        
-                           ==;:<span style="color:#FFD56D">$$$$$$$$$$$:</span>                             
-                          <span style="color:#FFD56D">$$</span>==;~<span style="color:#FFD56D">$!====$$$$:</span>                             
-                       <span style="color:#FFD56D">$$$$$=</span>==:<span style="color:#FFD56D">=!!==$$$:;;:</span>       <span style="color:#E58051">@@@@</span>                 
-                     <span style="color:#FFD56D">$$$:;;;;=</span>==:<span style="color:#FFD56D">=$$$$$=::;:~</span>     <span style="color:#E58051">@@@@@@;</span>               
-                    <span style="color:#FFD56D">$$$$~::;$$$$$$==;;==;:;;:</span>      <span style="color:#E58051">::@;;;;</span>              
-           <span style="color:#88A077">@;</span>      <span style="color:#FFD56D">;=$$$$$$$$=======;;===;:;::</span>      <span style="color:#E58051">::::;;;</span>             
-          <span style="color:#88A077">@@@@;;</span>    <span style="color:#FFD56D">====!$!=!========;;===::;:~</span>      <span style="color:#E58051">::::;;;</span>            
-         <span style="color:#88A077">@@@@;;;;</span>    <span style="color:#FFD56D">======!=!========;;==;::;~</span>      <span style="color:#E58051">@@@::;;</span>            
-       <span style="color:#88A077">@@@@@;;;;</span>      <span style="color:#FFD56D">;=====!=!========;;==;:;::</span>    <span style="color:#E58051">@@@;;;;</span>             
-      <span style="color:#88A077">@@@@;;;;;</span>         <span style="color:#FFD56D">=======!========;===;:;:~</span>  <span style="color:#E58051">@@@;;;;</span>              
-     <span style="color:#88A077">@@@@;;;;</span>            <span style="color:#FFD56D">=====!=========;;==;:;;:</span><span style="color:#E58051">@@@@;;;;</span>               
-    <span style="color:#88A077">@@@@;;;;</span>              <span style="color:#FFD56D">=====!=========;;==;:;::</span><span style="color:#E58051">---;;;</span>                
-  <span style="color:#88A077">@@@@@;;;;</span>                <span style="color:#FFD56D">===============;;==;:;;~</span>  <span style="color:#E58051">-</span>                  
-  <span style="color:#88A077">:;;;;;;;;</span>                 <span style="color:#FFD56D">=======!=======;==;:;;~</span>                     
-   <span style="color:#88A077">@;;;;;;;;;</span>                <span style="color:#FFD56D">==============;;==;:;:</span>                     
-      <span style="color:#88A077">;;;;;;;;;;</span>              <span style="color:#FFD56D">===!==========;;==;:;</span>                     
-         <span style="color:#88A077">;;;;;;;;;;</span>            <span style="color:#FFD56D">===!==========;;==:</span>                      
-            <span style="color:#88A077">;;;;;;;</span>             <span style="color:#FFD56D">==============;=</span>                        
-               <span style="color:#88A077">;;</span>                <span style="color:#FFD56D">======!=====</span>                           
+                           <span class="o">;;;;;;;;;;;</span>                                  
+                        ==;<span class="o">;;;;;;;;;;</span>                                   
+                         ==;<span class="o">;;;;;;;</span>                                     
+                          ==:<span class="o">;;;;;</span>                                      
+                           ==~<span class="o">;;</span>                                        
+                           ===<span class="o">;</span><span class="y">$$$$$$$$$$$$</span>                             
+                         <span class="y">$$$</span>==;~<span class="y">======$$$$:</span>                             
+                      <span class="y">$$$$$$=</span>==;-<span class="y">====$$$$:;:</span>      <span class="o">@@@@@</span>                 
+                     <span class="y">$$$::;;;=</span>==~<span class="y">=$$$$$=;:;;~</span>     <span class="o">@@@@@;</span>                
+                    <span class="y">$$$$~::;;$$$$$$==;;=;::;:</span>     <span class="o">::::;;;</span>               
+            <span class="g">@</span>       <span class="y">$$$$$$$$$$===$===;;==;::;~</span>     <span class="o">::::;;;</span>              
+          <span class="g">@@@@@;</span>    <span class="y">===$==$===========;;==;:;:~</span>     <span class="o">::::;;;</span>             
+         <span class="g">@@@@@;;;;</span>   <span class="y">=================;;;=;:~;:</span>     <span class="o">@@@@:;;</span>             
+        <span class="g">@@@@@;;;;</span>      <span class="y">================;;;=;:::~</span>   <span class="o">@@@;;;;</span>              
+       <span class="g">@@@@;;;;;</span>       <span class="y">;================;;==;:;:</span>  <span class="o">@@@;;;;</span>               
+     <span class="g">@@@@@;;;;</span>           <span class="y">================;;==::;:</span><span class="o">@@@;;;;</span>                
+    <span class="g">@@@@@;;;;</span>             <span class="y">===============;;;=;:::~</span><span class="o">--;;;</span>                 
+   <span class="g">@@@@@;;;;</span>               <span class="y">===============;;==;:;:</span>                      
+  <span class="g">:@;;;;;;;</span>                 <span class="y">===============;;==:~;~</span>                     
+   <span class="g">:;;;;;;;;;</span>                <span class="y">===============;;=;:;:</span>                     
+      <span class="g">;;;;;;;;;;</span>              <span class="y">==============;;;=;:</span>                      
+         <span class="g">;;;;;;;;;</span>             <span class="y">==============;;==:</span>                      
+            <span class="g">;;;;;;;</span>             <span class="y">==============;</span>                         
+               <span class="g">;;;</span>               <span class="y">============</span>                           
                                                                         
                                                                         
                                                                         
@@ -2978,30 +2946,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          <span style="color:#E58051">============</span>                                  
-                        !=:<span style="color:#E58051">==========</span>                                   
-                        ===<span style="color:#E58051">========</span>                                     
-                         ===<span style="color:#E58051">=====</span>                                       
-                          !=;<span style="color:#E58051">===</span>                                        
-                           !=;<span style="color:#FFD56D">$$$$$$$$$$$$:</span>                             
-                          <span style="color:#FFD56D">$$</span>!=:<span style="color:#FFD56D">$$!!===$$$::</span>                             
-                       <span style="color:#FFD56D">$$$$$=</span>!=;<span style="color:#FFD56D">!!!=$$$$;;::</span>        <span style="color:#E58051">@@@</span>                 
-                     <span style="color:#FFD56D">$$$:;;;==</span>==:<span style="color:#FFD56D">$$$=$=;:;;:~</span>      <span style="color:#E58051">@@@@@@</span>               
-                    <span style="color:#FFD56D">$$$$~:;$$$$$$==;====;:;;:</span>      <span style="color:#E58051">::@@====</span>             
-           <span style="color:#88A077">@;;</span>     <span style="color:#FFD56D">;==$$$$$!=$=!!!==;===;;:;::</span>       <span style="color:#E58051">:::====</span>            
-         <span style="color:#88A077">@@@@;;;</span>    <span style="color:#FFD56D">===!!!=!!===!!===;===;:;;::</span>       <span style="color:#E58051">:::====</span>           
-        <span style="color:#88A077">@@@@====</span>     <span style="color:#FFD56D">===!!!=!!===!!==;;===;:;;~</span>       <span style="color:#E58051">@@::===</span>           
-       <span style="color:#88A077">@@@@====</span>       <span style="color:#FFD56D">===!!!=!====!!==;;==;::;::</span>     <span style="color:#E58051">@@@===:</span>            
-     <span style="color:#88A077">@@@@@====</span>         <span style="color:#FFD56D">===!!!=!===!!!==;;==;;;;::</span>   <span style="color:#E58051">@@@====</span>             
-    <span style="color:#88A077">@@@@====</span>            <span style="color:#FFD56D">===!!!=!===!!===;===;:;;~</span> <span style="color:#E58051">@@@@====</span>              
-   <span style="color:#88A077">@@@@====</span>               <span style="color:#FFD56D">==!!!=!====!===;===;:;::</span><span style="color:#E58051">----===</span>               
-  <span style="color:#88A077">@@=@====</span>                 <span style="color:#FFD56D">==!!!=!===!!==;;===;;;::</span>  <span style="color:#E58051">-=</span>                 
-  <span style="color:#88A077">:========</span>                 <span style="color:#FFD56D">==!!!=!===!!==;;==;:;;:</span>                     
-    <span style="color:#88A077">==========</span>               <span style="color:#FFD56D">==!!!=!===!!==;;==;:;;</span>                     
-       <span style="color:#88A077">=========</span>              <span style="color:#FFD56D">==!!!=!===!!==;===;:;</span>                     
-          <span style="color:#88A077">========</span>             <span style="color:#FFD56D">==!!!=!===!===;===:</span>                      
-             <span style="color:#88A077">====</span>               <span style="color:#FFD56D">==!!!=!===!!==;=</span>                        
-                                 <span style="color:#FFD56D">==!!!=!===!!=</span>                          
+                          <span class="o">;;;;;;;;;;;;</span>                                  
+                        !=:<span class="o">;;;;;;;;;;</span>                                   
+                         ==:<span class="o">;;;;;;;</span>                                     
+                         ;==:<span class="o">;;;;;</span>                                      
+                          ===:<span class="o">;;</span>                                        
+                           ==;:<span class="y">$$$$$$$$$$$:</span>                             
+                          <span class="y">$$</span>==;~<span class="y">$!====$$$$:</span>                             
+                       <span class="y">$$$$$=</span>==:<span class="y">=!!==$$$:;;:</span>       <span class="o">@@@@</span>                 
+                     <span class="y">$$$:;;;;=</span>==:<span class="y">=$$$$$=::;:~</span>     <span class="o">@@@@@@;</span>               
+                    <span class="y">$$$$~::;$$$$$$==;;==;:;;:</span>      <span class="o">::@;;;;</span>              
+           <span class="g">@;</span>      <span class="y">;=$$$$$$$$=======;;===;:;::</span>      <span class="o">::::;;;</span>             
+          <span class="g">@@@@;;</span>    <span class="y">====!$!=!========;;===::;:~</span>      <span class="o">::::;;;</span>            
+         <span class="g">@@@@;;;;</span>    <span class="y">======!=!========;;==;::;~</span>      <span class="o">@@@::;;</span>            
+       <span class="g">@@@@@;;;;</span>      <span class="y">;=====!=!========;;==;:;::</span>    <span class="o">@@@;;;;</span>             
+      <span class="g">@@@@;;;;;</span>         <span class="y">=======!========;===;:;:~</span>  <span class="o">@@@;;;;</span>              
+     <span class="g">@@@@;;;;</span>            <span class="y">=====!=========;;==;:;;:</span><span class="o">@@@@;;;;</span>               
+    <span class="g">@@@@;;;;</span>              <span class="y">=====!=========;;==;:;::</span><span class="o">---;;;</span>                
+  <span class="g">@@@@@;;;;</span>                <span class="y">===============;;==;:;;~</span>  <span class="o">-</span>                  
+  <span class="g">:;;;;;;;;</span>                 <span class="y">=======!=======;==;:;;~</span>                     
+   <span class="g">@;;;;;;;;;</span>                <span class="y">==============;;==;:;:</span>                     
+      <span class="g">;;;;;;;;;;</span>              <span class="y">===!==========;;==;:;</span>                     
+         <span class="g">;;;;;;;;;;</span>            <span class="y">===!==========;;==:</span>                      
+            <span class="g">;;;;;;;</span>             <span class="y">==============;=</span>                        
+               <span class="g">;;</span>                <span class="y">======!=====</span>                           
                                                                         
                                                                         
                                                                         
@@ -3010,30 +2978,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">=============</span>                                  
-                       ;==<span style="color:#E58051">===========</span>                                   
-                        ===<span style="color:#E58051">========</span>                                     
-                         !=;<span style="color:#E58051">=====</span>                                       
-                          !!:<span style="color:#E58051">===</span>                                        
-                           ==:<span style="color:#FFD56D">$$$$$$$$$$$$</span>                              
-                          <span style="color:#FFD56D">$$</span>!=:<span style="color:#FFD56D">$$!!==;$$$::</span>                             
-                       <span style="color:#FFD56D">$$$$$=</span>==;<span style="color:#FFD56D">!!!$$$$:=;::</span>         <span style="color:#E58051">@@</span>                 
-                     <span style="color:#FFD56D">$$$:;;==</span>=!=<span style="color:#FFD56D">$$$=$==;;=;:~</span>       <span style="color:#E58051">@@@@@=</span>              
-                   <span style="color:#FFD56D">;$$$$$$$$$$$$=======;:;;;:</span>       <span style="color:#E58051">:@@@===</span>             
-          <span style="color:#88A077">$$;;</span>      <span style="color:#FFD56D">$=$$!$!!$$!!!==;====;:=;::</span>       <span style="color:#E58051">::::===</span>            
-         <span style="color:#88A077">$$$$;;;</span>    <span style="color:#FFD56D">==!!!!=!!==!!===;====;:=:~:</span>        <span style="color:#E58051">:::====</span>          
-       <span style="color:#88A077">$$$$$====</span>     <span style="color:#FFD56D">===!!!!!===!!========;;;;:</span>        <span style="color:#E58051">$:::===</span>          
-      <span style="color:#88A077">$$$$====</span>        <span style="color:#FFD56D">==!!!!!!==!!!!======;:;;::</span>      <span style="color:#E58051">$$$$====</span>          
-     <span style="color:#88A077">$$$$====</span>          <span style="color:#FFD56D">==!!!!!!!=!!!!======;:=;::</span>    <span style="color:#E58051">$$$====</span>            
-    <span style="color:#88A077">$$$====</span>             <span style="color:#FFD56D">==!!!!!!!=!!!!=;====;:=;:</span>  <span style="color:#E58051">$$$$====</span>             
-  <span style="color:#88A077">@$$$====</span>               <span style="color:#FFD56D">===!!=!!==!!!==;====:;=::</span> <span style="color:#E58051">--=====</span>              
-  <span style="color:#88A077">==$====</span>                  <span style="color:#FFD56D">==!!!!!==!!!==;===;:;;::</span>  <span style="color:#E58051">===</span>                
-  <span style="color:#88A077">=========</span>                 <span style="color:#FFD56D">==!!!!!==!!!==;===;:=;~</span>                     
-     <span style="color:#88A077">=========</span>               <span style="color:#FFD56D">==!!!!!==!!!======;:=;</span>                     
-        <span style="color:#88A077">========</span>              <span style="color:#FFD56D">==!!=!!!=!!=======;;;</span>                     
-          <span style="color:#88A077">========</span>             <span style="color:#FFD56D">==!!=!!==!!=======:</span>                      
-             <span style="color:#88A077">===</span>                <span style="color:#FFD56D">==!!=!!==!!==;===</span>                       
-                                 <span style="color:#FFD56D">==!!!!!!=!!==</span>                          
+                          <span class="o">============</span>                                  
+                        !=:<span class="o">==========</span>                                   
+                        ===<span class="o">========</span>                                     
+                         ===<span class="o">=====</span>                                       
+                          !=;<span class="o">===</span>                                        
+                           !=;<span class="y">$$$$$$$$$$$$:</span>                             
+                          <span class="y">$$</span>!=:<span class="y">$$!!===$$$::</span>                             
+                       <span class="y">$$$$$=</span>!=;<span class="y">!!!=$$$$;;::</span>        <span class="o">@@@</span>                 
+                     <span class="y">$$$:;;;==</span>==:<span class="y">$$$=$=;:;;:~</span>      <span class="o">@@@@@@</span>               
+                    <span class="y">$$$$~:;$$$$$$==;====;:;;:</span>      <span class="o">::@@====</span>             
+           <span class="g">@;;</span>     <span class="y">;==$$$$$!=$=!!!==;===;;:;::</span>       <span class="o">:::====</span>            
+         <span class="g">@@@@;;;</span>    <span class="y">===!!!=!!===!!===;===;:;;::</span>       <span class="o">:::====</span>           
+        <span class="g">@@@@====</span>     <span class="y">===!!!=!!===!!==;;===;:;;~</span>       <span class="o">@@::===</span>           
+       <span class="g">@@@@====</span>       <span class="y">===!!!=!====!!==;;==;::;::</span>     <span class="o">@@@===:</span>            
+     <span class="g">@@@@@====</span>         <span class="y">===!!!=!===!!!==;;==;;;;::</span>   <span class="o">@@@====</span>             
+    <span class="g">@@@@====</span>            <span class="y">===!!!=!===!!===;===;:;;~</span> <span class="o">@@@@====</span>              
+   <span class="g">@@@@====</span>               <span class="y">==!!!=!====!===;===;:;::</span><span class="o">----===</span>               
+  <span class="g">@@=@====</span>                 <span class="y">==!!!=!===!!==;;===;;;::</span>  <span class="o">-=</span>                 
+  <span class="g">:========</span>                 <span class="y">==!!!=!===!!==;;==;:;;:</span>                     
+    <span class="g">==========</span>               <span class="y">==!!!=!===!!==;;==;:;;</span>                     
+       <span class="g">=========</span>              <span class="y">==!!!=!===!!==;===;:;</span>                     
+          <span class="g">========</span>             <span class="y">==!!!=!===!===;===:</span>                      
+             <span class="g">====</span>               <span class="y">==!!!=!===!!==;=</span>                        
+                                 <span class="y">==!!!=!===!!=</span>                          
                                                                         
                                                                         
                                                                         
@@ -3042,30 +3010,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">=============</span>                                  
-                       =!=<span style="color:#E58051">===========</span>                                   
-                        !!;<span style="color:#E58051">========</span>                                     
-                         !!:<span style="color:#E58051">=====</span>                                       
-                          !!:<span style="color:#E58051">==</span>                                         
-                           !=:<span style="color:#FFD56D">$$$$$$$$$$$$</span>                              
-                          <span style="color:#FFD56D">$$</span>!=:<span style="color:#FFD56D">$$!!==$$$;~;</span>                             
-                       <span style="color:#FFD56D">$$$$$</span>;!=;<span style="color:#FFD56D">!!!$$$$==:::</span>                            
-                     <span style="color:#FFD56D">$$$:;;==</span>=!<span style="color:#FFD56D">$$$$$!=;:=;:;</span>         <span style="color:#E58051">@@@@@=</span>             
-                    <span style="color:#FFD56D">$$$$$$$$$$$!!===!==;;=;::</span>        <span style="color:#E58051">@@@@===</span>            
-          <span style="color:#88A077">$$;;;</span>    <span style="color:#FFD56D">;==$!!$!$$!!!!====!==;==;~:</span>        <span style="color:#E58051">:::====</span>           
-         <span style="color:#88A077">$$$=;;</span>     <span style="color:#FFD56D">=;!!!=!!!!!!!!====!=;;==:::</span>        <span style="color:#E58051">:::====</span>          
-       <span style="color:#88A077">$$$$====</span>      <span style="color:#FFD56D">==!!!=!!!!!!!!===!!=;;=;;;</span>          <span style="color:#E58051">:::===</span>         
-      <span style="color:#88A077">$$$$====</span>        <span style="color:#FFD56D">==!!!=!!!!!!!!===!==;;=;:;</span>       <span style="color:#E58051">$$$$=:==</span>         
-     <span style="color:#88A077">$$$====</span>           <span style="color:#FFD56D">==!!!=!!!!!!!!===!==;;=;~:</span>     <span style="color:#E58051">$$$=====</span>          
-   <span style="color:#88A077">$$$$====</span>             <span style="color:#FFD56D">==!!!=!!!!!!!====!==;;=::</span>   <span style="color:#E58051">$$$$====</span>            
-  <span style="color:#88A077">@$$=====</span>               <span style="color:#FFD56D">==!!!=!!!!!!!====!=;:=;:;</span> <span style="color:#E58051">--$=====</span>             
-  <span style="color:#88A077">=======</span>                  <span style="color:#FFD56D">=!!!=!!!!!!!====!=;:=;::</span>  <span style="color:#E58051">-===</span>               
-   <span style="color:#88A077">=========</span>                <span style="color:#FFD56D">=!!!=!!!!!!!===!!=;;=;~:</span>                    
-      <span style="color:#88A077">========</span>               <span style="color:#FFD56D">=!!!=!!!!!!!===!!=;==:</span>                     
-        <span style="color:#88A077">=========</span>             <span style="color:#FFD56D">=!!!=!!!!!!!===!=;;=;</span>                     
-           <span style="color:#88A077">======</span>              <span style="color:#FFD56D">=!!!=!!!!!!!===!=;;</span>                      
-              <span style="color:#88A077">=</span>                 <span style="color:#FFD56D">=!!!=!!!!!!!===!=</span>                       
-                                 <span style="color:#FFD56D">==!!=!!!!!!!=</span>                          
+                         <span class="o">=============</span>                                  
+                       ;==<span class="o">===========</span>                                   
+                        ===<span class="o">========</span>                                     
+                         !=;<span class="o">=====</span>                                       
+                          !!:<span class="o">===</span>                                        
+                           ==:<span class="y">$$$$$$$$$$$$</span>                              
+                          <span class="y">$$</span>!=:<span class="y">$$!!==;$$$::</span>                             
+                       <span class="y">$$$$$=</span>==;<span class="y">!!!$$$$:=;::</span>         <span class="o">@@</span>                 
+                     <span class="y">$$$:;;==</span>=!=<span class="y">$$$=$==;;=;:~</span>       <span class="o">@@@@@=</span>              
+                   <span class="y">;$$$$$$$$$$$$=======;:;;;:</span>       <span class="o">:@@@===</span>             
+          <span class="g">$$;;</span>      <span class="y">$=$$!$!!$$!!!==;====;:=;::</span>       <span class="o">::::===</span>            
+         <span class="g">$$$$;;;</span>    <span class="y">==!!!!=!!==!!===;====;:=:~:</span>        <span class="o">:::====</span>          
+       <span class="g">$$$$$====</span>     <span class="y">===!!!!!===!!========;;;;:</span>        <span class="o">$:::===</span>          
+      <span class="g">$$$$====</span>        <span class="y">==!!!!!!==!!!!======;:;;::</span>      <span class="o">$$$$====</span>          
+     <span class="g">$$$$====</span>          <span class="y">==!!!!!!!=!!!!======;:=;::</span>    <span class="o">$$$====</span>            
+    <span class="g">$$$====</span>             <span class="y">==!!!!!!!=!!!!=;====;:=;:</span>  <span class="o">$$$$====</span>             
+  <span class="g">@$$$====</span>               <span class="y">===!!=!!==!!!==;====:;=::</span> <span class="o">--=====</span>              
+  <span class="g">==$====</span>                  <span class="y">==!!!!!==!!!==;===;:;;::</span>  <span class="o">===</span>                
+  <span class="g">=========</span>                 <span class="y">==!!!!!==!!!==;===;:=;~</span>                     
+     <span class="g">=========</span>               <span class="y">==!!!!!==!!!======;:=;</span>                     
+        <span class="g">========</span>              <span class="y">==!!=!!!=!!=======;;;</span>                     
+          <span class="g">========</span>             <span class="y">==!!=!!==!!=======:</span>                      
+             <span class="g">===</span>                <span class="y">==!!=!!==!!==;===</span>                       
+                                 <span class="y">==!!!!!!=!!==</span>                          
                                                                         
                                                                         
                                                                         
@@ -3074,30 +3042,30 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">=============</span>                                  
-                       !!;<span style="color:#E58051">===========</span>                                   
-                        !!;<span style="color:#E58051">========</span>                                     
-                         !!;<span style="color:#E58051">=====</span>                                       
-                          !!;<span style="color:#E58051">==</span>                                         
-                           !=; <span style="color:#FFD56D">$$$$$$$$$$:</span>                              
-                          <span style="color:#FFD56D">$</span>=!=;<span style="color:#FFD56D">$$!!==$$$;::</span>                             
-                       <span style="color:#FFD56D">$$$$$</span>=!=;<span style="color:#FFD56D">!!$$$$;=;:;~</span>                            
-                     <span style="color:#FFD56D">$$$:;===</span>=!<span style="color:#FFD56D">$$$$!=;;==;~;</span>         <span style="color:#E58051">$$$$$$</span>             
-           <span style="color:#88A077">;</span>        <span style="color:#FFD56D">$$$$$$$$$$!!==!!!=;;==;:;</span>        <span style="color:#E58051">$$$$$==</span>            
-          <span style="color:#88A077">$$;;;</span>    <span style="color:#FFD56D">==!$!$!!$!!!!!==!!!=;;==;::</span>         <span style="color:#E58051">::=====</span>          
-        <span style="color:#88A077">$$$$=;;</span>     <span style="color:#FFD56D">==!!=!!!!!!!!!==!!!=;;=;;;~</span>         <span style="color:#E58051">:::====</span>         
-       <span style="color:#88A077">$$$====</span>       <span style="color:#FFD56D">==!!=!!!!!!!!!==!!=;;==;:;</span>          <span style="color:#E58051">:::====</span>        
-     <span style="color:#88A077">$$$$====</span>         <span style="color:#FFD56D">==!!=!!!!!!!!!==!!=;;==;~:</span>        <span style="color:#E58051">$$$$:===</span>        
-    <span style="color:#88A077">$$$$====</span>           <span style="color:#FFD56D">==!!!!!!!!!!!===!!=;;==;;:</span>      <span style="color:#E58051">$$$=====</span>         
-  <span style="color:#88A077">$$$$====</span>              <span style="color:#FFD56D">=;!!!!!!!!!!!===!!=;;==;;</span>    <span style="color:#E58051">$$$$====</span>           
-  <span style="color:#88A077">=$$====:</span>               <span style="color:#FFD56D">=;!!!!!!!!!!!===!!=;;=;;;</span>  <span style="color:#E58051">$$$=====</span>            
-  <span style="color:#88A077">========:::</span>             <span style="color:#FFD56D">=;!!!!!!!!!!!==!!!=;==;~;</span>  <span style="color:#E58051">$====</span>              
-    <span style="color:#88A077">========:::</span>             <span style="color:#FFD56D">=!!=!!!!!!!!==!!=;;==;;:</span>    <span style="color:#E58051">=</span>               
-       <span style="color:#88A077">========::</span>            <span style="color:#FFD56D">=!!!!!!!!!!!==!!=;;==;;</span>                    
-         <span style="color:#88A077">======:=</span>             <span style="color:#FFD56D">=!!!!!!!!!!!==!!=;;=;</span>                     
-            <span style="color:#88A077">====</span>               <span style="color:#FFD56D">=!!!!!!!!!!!==!!=;=</span>                      
-                                <span style="color:#FFD56D">=!!!!!!!!!!!==!!=</span>                       
-                                  <span style="color:#FFD56D">!!!!!!!!!!!=</span>                          
+                         <span class="o">=============</span>                                  
+                       =!=<span class="o">===========</span>                                   
+                        !!;<span class="o">========</span>                                     
+                         !!:<span class="o">=====</span>                                       
+                          !!:<span class="o">==</span>                                         
+                           !=:<span class="y">$$$$$$$$$$$$</span>                              
+                          <span class="y">$$</span>!=:<span class="y">$$!!==$$$;~;</span>                             
+                       <span class="y">$$$$$</span>;!=;<span class="y">!!!$$$$==:::</span>                            
+                     <span class="y">$$$:;;==</span>=!<span class="y">$$$$$!=;:=;:;</span>         <span class="o">@@@@@=</span>             
+                    <span class="y">$$$$$$$$$$$!!===!==;;=;::</span>        <span class="o">@@@@===</span>            
+          <span class="g">$$;;;</span>    <span class="y">;==$!!$!$$!!!!====!==;==;~:</span>        <span class="o">:::====</span>           
+         <span class="g">$$$=;;</span>     <span class="y">=;!!!=!!!!!!!!====!=;;==:::</span>        <span class="o">:::====</span>          
+       <span class="g">$$$$====</span>      <span class="y">==!!!=!!!!!!!!===!!=;;=;;;</span>          <span class="o">:::===</span>         
+      <span class="g">$$$$====</span>        <span class="y">==!!!=!!!!!!!!===!==;;=;:;</span>       <span class="o">$$$$=:==</span>         
+     <span class="g">$$$====</span>           <span class="y">==!!!=!!!!!!!!===!==;;=;~:</span>     <span class="o">$$$=====</span>          
+   <span class="g">$$$$====</span>             <span class="y">==!!!=!!!!!!!====!==;;=::</span>   <span class="o">$$$$====</span>            
+  <span class="g">@$$=====</span>               <span class="y">==!!!=!!!!!!!====!=;:=;:;</span> <span class="o">--$=====</span>             
+  <span class="g">=======</span>                  <span class="y">=!!!=!!!!!!!====!=;:=;::</span>  <span class="o">-===</span>               
+   <span class="g">=========</span>                <span class="y">=!!!=!!!!!!!===!!=;;=;~:</span>                    
+      <span class="g">========</span>               <span class="y">=!!!=!!!!!!!===!!=;==:</span>                     
+        <span class="g">=========</span>             <span class="y">=!!!=!!!!!!!===!=;;=;</span>                     
+           <span class="g">======</span>              <span class="y">=!!!=!!!!!!!===!=;;</span>                      
+              <span class="g">=</span>                 <span class="y">=!!!=!!!!!!!===!=</span>                       
+                                 <span class="y">==!!=!!!!!!!=</span>                          
                                                                         
                                                                         
                                                                         
@@ -3106,63 +3074,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">!!!!!!!!!!!!!</span>                                  
-                       !!=<span style="color:#E58051">!!!!!!!!!!!</span>                                   
-                        !!;<span style="color:#E58051">!!!!!!!!</span>                                     
-                         !!<span style="color:#E58051">!!!!!!</span>                                       
-                          !!<span style="color:#E58051">!!!</span>                                         
-                          ;!!= <span style="color:#FFD56D">$$$$$$$$$$:</span>                              
-                          <span style="color:#FFD56D">$</span>=!==<span style="color:#FFD56D">$$!!=$$$$:;~</span>                             
-                       <span style="color:#FFD56D">$$$$$</span>=!=;<span style="color:#FFD56D">!!$$$;==;:;</span>                             
-                     <span style="color:#FFD56D">$$$:;===</span>=<span style="color:#FFD56D">$$$$!!=;;==:;;</span>          <span style="color:#E58051">$$$$$!</span>            
-           <span style="color:#88A077">;;</span>      <span style="color:#FFD56D">$$$$$$$$$$!!!=!!!=;;===:;:</span>         <span style="color:#E58051">$$$$$!!</span>           
-          <span style="color:#88A077">$;;;;</span>    <span style="color:#FFD56D">=$!!$!!$!!!!!==!!!=;;==;:;:</span>         <span style="color:#E58051">~~!!!!!</span>          
-        <span style="color:#88A077">$$$!!!;</span>     <span style="color:#FFD56D">=!!!=!!!!!!!!==!!!=;;==;:;</span>           <span style="color:#E58051">~!!!!!</span>         
-       <span style="color:#88A077">$$$!!!!</span>       <span style="color:#FFD56D">==!!=!!!!!!!!==!!!=;;==;:;</span>           <span style="color:#E58051">~!!!!!!</span>       
-     <span style="color:#88A077">$$$!!!!</span>          <span style="color:#FFD56D">==!!=!!!!!!!!==!!!=;;==;:;</span>         <span style="color:#E58051">$$$~!!!!</span>       
-    <span style="color:#88A077">$$$!!!!</span>            <span style="color:#FFD56D">==!!=!!!!!!!!==!!!=;===:;:</span>       <span style="color:#E58051">$$$!!!!!</span>        
-  <span style="color:#88A077">$$$$!!!!</span>              <span style="color:#FFD56D">==!!=!!!!!!!!==!!!=;==;:;</span>     <span style="color:#E58051">$$$$!!!!!</span>         
-  <span style="color:#88A077">!$!!!!:::</span>              <span style="color:#FFD56D">;=!!=!!!!!!!!=!!!!;;===:;</span>   <span style="color:#E58051">$$$!!!!!</span>           
-  <span style="color:#88A077">$!!!!!:::::</span>             <span style="color:#FFD56D">==!!=!!!!!!!!=!!!=;;==;;;</span>  <span style="color:#E58051">$$!!!!</span>             
-     <span style="color:#88A077">!!!!!::::::</span>            <span style="color:#FFD56D">=!!=!!!!!!!!=!!!=;;==;;;</span>    <span style="color:#E58051">!!</span>              
-       <span style="color:#88A077">!!!!!!::::</span>            <span style="color:#FFD56D">;!!=!!!!!!!!=!!!=;===:;</span>                    
-          <span style="color:#88A077">!!!!!::</span>             <span style="color:#FFD56D">=!!=!!!!!!!!=!!!=;==;</span>                     
-            <span style="color:#88A077">!!!!</span>               <span style="color:#FFD56D">=!!=!!!!!!!==!!!=;==</span>                     
-                                <span style="color:#FFD56D">=!!=!!!!!!!==!!!=</span>                       
-                                  <span style="color:#FFD56D">!!=!!!!!!!=</span>                           
-                                      <span style="color:#FFD56D">!!</span>                                
+                         <span class="o">=============</span>                                  
+                       !!;<span class="o">===========</span>                                   
+                        !!;<span class="o">========</span>                                     
+                         !!;<span class="o">=====</span>                                       
+                          !!;<span class="o">==</span>                                         
+                           !=; <span class="y">$$$$$$$$$$:</span>                              
+                          <span class="y">$</span>=!=;<span class="y">$$!!==$$$;::</span>                             
+                       <span class="y">$$$$$</span>=!=;<span class="y">!!$$$$;=;:;~</span>                            
+                     <span class="y">$$$:;===</span>=!<span class="y">$$$$!=;;==;~;</span>         <span class="o">$$$$$$</span>             
+           <span class="g">;</span>        <span class="y">$$$$$$$$$$!!==!!!=;;==;:;</span>        <span class="o">$$$$$==</span>            
+          <span class="g">$$;;;</span>    <span class="y">==!$!$!!$!!!!!==!!!=;;==;::</span>         <span class="o">::=====</span>          
+        <span class="g">$$$$=;;</span>     <span class="y">==!!=!!!!!!!!!==!!!=;;=;;;~</span>         <span class="o">:::====</span>         
+       <span class="g">$$$====</span>       <span class="y">==!!=!!!!!!!!!==!!=;;==;:;</span>          <span class="o">:::====</span>        
+     <span class="g">$$$$====</span>         <span class="y">==!!=!!!!!!!!!==!!=;;==;~:</span>        <span class="o">$$$$:===</span>        
+    <span class="g">$$$$====</span>           <span class="y">==!!!!!!!!!!!===!!=;;==;;:</span>      <span class="o">$$$=====</span>         
+  <span class="g">$$$$====</span>              <span class="y">=;!!!!!!!!!!!===!!=;;==;;</span>    <span class="o">$$$$====</span>           
+  <span class="g">=$$====:</span>               <span class="y">=;!!!!!!!!!!!===!!=;;=;;;</span>  <span class="o">$$$=====</span>            
+  <span class="g">========:::</span>             <span class="y">=;!!!!!!!!!!!==!!!=;==;~;</span>  <span class="o">$====</span>              
+    <span class="g">========:::</span>             <span class="y">=!!=!!!!!!!!==!!=;;==;;:</span>    <span class="o">=</span>               
+       <span class="g">========::</span>            <span class="y">=!!!!!!!!!!!==!!=;;==;;</span>                    
+         <span class="g">======:=</span>             <span class="y">=!!!!!!!!!!!==!!=;;=;</span>                     
+            <span class="g">====</span>               <span class="y">=!!!!!!!!!!!==!!=;=</span>                      
+                                <span class="y">=!!!!!!!!!!!==!!=</span>                       
+                                  <span class="y">!!!!!!!!!!!=</span>                          
                                                                         
-                                                                        
-                                                                        
-`,
-`\
-                                                                        
-                                                                        
-                         <span style="color:#E58051">!!!!!!!!!!!!!</span>                                  
-                       !!;<span style="color:#E58051">!!!!!!!!!!!</span>                                   
-                        !!=<span style="color:#E58051">!!!!!!!!</span>                                     
-                         !!<span style="color:#E58051">!!!!!!</span>                                       
-                          !!<span style="color:#E58051">!!!</span>                                         
-                          =!!; <span style="color:#FFD56D">$$$$$$$$$$:</span>                              
-                           =!=;<span style="color:#FFD56D">$$!!!$$$;:;</span>                              
-                       <span style="color:#FFD56D">$$$$$</span>!!=;<span style="color:#FFD56D">!$$$$=!=;;;</span>                             
-                     <span style="color:#FFD56D">$$$:;===$$$!!!=;;!==:;;</span>           <span style="color:#E58051">$$$$$</span>            
-           <span style="color:#88A077">==</span>      <span style="color:#FFD56D">$$$$$$$$$!!!!!!!!=;=!=;:;:</span>          <span style="color:#E58051">$$$$$!</span>           
-          <span style="color:#88A077">$====</span>    <span style="color:#FFD56D">==$!!!$!!!!!!=!!!!=;=!==:;-</span>          <span style="color:#E58051">~~!!!!!</span>         
-        <span style="color:#88A077">$$$!!!=</span>     <span style="color:#FFD56D">=!!=!!!!!!!!!=!!!!=;=!=;:;</span>           <span style="color:#E58051">~!!!!!!</span>        
-       <span style="color:#88A077">$$!!!!</span>        <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!!=;=!=;;;</span>           <span style="color:#E58051">~~!!!!!</span>       
-     <span style="color:#88A077">$$$!!!!</span>          <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!!=;===:;;</span>          <span style="color:#E58051">$$~~!!!!</span>      
-    <span style="color:#88A077">$$$!!!!</span>            <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!=;;!=;:;:</span>        <span style="color:#E58051">$$$!!!!!!</span>      
-  <span style="color:#88A077">$$$!!!!</span>               <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!=;=!=;:;</span>      <span style="color:#E58051">$$$$!!!!!</span>        
-  <span style="color:#88A077">!!!!!!::::</span>             <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!=;=!=;:;</span>   <span style="color:#E58051">$$$$!!!!!</span>          
-    <span style="color:#88A077">!!!!!:::::</span>            <span style="color:#FFD56D">;=!!!!!!!!!!!!!!!=;=!=;;;</span>  <span style="color:#E58051">$$!!!!!</span>            
-      <span style="color:#88A077">!!!!!:::::</span>            <span style="color:#FFD56D">=!!!!!!!!!!!!!!!=;===;;;</span>   <span style="color:#E58051">!!!!</span>             
-        <span style="color:#88A077">!!!!!!:::</span>            <span style="color:#FFD56D">=!!!!!!!!!!!!!!!=;===:;</span>                    
-           <span style="color:#88A077">!!!!!:</span>             <span style="color:#FFD56D">=!!!!!!!!!!!!!!!=;!=;</span>                     
-             <span style="color:#88A077">!!</span>                <span style="color:#FFD56D">=!!!!!!!!!!!!!!=;;!=</span>                     
-                                <span style="color:#FFD56D">=!!!!!!!!!!=!!!=;</span>                       
-                                  <span style="color:#FFD56D">!!!!!!!!!!=</span>                           
-                                     <span style="color:#FFD56D">!!</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3170,31 +3106,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                        <span style="color:#E58051">!!!!!!!!!!!!!!</span>                                  
-                       !!=<span style="color:#E58051">!!!!!!!!!!!</span>                                   
-                        !!<span style="color:#E58051">!!!!!!!!!</span>                                     
-                        =!!<span style="color:#E58051">!!!!!!</span>                                       
-                          !!<span style="color:#E58051">!!!</span>                                         
-                          =!!=  <span style="color:#FFD56D">$$$$$$$$$:</span>                              
-                           =!!;<span style="color:#FFD56D">$$$!!$$;:=;:</span>                             
-                        <span style="color:#FFD56D">$$$$</span>!!=;<span style="color:#FFD56D">$$$$=$==:=;</span>                             
-                     <span style="color:#FFD56D">$$$;;==$$$!$!!==!!=;:=:</span>            <span style="color:#E58051">$$$$</span>            
-           <span style="color:#88A077">===</span>     <span style="color:#FFD56D">$$$$$$$!!!!!!!!!!==!!=;:;:</span>          <span style="color:#E58051">$$$$$!!</span>          
-         <span style="color:#88A077">$$====</span>    <span style="color:#FFD56D">$!!$!!!!!!!!!!!!!===!!=;;;:</span>           <span style="color:#E58051">!!!!!!</span>         
-        <span style="color:#88A077">$$$!!!=</span>     <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!===!!=:;;</span>             <span style="color:#E58051">!!!!!</span>        
-       <span style="color:#88A077">$$!!!!</span>        <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!===!=;:=;</span>             <span style="color:#E58051">!!!!!!</span>      
-     <span style="color:#88A077">$$$!!!!</span>          <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!===!=;:;:</span>            <span style="color:#E58051">$!!!!!!</span>     
-   <span style="color:#88A077">$$$!!!!</span>             <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!===!=;;;~</span>         <span style="color:#E58051">$$$!!!!!!</span>     
-  <span style="color:#88A077">!$$!!!!::</span>             <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!==!!=;;;~</span>      <span style="color:#E58051">$$$$!!!!!</span>       
-  <span style="color:#88A077">$$!!!::::::</span>             <span style="color:#FFD56D">!!=!!!!!!!!!!!!!==!!=:=;</span>    <span style="color:#E58051">$$$$!!!!!</span>         
-     <span style="color:#88A077">!!!!!:::::</span>            <span style="color:#FFD56D">!!=!!!!!!!!!!!!!==!!;:=;</span>   <span style="color:#E58051">$$!!!!!</span>           
-       <span style="color:#88A077">!!!!!:::::</span>           <span style="color:#FFD56D">!!=!!!!!!!!!!!!!==!=;:;:</span>   <span style="color:#E58051">$!!!!</span>            
-         <span style="color:#88A077">!!!!!:::</span>            <span style="color:#FFD56D">!!=!!!!!!!!!!!!===!=;:;</span>                    
-            <span style="color:#88A077">!!!!</span>              <span style="color:#FFD56D">=!=!!!!!!!!!!!!===!===</span>                    
-                               <span style="color:#FFD56D">!!=!!!!!!!!!!!!==!!=</span>                     
-                                <span style="color:#FFD56D">=!=!!!!!!!!!!!!==</span>                       
-                                 <span style="color:#FFD56D">=!=!!!!!!!!!!</span>                          
-                                     <span style="color:#FFD56D">!!</span>                                 
+                         <span class="o">!!!!!!!!!!!!!</span>                                  
+                       !!=<span class="o">!!!!!!!!!!!</span>                                   
+                        !!;<span class="o">!!!!!!!!</span>                                     
+                         !!<span class="o">!!!!!!</span>                                       
+                          !!<span class="o">!!!</span>                                         
+                          ;!!= <span class="y">$$$$$$$$$$:</span>                              
+                          <span class="y">$</span>=!==<span class="y">$$!!=$$$$:;~</span>                             
+                       <span class="y">$$$$$</span>=!=;<span class="y">!!$$$;==;:;</span>                             
+                     <span class="y">$$$:;===</span>=<span class="y">$$$$!!=;;==:;;</span>          <span class="o">$$$$$!</span>            
+           <span class="g">;;</span>      <span class="y">$$$$$$$$$$!!!=!!!=;;===:;:</span>         <span class="o">$$$$$!!</span>           
+          <span class="g">$;;;;</span>    <span class="y">=$!!$!!$!!!!!==!!!=;;==;:;:</span>         <span class="o">~~!!!!!</span>          
+        <span class="g">$$$!!!;</span>     <span class="y">=!!!=!!!!!!!!==!!!=;;==;:;</span>           <span class="o">~!!!!!</span>         
+       <span class="g">$$$!!!!</span>       <span class="y">==!!=!!!!!!!!==!!!=;;==;:;</span>           <span class="o">~!!!!!!</span>       
+     <span class="g">$$$!!!!</span>          <span class="y">==!!=!!!!!!!!==!!!=;;==;:;</span>         <span class="o">$$$~!!!!</span>       
+    <span class="g">$$$!!!!</span>            <span class="y">==!!=!!!!!!!!==!!!=;===:;:</span>       <span class="o">$$$!!!!!</span>        
+  <span class="g">$$$$!!!!</span>              <span class="y">==!!=!!!!!!!!==!!!=;==;:;</span>     <span class="o">$$$$!!!!!</span>         
+  <span class="g">!$!!!!:::</span>              <span class="y">;=!!=!!!!!!!!=!!!!;;===:;</span>   <span class="o">$$$!!!!!</span>           
+  <span class="g">$!!!!!:::::</span>             <span class="y">==!!=!!!!!!!!=!!!=;;==;;;</span>  <span class="o">$$!!!!</span>             
+     <span class="g">!!!!!::::::</span>            <span class="y">=!!=!!!!!!!!=!!!=;;==;;;</span>    <span class="o">!!</span>              
+       <span class="g">!!!!!!::::</span>            <span class="y">;!!=!!!!!!!!=!!!=;===:;</span>                    
+          <span class="g">!!!!!::</span>             <span class="y">=!!=!!!!!!!!=!!!=;==;</span>                     
+            <span class="g">!!!!</span>               <span class="y">=!!=!!!!!!!==!!!=;==</span>                     
+                                <span class="y">=!!=!!!!!!!==!!!=</span>                       
+                                  <span class="y">!!=!!!!!!!=</span>                           
+                                      <span class="y">!!</span>                                
                                                                         
                                                                         
                                                                         
@@ -3202,31 +3138,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                        <span style="color:#E58051">!!!!!!!!!!!!!!</span>                                  
-                       !!=<span style="color:#E58051">!!!!!!!!!!!</span>                                   
-                        !!<span style="color:#E58051">!!!!!!!!!</span>                                     
-                         !!<span style="color:#E58051">!!!!!!</span>                                       
-                          !!<span style="color:#E58051">!!!</span>                                         
-                          =!!;  <span style="color:#FFD56D">$$$$$$$$;:</span>                              
-                           =!!=<span style="color:#FFD56D">$$$!$$$=:=;:</span>                             
-                        <span style="color:#FFD56D">$$$$</span>=!!:<span style="color:#FFD56D">$$$=!!=;==;</span>                             
-                     <span style="color:#FFD56D">$$$;;=$$$!$!!===!!=;;;:</span>             <span style="color:#E58051">$$$</span>            
-           <span style="color:#88A077">====</span>    <span style="color:#FFD56D">$$$$$$!!!!!!!!!!!=!!!=;==:</span>           <span style="color:#E58051">$$$$$!</span>          
-          <span style="color:#88A077">$$===</span>    <span style="color:#FFD56D">=!!=!!!!!!!!!!!!!==!!==:=;:</span>           <span style="color:#E58051">$$!!!!</span>         
-        <span style="color:#88A077">$$!!!!</span>      <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!==!!=;:=;</span>             <span style="color:#E58051">!!!!!!</span>       
-       <span style="color:#88A077">$!!!!!</span>        <span style="color:#FFD56D">;!!!!!!!!!!!!!!!!==!!==;=;</span>             <span style="color:#E58051">!!!!!!</span>      
-     <span style="color:#88A077">$$$!!!</span>           <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!==!!=;=;:</span>             <span style="color:#E58051">$!!!!!!</span>    
-    <span style="color:#88A077">$$!!!!</span>             <span style="color:#FFD56D">=!!!!!!!!!!!!!!!!==!!=;==:</span>          <span style="color:#E58051">$$$!!!!!!</span>    
-   <span style="color:#88A077">!!!!!!::</span>              <span style="color:#FFD56D">!!!!!!!!!!!!!!!!=!!!;:=;:</span>       <span style="color:#E58051">$$$$!!!!!</span>      
-   <span style="color:#88A077">!!!!!::::::</span>            <span style="color:#FFD56D">!!!!!!!!!!!!!!!!=!!=;:=;</span>     <span style="color:#E58051">$$$$!!!!!</span>        
-      <span style="color:#88A077">!!!!::::::</span>           <span style="color:#FFD56D">!!=!!!!!!!!!!!!==!!=;:=;</span>   <span style="color:#E58051">$$$!!!!!</span>          
-        <span style="color:#88A077">!!!!!::::</span>           <span style="color:#FFD56D">!!!!!!!!!!!!!!!==!!=;;=~</span>   <span style="color:#E58051">$!!!!!</span>           
-          <span style="color:#88A077">!!!!!::</span>            <span style="color:#FFD56D">!!!!!!!!!!!!!!!==!!=;;=</span>     <span style="color:#E58051">!!</span>             
-             <span style="color:#88A077">!!!</span>              <span style="color:#FFD56D">!!=!!!!!!!!!!!!==!!=;=</span>                    
-                               <span style="color:#FFD56D">!!=!!!!!!!!!!!!==!!;</span>                     
-                                <span style="color:#FFD56D">!!=!!!!!!!!!!!!=!</span>                       
-                                 <span style="color:#FFD56D">!!=!!!!!!!!!!</span>                          
-                                    <span style="color:#FFD56D">=!!</span>                                 
+                         <span class="o">!!!!!!!!!!!!!</span>                                  
+                       !!;<span class="o">!!!!!!!!!!!</span>                                   
+                        !!=<span class="o">!!!!!!!!</span>                                     
+                         !!<span class="o">!!!!!!</span>                                       
+                          !!<span class="o">!!!</span>                                         
+                          =!!; <span class="y">$$$$$$$$$$:</span>                              
+                           =!=;<span class="y">$$!!!$$$;:;</span>                              
+                       <span class="y">$$$$$</span>!!=;<span class="y">!$$$$=!=;;;</span>                             
+                     <span class="y">$$$:;===$$$!!!=;;!==:;;</span>           <span class="o">$$$$$</span>            
+           <span class="g">==</span>      <span class="y">$$$$$$$$$!!!!!!!!=;=!=;:;:</span>          <span class="o">$$$$$!</span>           
+          <span class="g">$====</span>    <span class="y">==$!!!$!!!!!!=!!!!=;=!==:;-</span>          <span class="o">~~!!!!!</span>         
+        <span class="g">$$$!!!=</span>     <span class="y">=!!=!!!!!!!!!=!!!!=;=!=;:;</span>           <span class="o">~!!!!!!</span>        
+       <span class="g">$$!!!!</span>        <span class="y">=!!!!!!!!!!!!!!!!!=;=!=;;;</span>           <span class="o">~~!!!!!</span>       
+     <span class="g">$$$!!!!</span>          <span class="y">=!!!!!!!!!!!!!!!!!=;===:;;</span>          <span class="o">$$~~!!!!</span>      
+    <span class="g">$$$!!!!</span>            <span class="y">=!!!!!!!!!!!!!!!!=;;!=;:;:</span>        <span class="o">$$$!!!!!!</span>      
+  <span class="g">$$$!!!!</span>               <span class="y">=!!=!!!!!!!!!!!!!=;=!=;:;</span>      <span class="o">$$$$!!!!!</span>        
+  <span class="g">!!!!!!::::</span>             <span class="y">=!!!!!!!!!!!!!!!!=;=!=;:;</span>   <span class="o">$$$$!!!!!</span>          
+    <span class="g">!!!!!:::::</span>            <span class="y">;=!!!!!!!!!!!!!!!=;=!=;;;</span>  <span class="o">$$!!!!!</span>            
+      <span class="g">!!!!!:::::</span>            <span class="y">=!!!!!!!!!!!!!!!=;===;;;</span>   <span class="o">!!!!</span>             
+        <span class="g">!!!!!!:::</span>            <span class="y">=!!!!!!!!!!!!!!!=;===:;</span>                    
+           <span class="g">!!!!!:</span>             <span class="y">=!!!!!!!!!!!!!!!=;!=;</span>                     
+             <span class="g">!!</span>                <span class="y">=!!!!!!!!!!!!!!=;;!=</span>                     
+                                <span class="y">=!!!!!!!!!!=!!!=;</span>                       
+                                  <span class="y">!!!!!!!!!!=</span>                           
+                                     <span class="y">!!</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3234,31 +3170,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                        <span style="color:#E58051">**************</span>                                  
-                       *!<span style="color:#E58051">************</span>                                   
-                        *!<span style="color:#E58051">*********</span>                                     
-                         !!<span style="color:#E58051">******</span>                                       
-                          *!<span style="color:#E58051">***</span>                                         
-                           !!=   <span style="color:#FFD56D">$$$$$$$;:</span>                              
-                           =*!=<span style="color:#FFD56D">$$$!$$=;==::</span>                             
-                        <span style="color:#FFD56D">$$$$</span>!!!<span style="color:#FFD56D">$$$$!!!;;=;~</span>                             
-                     <span style="color:#FFD56D">$$$;;$$$!$*!!==!!!;;==;</span>              <span style="color:#E58051">$$</span>            
-           <span style="color:#88A077">=====</span>   <span style="color:#FFD56D">$$$$$*$!*!!**!!!==!!==;=;;</span>           <span style="color:#E58051">$$$$$*</span>          
-         <span style="color:#88A077">$$**===</span>   <span style="color:#FFD56D">=$$!**!!**!!***!!==!!=;==;:</span>           <span style="color:#E58051">$$****</span>         
-        <span style="color:#88A077">$$****</span>      <span style="color:#FFD56D">=!=!**!!*!!!**!!==!!!=;==;:</span>            <span style="color:#E58051">******</span>       
-       <span style="color:#88A077">$$****</span>         <span style="color:#FFD56D">!=!**!!**!!**!!==!!!;;==~</span>             <span style="color:#E58051">******</span>      
-     <span style="color:#88A077">$$****</span>            <span style="color:#FFD56D">!=!**!!!!!!**!!==!!!=;==:</span>              <span style="color:#E58051">******</span>    
-   <span style="color:#88A077">$$$****;</span>             <span style="color:#FFD56D">!=!**!!*!!!**!!==!!!;;==;</span>           <span style="color:#E58051">$$$******</span>   
-   <span style="color:#88A077">*****;;;;</span>             <span style="color:#FFD56D">!!!**!!**!!**!!==!!=;;=;:</span>        <span style="color:#E58051">$$$*******</span>    
-     <span style="color:#88A077">****;;;;;;</span>           <span style="color:#FFD56D">!!!**!!*!!!**!!==!!=;;=;</span>      <span style="color:#E58051">$$$******</span>       
-       <span style="color:#88A077">****;;;;;;</span>          <span style="color:#FFD56D">!!!**!!*!!!**!!==!!=;;;:</span>    <span style="color:#E58051">$$$******</span>        
-         <span style="color:#88A077">****;;;;</span>           <span style="color:#FFD56D">!=!**!!*!!***!!=!!!;;==;</span>   <span style="color:#E58051">$******</span>          
-           <span style="color:#88A077">*****;</span>            <span style="color:#FFD56D">!=!**!!*!!***!!=!!!;;==</span>     <span style="color:#E58051">***</span>            
-             <span style="color:#88A077">**</span>               <span style="color:#FFD56D">!!!**!!*!!!**!==!!!;;=</span>                    
-                               <span style="color:#FFD56D">!=!**!!*!!**!!==!!!;</span>                     
-                                <span style="color:#FFD56D">!!!**!!*!!***!==!</span>                       
-                                 <span style="color:#FFD56D">!!!**!!*!!**!</span>                          
-                                    <span style="color:#FFD56D">!**</span>                                 
+                        <span class="o">!!!!!!!!!!!!!!</span>                                  
+                       !!=<span class="o">!!!!!!!!!!!</span>                                   
+                        !!<span class="o">!!!!!!!!!</span>                                     
+                        =!!<span class="o">!!!!!!</span>                                       
+                          !!<span class="o">!!!</span>                                         
+                          =!!=  <span class="y">$$$$$$$$$:</span>                              
+                           =!!;<span class="y">$$$!!$$;:=;:</span>                             
+                        <span class="y">$$$$</span>!!=;<span class="y">$$$$=$==:=;</span>                             
+                     <span class="y">$$$;;==$$$!$!!==!!=;:=:</span>            <span class="o">$$$$</span>            
+           <span class="g">===</span>     <span class="y">$$$$$$$!!!!!!!!!!==!!=;:;:</span>          <span class="o">$$$$$!!</span>          
+         <span class="g">$$====</span>    <span class="y">$!!$!!!!!!!!!!!!!===!!=;;;:</span>           <span class="o">!!!!!!</span>         
+        <span class="g">$$$!!!=</span>     <span class="y">=!!!!!!!!!!!!!!!!===!!=:;;</span>             <span class="o">!!!!!</span>        
+       <span class="g">$$!!!!</span>        <span class="y">=!!=!!!!!!!!!!!!!===!=;:=;</span>             <span class="o">!!!!!!</span>      
+     <span class="g">$$$!!!!</span>          <span class="y">=!!=!!!!!!!!!!!!!===!=;:;:</span>            <span class="o">$!!!!!!</span>     
+   <span class="g">$$$!!!!</span>             <span class="y">=!!=!!!!!!!!!!!!!===!=;;;~</span>         <span class="o">$$$!!!!!!</span>     
+  <span class="g">!$$!!!!::</span>             <span class="y">=!!=!!!!!!!!!!!!!==!!=;;;~</span>      <span class="o">$$$$!!!!!</span>       
+  <span class="g">$$!!!::::::</span>             <span class="y">!!=!!!!!!!!!!!!!==!!=:=;</span>    <span class="o">$$$$!!!!!</span>         
+     <span class="g">!!!!!:::::</span>            <span class="y">!!=!!!!!!!!!!!!!==!!;:=;</span>   <span class="o">$$!!!!!</span>           
+       <span class="g">!!!!!:::::</span>           <span class="y">!!=!!!!!!!!!!!!!==!=;:;:</span>   <span class="o">$!!!!</span>            
+         <span class="g">!!!!!:::</span>            <span class="y">!!=!!!!!!!!!!!!===!=;:;</span>                    
+            <span class="g">!!!!</span>              <span class="y">=!=!!!!!!!!!!!!===!===</span>                    
+                               <span class="y">!!=!!!!!!!!!!!!==!!=</span>                     
+                                <span class="y">=!=!!!!!!!!!!!!==</span>                       
+                                 <span class="y">=!=!!!!!!!!!!</span>                          
+                                     <span class="y">!!</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3266,31 +3202,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                        <span style="color:#E58051">**************</span>                                  
-                       **!<span style="color:#E58051">***********</span>                                   
-                        **=<span style="color:#E58051">********</span>                                     
-                         **<span style="color:#E58051">******</span>                                       
-                          !*<span style="color:#E58051">***</span>                                         
-                           **=   <span style="color:#FFD56D">$$$$$$$::</span>                              
-                           =*!=<span style="color:#FFD56D">$$$$$$=;==~~</span>                             
-                        <span style="color:#FFD56D">$$$$</span>!*!<span style="color:#FFD56D">$$=!$!==;==;</span>                             
-                     <span style="color:#FFD56D">$$$;;$$$***!!=!!!=;===;</span>               <span style="color:#E58051">$</span>            
-           <span style="color:#88A077">=====</span>   <span style="color:#FFD56D">=$$$$!!**!****!!=!!!=;===;</span>            <span style="color:#E58051">$$$$$</span>          
-         <span style="color:#88A077">##**===</span>    <span style="color:#FFD56D">!=***!***!****!=!!!!!;==:;</span>           <span style="color:#E58051">$$$****</span>        
-        <span style="color:#88A077">##****</span>      <span style="color:#FFD56D">=!=***!!**!****!=!!!!=;==~~</span>            <span style="color:#E58051">******</span>       
-       <span style="color:#88A077">#*****</span>        <span style="color:#FFD56D">=!=***!***!****!=!!!!=;==:</span>             <span style="color:#E58051">******</span>      
-     <span style="color:#88A077">##****</span>           <span style="color:#FFD56D">=!=***!***!****!=!!!!====;</span>              <span style="color:#E58051">******</span>    
-    <span style="color:#88A077">******;;</span>           <span style="color:#FFD56D">=!=***!***!****!=!!!=;;=;;</span>            <span style="color:#E58051">##******</span>   
-    <span style="color:#88A077">****;;;;;</span>            <span style="color:#FFD56D">!=***!***!****!=!!!=;==;;</span>         <span style="color:#E58051">###*******</span>   
-      <span style="color:#88A077">****;;;;;</span>           <span style="color:#FFD56D">!=!**!***!***!!=!!!=;==:-</span>      <span style="color:#E58051">###*******</span>     
-        <span style="color:#88A077">****;;;;;</span>          <span style="color:#FFD56D">!=!**!***!***!!=!!!=;==;</span>    <span style="color:#E58051">###*******</span>       
-          <span style="color:#88A077">****;;;;</span>          <span style="color:#FFD56D">!=***!**!!***!!!!!!=;==;</span>   <span style="color:#E58051">#*******</span>         
-            <span style="color:#88A077">****;</span>            <span style="color:#FFD56D">!=***!**!!***!=!!!!=;==</span>    <span style="color:#E58051">*****</span>           
-                              <span style="color:#FFD56D">!=**!!**!****!=!!!====</span>                    
-                               <span style="color:#FFD56D">!=**!!**!!***!=!!!=;</span>                     
-                                <span style="color:#FFD56D">!=***!**!****!=!!</span>                       
-                                 <span style="color:#FFD56D">!=**!!**!****</span>                          
-                                    <span style="color:#FFD56D">***!*</span>                               
+                        <span class="o">!!!!!!!!!!!!!!</span>                                  
+                       !!=<span class="o">!!!!!!!!!!!</span>                                   
+                        !!<span class="o">!!!!!!!!!</span>                                     
+                         !!<span class="o">!!!!!!</span>                                       
+                          !!<span class="o">!!!</span>                                         
+                          =!!;  <span class="y">$$$$$$$$;:</span>                              
+                           =!!=<span class="y">$$$!$$$=:=;:</span>                             
+                        <span class="y">$$$$</span>=!!:<span class="y">$$$=!!=;==;</span>                             
+                     <span class="y">$$$;;=$$$!$!!===!!=;;;:</span>             <span class="o">$$$</span>            
+           <span class="g">====</span>    <span class="y">$$$$$$!!!!!!!!!!!=!!!=;==:</span>           <span class="o">$$$$$!</span>          
+          <span class="g">$$===</span>    <span class="y">=!!=!!!!!!!!!!!!!==!!==:=;:</span>           <span class="o">$$!!!!</span>         
+        <span class="g">$$!!!!</span>      <span class="y">=!!!!!!!!!!!!!!!!==!!=;:=;</span>             <span class="o">!!!!!!</span>       
+       <span class="g">$!!!!!</span>        <span class="y">;!!!!!!!!!!!!!!!!==!!==;=;</span>             <span class="o">!!!!!!</span>      
+     <span class="g">$$$!!!</span>           <span class="y">=!!!!!!!!!!!!!!!!==!!=;=;:</span>             <span class="o">$!!!!!!</span>    
+    <span class="g">$$!!!!</span>             <span class="y">=!!!!!!!!!!!!!!!!==!!=;==:</span>          <span class="o">$$$!!!!!!</span>    
+   <span class="g">!!!!!!::</span>              <span class="y">!!!!!!!!!!!!!!!!=!!!;:=;:</span>       <span class="o">$$$$!!!!!</span>      
+   <span class="g">!!!!!::::::</span>            <span class="y">!!!!!!!!!!!!!!!!=!!=;:=;</span>     <span class="o">$$$$!!!!!</span>        
+      <span class="g">!!!!::::::</span>           <span class="y">!!=!!!!!!!!!!!!==!!=;:=;</span>   <span class="o">$$$!!!!!</span>          
+        <span class="g">!!!!!::::</span>           <span class="y">!!!!!!!!!!!!!!!==!!=;;=~</span>   <span class="o">$!!!!!</span>           
+          <span class="g">!!!!!::</span>            <span class="y">!!!!!!!!!!!!!!!==!!=;;=</span>     <span class="o">!!</span>             
+             <span class="g">!!!</span>              <span class="y">!!=!!!!!!!!!!!!==!!=;=</span>                    
+                               <span class="y">!!=!!!!!!!!!!!!==!!;</span>                     
+                                <span class="y">!!=!!!!!!!!!!!!=!</span>                       
+                                 <span class="y">!!=!!!!!!!!!!</span>                          
+                                    <span class="y">=!!</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3298,31 +3234,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">*************</span>                                  
-                       **!<span style="color:#E58051">***********</span>                                   
-                        **<span style="color:#E58051">*********</span>                                     
-                         **<span style="color:#E58051">******</span>                                       
-                          **<span style="color:#E58051">***</span>                                         
-                           **!   <span style="color:#FFD56D">$$$$$$$:;</span>                              
-                           =*!!<span style="color:#FFD56D">$$$$$=;=!=;~</span>                             
-                         <span style="color:#FFD56D">$$$</span>=*<span style="color:#FFD56D">$$!!**!=;!!;;</span>                             
-             <span style="color:#88A077">==</span>      <span style="color:#FFD56D">$$$;$$$*$**!!!**!=;!=;;</span>                            
-           <span style="color:#88A077">#=====</span>   <span style="color:#FFD56D">$$$*$********!!!**!=;==:;</span>            <span style="color:#E58051">$$$$$</span>          
-          <span style="color:#88A077">#**===</span>   <span style="color:#FFD56D">=!!***!********!!!*!==;!=~;</span>           <span style="color:#E58051">$$$$**;</span>        
-        <span style="color:#88A077">##****</span>       <span style="color:#FFD56D">!!**!!********!!**!=;;!=;</span>             <span style="color:#E58051">******</span>       
-       <span style="color:#88A077">#*****</span>         <span style="color:#FFD56D">!!**!!********!!**!=;=!=;</span>             <span style="color:#E58051">******</span>      
-     <span style="color:#88A077">##****</span>            <span style="color:#FFD56D">!!**!!*******!!!**!=;!=;;</span>              <span style="color:#E58051">******</span>    
-    <span style="color:#88A077">******;;;</span>           <span style="color:#FFD56D">!!**!!*******!!!**!=;!=:;</span>             <span style="color:#E58051">#******=</span>  
-     <span style="color:#88A077">****;;;;;</span>           <span style="color:#FFD56D">!!**!!*******!!!**!=;!=~;</span>          <span style="color:#E58051">###*******</span>  
-       <span style="color:#88A077">***;;;;;;</span>          <span style="color:#FFD56D">!!**!!*******!!!**!=;!=:~</span>       <span style="color:#E58051">###*******</span>    
-         <span style="color:#88A077">****;;;;;</span>        <span style="color:#FFD56D">;!!**!!*******!!!*!===!=;</span>     <span style="color:#E58051">###*******</span>      
-           <span style="color:#88A077">***;;;;</span>          <span style="color:#FFD56D">!!**!!*******!!!*!=====;</span>    <span style="color:#E58051">#******</span>         
-             <span style="color:#88A077">***</span>             <span style="color:#FFD56D">!!**!********!!!*!=;!=;</span>    <span style="color:#E58051">*****</span>           
-                             <span style="color:#FFD56D">=!!**!********!!**!=;!=</span>      <span style="color:#E58051">*</span>             
-                               <span style="color:#FFD56D">!!**!********!!**!==</span>                     
-                                <span style="color:#FFD56D">!!**!*******!!!**</span>                       
-                                 <span style="color:#FFD56D">!!**!*******!</span>                          
-                                   <span style="color:#FFD56D">!**!**</span>                               
+                        <span class="o">**************</span>                                  
+                       *!<span class="o">************</span>                                   
+                        *!<span class="o">*********</span>                                     
+                         !!<span class="o">******</span>                                       
+                          *!<span class="o">***</span>                                         
+                           !!=   <span class="y">$$$$$$$;:</span>                              
+                           =*!=<span class="y">$$$!$$=;==::</span>                             
+                        <span class="y">$$$$</span>!!!<span class="y">$$$$!!!;;=;~</span>                             
+                     <span class="y">$$$;;$$$!$*!!==!!!;;==;</span>              <span class="o">$$</span>            
+           <span class="g">=====</span>   <span class="y">$$$$$*$!*!!**!!!==!!==;=;;</span>           <span class="o">$$$$$*</span>          
+         <span class="g">$$**===</span>   <span class="y">=$$!**!!**!!***!!==!!=;==;:</span>           <span class="o">$$****</span>         
+        <span class="g">$$****</span>      <span class="y">=!=!**!!*!!!**!!==!!!=;==;:</span>            <span class="o">******</span>       
+       <span class="g">$$****</span>         <span class="y">!=!**!!**!!**!!==!!!;;==~</span>             <span class="o">******</span>      
+     <span class="g">$$****</span>            <span class="y">!=!**!!!!!!**!!==!!!=;==:</span>              <span class="o">******</span>    
+   <span class="g">$$$****;</span>             <span class="y">!=!**!!*!!!**!!==!!!;;==;</span>           <span class="o">$$$******</span>   
+   <span class="g">*****;;;;</span>             <span class="y">!!!**!!**!!**!!==!!=;;=;:</span>        <span class="o">$$$*******</span>    
+     <span class="g">****;;;;;;</span>           <span class="y">!!!**!!*!!!**!!==!!=;;=;</span>      <span class="o">$$$******</span>       
+       <span class="g">****;;;;;;</span>          <span class="y">!!!**!!*!!!**!!==!!=;;;:</span>    <span class="o">$$$******</span>        
+         <span class="g">****;;;;</span>           <span class="y">!=!**!!*!!***!!=!!!;;==;</span>   <span class="o">$******</span>          
+           <span class="g">*****;</span>            <span class="y">!=!**!!*!!***!!=!!!;;==</span>     <span class="o">***</span>            
+             <span class="g">**</span>               <span class="y">!!!**!!*!!!**!==!!!;;=</span>                    
+                               <span class="y">!=!**!!*!!**!!==!!!;</span>                     
+                                <span class="y">!!!**!!*!!***!==!</span>                       
+                                 <span class="y">!!!**!!*!!**!</span>                          
+                                    <span class="y">!**</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3330,31 +3266,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         =<span style="color:#E58051">************</span>                                  
-                       !*!<span style="color:#E58051">***********</span>                                   
-                        **<span style="color:#E58051">*********</span>                                     
-                         **<span style="color:#E58051">******</span>                                       
-                          **<span style="color:#E58051">***</span>                                         
-                           **=    <span style="color:#FFD56D">$$$$$;;:</span>                              
-                            **!<span style="color:#FFD56D">$$$$$=;!==;~</span>                             
-                         <span style="color:#FFD56D">$$$</span>=<span style="color:#FFD56D">$$$!!$*!=;!=;;</span>                             
-             <span style="color:#88A077">===</span>     <span style="color:#FFD56D">$$$$$$*$**!!!**!===!=:;</span>                            
-           <span style="color:#88A077">#=====</span>  <span style="color:#FFD56D">=!*$!!*******!!!**!=;!!=~;</span>             <span style="color:#E58051">####</span>          
-          <span style="color:#88A077">#***==</span>    <span style="color:#FFD56D">!!**!********!!!**!=;!==;:</span>           <span style="color:#E58051">####**;</span>        
-        <span style="color:#88A077">##****</span>      <span style="color:#FFD56D">;!***!********!!!**!=;!==;</span>             <span style="color:#E58051">******</span>       
-       <span style="color:#88A077">##****</span>         <span style="color:#FFD56D">!!**!********!!!**!=;!=;;</span>             <span style="color:#E58051">******</span>      
-     <span style="color:#88A077">*#****;</span>           <span style="color:#FFD56D">!!**!********!!***!=;!=:;</span>              <span style="color:#E58051">******</span>    
-     <span style="color:#88A077">*****;;;;</span>         <span style="color:#FFD56D">;!!**!********!!***=;=!=:;</span>              <span style="color:#E58051">******</span>   
-      <span style="color:#88A077">****;;;;;</span>         <span style="color:#FFD56D">;!***!*******!!!**!=;=!=;:</span>           <span style="color:#E58051">###******</span>  
-        <span style="color:#88A077">****;;;;;</span>        <span style="color:#FFD56D">=!***!*******!!!**!=;!==;</span>         <span style="color:#E58051">###*******</span>   
-          <span style="color:#88A077">****;;;;;</span>       <span style="color:#FFD56D">=!***!*******!!!**!=;!=;;</span>      <span style="color:#E58051">###*#*****</span>     
-            <span style="color:#88A077">***;;;</span>         <span style="color:#FFD56D">;!***!*******!!!**!=;!=;;</span>    <span style="color:#E58051">##*******</span>       
-              <span style="color:#88A077">**</span>            <span style="color:#FFD56D">=!***!*******!!!**!=;!=:</span>    <span style="color:#E58051">#*****</span>          
-                             <span style="color:#FFD56D">;!***!*******!!***!=!!=</span>      <span style="color:#E58051">**</span>            
-                              <span style="color:#FFD56D">=!**!!*******!!**!=;!</span>                     
-                               <span style="color:#FFD56D">;!***!*******!!**!</span>                       
-                                <span style="color:#FFD56D">==**!!*******!</span>                          
-                                   <span style="color:#FFD56D">**!!**</span>                               
+                        <span class="o">**************</span>                                  
+                       **!<span class="o">***********</span>                                   
+                        **=<span class="o">********</span>                                     
+                         **<span class="o">******</span>                                       
+                          !*<span class="o">***</span>                                         
+                           **=   <span class="y">$$$$$$$::</span>                              
+                           =*!=<span class="y">$$$$$$=;==~~</span>                             
+                        <span class="y">$$$$</span>!*!<span class="y">$$=!$!==;==;</span>                             
+                     <span class="y">$$$;;$$$***!!=!!!=;===;</span>               <span class="o">$</span>            
+           <span class="g">=====</span>   <span class="y">=$$$$!!**!****!!=!!!=;===;</span>            <span class="o">$$$$$</span>          
+         <span class="g">##**===</span>    <span class="y">!=***!***!****!=!!!!!;==:;</span>           <span class="o">$$$****</span>        
+        <span class="g">##****</span>      <span class="y">=!=***!!**!****!=!!!!=;==~~</span>            <span class="o">******</span>       
+       <span class="g">#*****</span>        <span class="y">=!=***!***!****!=!!!!=;==:</span>             <span class="o">******</span>      
+     <span class="g">##****</span>           <span class="y">=!=***!***!****!=!!!!====;</span>              <span class="o">******</span>    
+    <span class="g">******;;</span>           <span class="y">=!=***!***!****!=!!!=;;=;;</span>            <span class="o">##******</span>   
+    <span class="g">****;;;;;</span>            <span class="y">!=***!***!****!=!!!=;==;;</span>         <span class="o">###*******</span>   
+      <span class="g">****;;;;;</span>           <span class="y">!=!**!***!***!!=!!!=;==:-</span>      <span class="o">###*******</span>     
+        <span class="g">****;;;;;</span>          <span class="y">!=!**!***!***!!=!!!=;==;</span>    <span class="o">###*******</span>       
+          <span class="g">****;;;;</span>          <span class="y">!=***!**!!***!!!!!!=;==;</span>   <span class="o">#*******</span>         
+            <span class="g">****;</span>            <span class="y">!=***!**!!***!=!!!!=;==</span>    <span class="o">*****</span>           
+                              <span class="y">!=**!!**!****!=!!!====</span>                    
+                               <span class="y">!=**!!**!!***!=!!!=;</span>                     
+                                <span class="y">!=***!**!****!=!!</span>                       
+                                 <span class="y">!=**!!**!****</span>                          
+                                    <span class="y">***!*</span>                               
                                                                         
                                                                         
                                                                         
@@ -3362,31 +3298,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">*************</span>                                  
-                        *!<span style="color:#E58051">***********</span>                                   
-                        !*!<span style="color:#E58051">********</span>                                     
-                         **<span style="color:#E58051">******</span>                                       
-                          **<span style="color:#E58051">***</span>                                         
-                           **=    <span style="color:#FFD56D">#####;;;</span>                              
-                            **=<span style="color:#FFD56D">####!==!!;=</span>                              
-                         <span style="color:#FFD56D">######!!**!==!!!:=</span>                             
-             <span style="color:#88A077">===</span>     <span style="color:#FFD56D">######****!!***!==!!=:;</span>                            
-           <span style="color:#88A077">#======</span> <span style="color:#FFD56D">=#**#********!!***!==!!=;;</span>             <span style="color:#E58051">####</span>          
-          <span style="color:#88A077">##***=</span>    <span style="color:#FFD56D">!***!********!!***!==!!;;:</span>            <span style="color:#E58051">####*;</span>        
-         <span style="color:#88A077">#****</span>       <span style="color:#FFD56D">!***!********!!***==!!!;=</span>             <span style="color:#E58051">******</span>       
-       <span style="color:#88A077">##****</span>         <span style="color:#FFD56D">!***!********!****!=!!!:=</span>             <span style="color:#E58051">******</span>      
-      <span style="color:#88A077">##***;;</span>          <span style="color:#FFD56D">!**!!*******!!***!==!!=:=</span>             <span style="color:#E58051">******;</span>    
-      <span style="color:#88A077">****;;;;;</span>         <span style="color:#FFD56D">!***!*******!!***!==!!=;;</span>              <span style="color:#E58051">******=</span>  
-        <span style="color:#88A077">***;;;;;;</span>        <span style="color:#FFD56D">!***!*******!!***!==!!;;;</span>            <span style="color:#E58051">##*******</span> 
-         <span style="color:#88A077">****;;;;;</span>        <span style="color:#FFD56D">=**!********!!***!==!!;=</span>          <span style="color:#E58051">###********</span> 
-           <span style="color:#88A077">***;;;;;</span>       <span style="color:#FFD56D">==**!********!!***!=!!!:=</span>       <span style="color:#E58051">###*******</span>    
-             <span style="color:#88A077">***;;</span>         <span style="color:#FFD56D">==**!********!!***==!!=:;</span>    <span style="color:#E58051">##********</span>      
-                            <span style="color:#FFD56D">!=**!********!!***==!!=;</span>    <span style="color:#E58051">#******</span>         
-                             <span style="color:#FFD56D">==**!********!!**!==!!;</span>     <span style="color:#E58051">****</span>           
-                              <span style="color:#FFD56D">!=**!********!***!==!</span>                     
-                               <span style="color:#FFD56D">=!**!*******!!***!</span>                       
-                                <span style="color:#FFD56D">!=**!*******!!</span>                          
-                                  <span style="color:#FFD56D">!**!***</span>                               
+                         <span class="o">*************</span>                                  
+                       **!<span class="o">***********</span>                                   
+                        **<span class="o">*********</span>                                     
+                         **<span class="o">******</span>                                       
+                          **<span class="o">***</span>                                         
+                           **!   <span class="y">$$$$$$$:;</span>                              
+                           =*!!<span class="y">$$$$$=;=!=;~</span>                             
+                         <span class="y">$$$</span>=*<span class="y">$$!!**!=;!!;;</span>                             
+             <span class="g">==</span>      <span class="y">$$$;$$$*$**!!!**!=;!=;;</span>                            
+           <span class="g">#=====</span>   <span class="y">$$$*$********!!!**!=;==:;</span>            <span class="o">$$$$$</span>          
+          <span class="g">#**===</span>   <span class="y">=!!***!********!!!*!==;!=~;</span>           <span class="o">$$$$**;</span>        
+        <span class="g">##****</span>       <span class="y">!!**!!********!!**!=;;!=;</span>             <span class="o">******</span>       
+       <span class="g">#*****</span>         <span class="y">!!**!!********!!**!=;=!=;</span>             <span class="o">******</span>      
+     <span class="g">##****</span>            <span class="y">!!**!!*******!!!**!=;!=;;</span>              <span class="o">******</span>    
+    <span class="g">******;;;</span>           <span class="y">!!**!!*******!!!**!=;!=:;</span>             <span class="o">#******=</span>  
+     <span class="g">****;;;;;</span>           <span class="y">!!**!!*******!!!**!=;!=~;</span>          <span class="o">###*******</span>  
+       <span class="g">***;;;;;;</span>          <span class="y">!!**!!*******!!!**!=;!=:~</span>       <span class="o">###*******</span>    
+         <span class="g">****;;;;;</span>        <span class="y">;!!**!!*******!!!*!===!=;</span>     <span class="o">###*******</span>      
+           <span class="g">***;;;;</span>          <span class="y">!!**!!*******!!!*!=====;</span>    <span class="o">#******</span>         
+             <span class="g">***</span>             <span class="y">!!**!********!!!*!=;!=;</span>    <span class="o">*****</span>           
+                             <span class="y">=!!**!********!!**!=;!=</span>      <span class="o">*</span>             
+                               <span class="y">!!**!********!!**!==</span>                     
+                                <span class="y">!!**!*******!!!**</span>                       
+                                 <span class="y">!!**!*******!</span>                          
+                                   <span class="y">!**!**</span>                               
                                                                         
                                                                         
                                                                         
@@ -3394,31 +3330,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         <span style="color:#E58051">************</span>                                   
-                        **<span style="color:#E58051">***********</span>                                   
-                         **<span style="color:#E58051">********</span>                                     
-                         **!<span style="color:#E58051">*****</span>                                       
-                          **<span style="color:#E58051">***</span>                                         
-                           **!     <span style="color:#FFD56D">####;=:</span>                              
-                            **=<span style="color:#FFD56D">###!!=!!!:=</span>                              
-                         <span style="color:#FFD56D">##!##!!#**!==!!=:=</span>                             
-             <span style="color:#88A077">!!!!</span>    <span style="color:#FFD56D">#####*#***!****!==!!=;=</span>                            
-            <span style="color:#88A077">#!!!!!</span>  <span style="color:#FFD56D">=**!********!****!=!!!;=;</span>              <span style="color:#E58051">###</span>          
-          <span style="color:#88A077">##****</span>    <span style="color:#FFD56D">!**!********!!****!=!!!:=~</span>            <span style="color:#E58051">####*;</span>        
-         <span style="color:#88A077">##****</span>      <span style="color:#FFD56D">!**!*********!***!!=!!!:=</span>            <span style="color:#E58051">#******</span>       
-        <span style="color:#88A077">#****</span>         <span style="color:#FFD56D">!**!********!!***!==!!=:=</span>             <span style="color:#E58051">******</span>      
-      <span style="color:#88A077">*#****;;</span>         <span style="color:#FFD56D">!**!********!!***!==!!;=;</span>             <span style="color:#E58051">******;</span>    
-       <span style="color:#88A077">***;;;;;;</span>        <span style="color:#FFD56D">=**!********!****!=!!!;=;</span>              <span style="color:#E58051">******</span>   
-         <span style="color:#88A077">***;;;;;;</span>       <span style="color:#FFD56D">=**!********!****!=!!!:=~</span>             <span style="color:#E58051">#******!</span> 
-           <span style="color:#88A077">**;;;;;;</span>      <span style="color:#FFD56D">==**!********!****!=!!!:=</span>           <span style="color:#E58051">###*******</span> 
-            <span style="color:#88A077">***;;;;</span>       <span style="color:#FFD56D">==**!********!****!=!!=;=</span>        <span style="color:#E58051">##********</span>   
-              <span style="color:#88A077">***;</span>         <span style="color:#FFD56D">=!**!*******!!***!==!!;;;</span>    <span style="color:#E58051">###*******</span>      
-                            <span style="color:#FFD56D">=!**!*******!!***!==!!;=</span>    <span style="color:#E58051">#*******</span>        
-                             <span style="color:#FFD56D">!!**!*******!****!=!!!:</span>    <span style="color:#E58051">******</span>          
-                              <span style="color:#FFD56D">!***********!****!=!!</span>                     
-                               <span style="color:#FFD56D">!!**********!****=</span>                       
-                                <span style="color:#FFD56D">!**!********!*</span>                          
-                                  <span style="color:#FFD56D">**!***</span>                                
+                         =<span class="o">************</span>                                  
+                       !*!<span class="o">***********</span>                                   
+                        **<span class="o">*********</span>                                     
+                         **<span class="o">******</span>                                       
+                          **<span class="o">***</span>                                         
+                           **=    <span class="y">$$$$$;;:</span>                              
+                            **!<span class="y">$$$$$=;!==;~</span>                             
+                         <span class="y">$$$</span>=<span class="y">$$$!!$*!=;!=;;</span>                             
+             <span class="g">===</span>     <span class="y">$$$$$$*$**!!!**!===!=:;</span>                            
+           <span class="g">#=====</span>  <span class="y">=!*$!!*******!!!**!=;!!=~;</span>             <span class="o">####</span>          
+          <span class="g">#***==</span>    <span class="y">!!**!********!!!**!=;!==;:</span>           <span class="o">####**;</span>        
+        <span class="g">##****</span>      <span class="y">;!***!********!!!**!=;!==;</span>             <span class="o">******</span>       
+       <span class="g">##****</span>         <span class="y">!!**!********!!!**!=;!=;;</span>             <span class="o">******</span>      
+     <span class="g">*#****;</span>           <span class="y">!!**!********!!***!=;!=:;</span>              <span class="o">******</span>    
+     <span class="g">*****;;;;</span>         <span class="y">;!!**!********!!***=;=!=:;</span>              <span class="o">******</span>   
+      <span class="g">****;;;;;</span>         <span class="y">;!***!*******!!!**!=;=!=;:</span>           <span class="o">###******</span>  
+        <span class="g">****;;;;;</span>        <span class="y">=!***!*******!!!**!=;!==;</span>         <span class="o">###*******</span>   
+          <span class="g">****;;;;;</span>       <span class="y">=!***!*******!!!**!=;!=;;</span>      <span class="o">###*#*****</span>     
+            <span class="g">***;;;</span>         <span class="y">;!***!*******!!!**!=;!=;;</span>    <span class="o">##*******</span>       
+              <span class="g">**</span>            <span class="y">=!***!*******!!!**!=;!=:</span>    <span class="o">#*****</span>          
+                             <span class="y">;!***!*******!!***!=!!=</span>      <span class="o">**</span>            
+                              <span class="y">=!**!!*******!!**!=;!</span>                     
+                               <span class="y">;!***!*******!!**!</span>                       
+                                <span class="y">==**!!*******!</span>                          
+                                   <span class="y">**!!**</span>                               
                                                                         
                                                                         
                                                                         
@@ -3426,31 +3362,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         *<span style="color:#E58051">***********</span>                                   
-                        **<span style="color:#E58051">***********</span>                                   
-                         **<span style="color:#E58051">********</span>                                     
-                         ;**<span style="color:#E58051">*****</span>                                       
-                          !*<span style="color:#E58051">***</span>                                         
-                           **!;    <span style="color:#FFD56D">###;:=:</span>                              
-                            **!<span style="color:#FFD56D">###!==*!=:=~</span>                             
-                          <span style="color:#FFD56D">###******!=!*!;;=</span>                             
-             <span style="color:#88A077">!!!!!</span>   <span style="color:#FFD56D">###************!=**!;==</span>                            
-            <span style="color:#88A077">**!!!!!</span> <span style="color:#FFD56D">!#!*************!!=*!!:=:</span>               <span style="color:#E58051">##</span>          
-           <span style="color:#88A077">*****..</span>  <span style="color:#FFD56D">!**!*************!==*!!:=:</span>            <span style="color:#E58051">####*=</span>        
-         <span style="color:#88A077">******.</span>     <span style="color:#FFD56D">!**!*************!==*!=;=</span>            <span style="color:#E58051">#*****=</span>       
-        <span style="color:#88A077">******.</span>       <span style="color:#FFD56D">!**!*************!=!*!;==</span>            <span style="color:#E58051">*******</span>      
-       <span style="color:#88A077">*****.==</span>        <span style="color:#FFD56D">;**!*************!=!!!:=;</span>             <span style="color:#E58051">******=</span>    
-        <span style="color:#88A077">***======</span>       <span style="color:#FFD56D">=**!************!!=*!!:=:</span>             <span style="color:#E58051">******=</span>   
-          <span style="color:#88A077">***=====</span>       <span style="color:#FFD56D">=***************!!=*!=;=</span>               <span style="color:#E58051">******!</span> 
-            <span style="color:#88A077">**======</span>      <span style="color:#FFD56D">!***************!==*!;;=</span>            <span style="color:#E58051">*********</span> 
-             <span style="color:#88A077">***====</span>       <span style="color:#FFD56D">**!*************!=!!!;==</span>        <span style="color:#E58051">***********</span>  
-               <span style="color:#88A077">**</span>          <span style="color:#FFD56D">!**!*************!=*!!:=~</span>     <span style="color:#E58051">**********</span>     
-                            <span style="color:#FFD56D">!**!************!!=*!!:=</span>    <span style="color:#E58051">*********</span>       
-                             <span style="color:#FFD56D">!**!************!!=*!==</span>    <span style="color:#E58051">*******</span>         
-                              <span style="color:#FFD56D">!**!************!!=*!</span>       <span style="color:#E58051">**</span>            
-                               <span style="color:#FFD56D">!**!************!=</span>                       
-                                <span style="color:#FFD56D">!**!**********</span>                          
-                                  <span style="color:#FFD56D">**!***</span>                                
+                         <span class="o">*************</span>                                  
+                        *!<span class="o">***********</span>                                   
+                        !*!<span class="o">********</span>                                     
+                         **<span class="o">******</span>                                       
+                          **<span class="o">***</span>                                         
+                           **=    <span class="y">#####;;;</span>                              
+                            **=<span class="y">####!==!!;=</span>                              
+                         <span class="y">######!!**!==!!!:=</span>                             
+             <span class="g">===</span>     <span class="y">######****!!***!==!!=:;</span>                            
+           <span class="g">#======</span> <span class="y">=#**#********!!***!==!!=;;</span>             <span class="o">####</span>          
+          <span class="g">##***=</span>    <span class="y">!***!********!!***!==!!;;:</span>            <span class="o">####*;</span>        
+         <span class="g">#****</span>       <span class="y">!***!********!!***==!!!;=</span>             <span class="o">******</span>       
+       <span class="g">##****</span>         <span class="y">!***!********!****!=!!!:=</span>             <span class="o">******</span>      
+      <span class="g">##***;;</span>          <span class="y">!**!!*******!!***!==!!=:=</span>             <span class="o">******;</span>    
+      <span class="g">****;;;;;</span>         <span class="y">!***!*******!!***!==!!=;;</span>              <span class="o">******=</span>  
+        <span class="g">***;;;;;;</span>        <span class="y">!***!*******!!***!==!!;;;</span>            <span class="o">##*******</span> 
+         <span class="g">****;;;;;</span>        <span class="y">=**!********!!***!==!!;=</span>          <span class="o">###********</span> 
+           <span class="g">***;;;;;</span>       <span class="y">==**!********!!***!=!!!:=</span>       <span class="o">###*******</span>    
+             <span class="g">***;;</span>         <span class="y">==**!********!!***==!!=:;</span>    <span class="o">##********</span>      
+                            <span class="y">!=**!********!!***==!!=;</span>    <span class="o">#******</span>         
+                             <span class="y">==**!********!!**!==!!;</span>     <span class="o">****</span>           
+                              <span class="y">!=**!********!***!==!</span>                     
+                               <span class="y">=!**!*******!!***!</span>                       
+                                <span class="y">!=**!*******!!</span>                          
+                                  <span class="y">!**!***</span>                               
                                                                         
                                                                         
                                                                         
@@ -3458,31 +3394,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         *<span style="color:#E58051">***********</span>                                   
-                        **<span style="color:#E58051">***********</span>                                   
-                         **<span style="color:#E58051">********</span>                                     
-                          **<span style="color:#E58051">*****</span>                                       
-                           **<span style="color:#E58051">**</span>                                         
-                            **=     <span style="color:#FFD56D">##;;=:</span>                              
-                            !*!~<span style="color:#FFD56D">#*!=**!;;=:</span>                             
-                          <span style="color:#FFD56D">##*******!=*!!;==</span>                             
-              <span style="color:#88A077">!!!!!</span>  <span style="color:#FFD56D">##*#**********!!!*!!:=;</span>                            
-            <span style="color:#88A077">***!!!!</span> <span style="color:#FFD56D">!*!*************!=**!=;=:</span>                <span style="color:#E58051">#</span>          
-           <span style="color:#88A077">*****..</span>  <span style="color:#FFD56D">!**!*************!=**!=;=:</span>            <span style="color:#E58051">####=</span>         
-          <span style="color:#88A077">*****..</span>    <span style="color:#FFD56D">!**!*************!=**!;==:</span>           <span style="color:#E58051">##****=</span>       
-        <span style="color:#88A077">******..</span>      <span style="color:#FFD56D">!**!*************!=*!!;=;</span>            <span style="color:#E58051">******=</span>      
-        <span style="color:#88A077">**=**===</span>       <span style="color:#FFD56D">!***************!!!*!=:=:</span>            <span style="color:#E58051">******=</span>     
-          <span style="color:#88A077">***=====</span>      <span style="color:#FFD56D">!*!*************!=**!;;=:</span>             <span style="color:#E58051">******=</span>   
-           <span style="color:#88A077">***=====</span>      <span style="color:#FFD56D">!*!*************!=**!;==-</span>             <span style="color:#E58051">******=!</span> 
-             <span style="color:#88A077">**======</span>     <span style="color:#FFD56D">**!*************!=*!!;==</span>             <span style="color:#E58051">********</span> 
-              <span style="color:#88A077">***===</span>      <span style="color:#FFD56D">=**!*************!=*!!:=:</span>         <span style="color:#E58051">**********.</span> 
-                <span style="color:#88A077">*</span>          <span style="color:#FFD56D">!**!************!!!*!=;=:</span>      <span style="color:#E58051">*********.</span>    
-                            <span style="color:#FFD56D">=**!************!=**!;==</span>    <span style="color:#E58051">********..</span>      
-                             <span style="color:#FFD56D">!**!************!=**!;=</span>    <span style="color:#E58051">******..</span>        
-                              <span style="color:#FFD56D">=***************!=*!=</span>      <span style="color:#E58051">***.</span>           
-                               <span style="color:#FFD56D">!*!*************!!</span>                       
-                                <span style="color:#FFD56D">!*!***********</span>                          
-                                 <span style="color:#FFD56D">**!***</span>                                 
+                         <span class="o">************</span>                                   
+                        **<span class="o">***********</span>                                   
+                         **<span class="o">********</span>                                     
+                         **!<span class="o">*****</span>                                       
+                          **<span class="o">***</span>                                         
+                           **!     <span class="y">####;=:</span>                              
+                            **=<span class="y">###!!=!!!:=</span>                              
+                         <span class="y">##!##!!#**!==!!=:=</span>                             
+             <span class="g">!!!!</span>    <span class="y">#####*#***!****!==!!=;=</span>                            
+            <span class="g">#!!!!!</span>  <span class="y">=**!********!****!=!!!;=;</span>              <span class="o">###</span>          
+          <span class="g">##****</span>    <span class="y">!**!********!!****!=!!!:=~</span>            <span class="o">####*;</span>        
+         <span class="g">##****</span>      <span class="y">!**!*********!***!!=!!!:=</span>            <span class="o">#******</span>       
+        <span class="g">#****</span>         <span class="y">!**!********!!***!==!!=:=</span>             <span class="o">******</span>      
+      <span class="g">*#****;;</span>         <span class="y">!**!********!!***!==!!;=;</span>             <span class="o">******;</span>    
+       <span class="g">***;;;;;;</span>        <span class="y">=**!********!****!=!!!;=;</span>              <span class="o">******</span>   
+         <span class="g">***;;;;;;</span>       <span class="y">=**!********!****!=!!!:=~</span>             <span class="o">#******!</span> 
+           <span class="g">**;;;;;;</span>      <span class="y">==**!********!****!=!!!:=</span>           <span class="o">###*******</span> 
+            <span class="g">***;;;;</span>       <span class="y">==**!********!****!=!!=;=</span>        <span class="o">##********</span>   
+              <span class="g">***;</span>         <span class="y">=!**!*******!!***!==!!;;;</span>    <span class="o">###*******</span>      
+                            <span class="y">=!**!*******!!***!==!!;=</span>    <span class="o">#*******</span>        
+                             <span class="y">!!**!*******!****!=!!!:</span>    <span class="o">******</span>          
+                              <span class="y">!***********!****!=!!</span>                     
+                               <span class="y">!!**********!****=</span>                       
+                                <span class="y">!**!********!*</span>                          
+                                  <span class="y">**!***</span>                                
                                                                         
                                                                         
                                                                         
@@ -3490,31 +3426,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                         *<span style="color:#E58051">###########</span>                                   
-                         *<span style="color:#E58051">###########</span>                                   
-                         **<span style="color:#E58051">########</span>                                     
-                          **<span style="color:#E58051">#####</span>                                       
-                           #*<span style="color:#E58051">##</span>                                         
-                            #*!     <span style="color:#FFD56D">##==!:</span>                              
-                            ;*!<span style="color:#FFD56D">##*!!**!;==;</span>                             
-                          <span style="color:#FFD56D">##**##**!!***!;!=:</span>                            
-              <span style="color:#88A077">#!!!!!</span> <span style="color:#FFD56D">#!##**#***###*!!**!=;!;</span>                            
-             <span style="color:#88A077">###!!!!</span><span style="color:#FFD56D">**!*##**#***##*!!!***;=!:</span>                           
-            <span style="color:#88A077">#####..</span>  <span style="color:#FFD56D">****##******##*!!!**!;==;</span>            <span style="color:#E58051">####=</span>         
-           <span style="color:#88A077">#####.</span>     <span style="color:#FFD56D">*!*##**##**###*!!!**!;!=</span>            <span style="color:#E58051">#####==</span>       
-         <span style="color:#88A077">#####..</span>      <span style="color:#FFD56D">=*!*##**#***##**!!***=;!;</span>           <span style="color:#E58051">#######=</span>      
-         <span style="color:#88A077">####====</span>      <span style="color:#FFD56D">!*!*##**#***##**!!***==!-</span>            <span style="color:#E58051">######=</span>     
-           <span style="color:#88A077">##======</span>     <span style="color:#FFD56D">!*!*##**#***##*!!!**!;==;</span>            <span style="color:#E58051">######==</span>   
-            <span style="color:#88A077">###=====</span>     <span style="color:#FFD56D">**!*##**#**###*!!!**!;!=</span>              <span style="color:#E58051">######=</span>  
-              <span style="color:#88A077">##=====</span>     <span style="color:#FFD56D">**!*##*#***##**!!***=;!;</span>              <span style="color:#E58051">######!</span> 
-               <span style="color:#88A077">###==</span>       <span style="color:#FFD56D">***###*#***##**!!***==!;</span>             <span style="color:#E58051">######.</span> 
-                           <span style="color:#FFD56D">=*!*##**#***##**!!**!;==;</span>         <span style="color:#E58051">#########</span>  
-                            <span style="color:#FFD56D">=*!*##**#***##*!!!**!;!;</span>       <span style="color:#E58051">#######.</span>     
-                             <span style="color:#FFD56D">!*!*##**#***##*!!***=;!</span>    <span style="color:#E58051">#######.</span>        
-                              <span style="color:#FFD56D">**!*##*##**###*!!***;</span>     <span style="color:#E58051">#####.</span>          
-                               <span style="color:#FFD56D">**!*##*#***##**!!*</span>         <span style="color:#E58051">.</span>             
-                                <span style="color:#FFD56D">**!##**#***##*</span>                          
-                                  <span style="color:#FFD56D">!*##*</span>                                 
+                         *<span class="o">***********</span>                                   
+                        **<span class="o">***********</span>                                   
+                         **<span class="o">********</span>                                     
+                         ;**<span class="o">*****</span>                                       
+                          !*<span class="o">***</span>                                         
+                           **!;    <span class="y">###;:=:</span>                              
+                            **!<span class="y">###!==*!=:=~</span>                             
+                          <span class="y">###******!=!*!;;=</span>                             
+             <span class="g">!!!!!</span>   <span class="y">###************!=**!;==</span>                            
+            <span class="g">**!!!!!</span> <span class="y">!#!*************!!=*!!:=:</span>               <span class="o">##</span>          
+           <span class="g">*****..</span>  <span class="y">!**!*************!==*!!:=:</span>            <span class="o">####*=</span>        
+         <span class="g">******.</span>     <span class="y">!**!*************!==*!=;=</span>            <span class="o">#*****=</span>       
+        <span class="g">******.</span>       <span class="y">!**!*************!=!*!;==</span>            <span class="o">*******</span>      
+       <span class="g">*****.==</span>        <span class="y">;**!*************!=!!!:=;</span>             <span class="o">******=</span>    
+        <span class="g">***======</span>       <span class="y">=**!************!!=*!!:=:</span>             <span class="o">******=</span>   
+          <span class="g">***=====</span>       <span class="y">=***************!!=*!=;=</span>               <span class="o">******!</span> 
+            <span class="g">**======</span>      <span class="y">!***************!==*!;;=</span>            <span class="o">*********</span> 
+             <span class="g">***====</span>       <span class="y">**!*************!=!!!;==</span>        <span class="o">***********</span>  
+               <span class="g">**</span>          <span class="y">!**!*************!=*!!:=~</span>     <span class="o">**********</span>     
+                            <span class="y">!**!************!!=*!!:=</span>    <span class="o">*********</span>       
+                             <span class="y">!**!************!!=*!==</span>    <span class="o">*******</span>         
+                              <span class="y">!**!************!!=*!</span>       <span class="o">**</span>            
+                               <span class="y">!**!************!=</span>                       
+                                <span class="y">!**!**********</span>                          
+                                  <span class="y">**!***</span>                                
                                                                         
                                                                         
                                                                         
@@ -3522,31 +3458,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          <span style="color:#E58051">###########</span>                                   
-                         #<span style="color:#E58051">###########</span>                                   
-                          #<span style="color:#E58051">########</span>                                     
-                          !#<span style="color:#E58051">#####</span>                                       
-                           *#<span style="color:#E58051">##</span>                                         
-                            ##!     <span style="color:#FFD56D">#=;!!;</span>                              
-                             #*<span style="color:#FFD56D">#**!***!;!=;</span>                             
-                          <span style="color:#FFD56D">##**###*!!***=;!;:</span>                            
-               <span style="color:#88A077">!!!!!!</span><span style="color:#FFD56D">#*##*##**####*!!***;=!:</span>                            
-              <span style="color:#88A077">###!!!</span><span style="color:#FFD56D">!**###*#***###**!!**!;!!;</span>                           
-            <span style="color:#88A077">#####..</span>  <span style="color:#FFD56D">***##**##**###*!!***!;!=;</span>             <span style="color:#E58051">**==</span>         
-           <span style="color:#88A077">#####..</span>    <span style="color:#FFD56D">*!*##**#***###*!!***==!;:</span>          <span style="color:#E58051">***##==</span>        
-          <span style="color:#88A077">#=###..</span>      <span style="color:#FFD56D">*!*##**#**####*!!***;=!~</span>           <span style="color:#E58051">######==</span>      
-          <span style="color:#88A077">###======</span>    <span style="color:#FFD56D">!*!###*##**###*!!!**!;!=;</span>           <span style="color:#E58051">######==</span>     
-            <span style="color:#88A077">##======</span>    <span style="color:#FFD56D">!*!##**#***###**!***!;!=;</span>           <span style="color:#E58051">#######=</span>    
-             <span style="color:#88A077">###=====</span>    <span style="color:#FFD56D">***##**#***###*!!***==!:</span>             <span style="color:#E58051">######==</span>  
-               <span style="color:#88A077">##===..</span>    <span style="color:#FFD56D">*!*##**#***###*!!***;!!:</span>             <span style="color:#E58051">######=!</span> 
-                <span style="color:#88A077">##=.</span>       <span style="color:#FFD56D">*!*##*##**###*!!***!;!=;</span>             <span style="color:#E58051">######.</span> 
-                           <span style="color:#FFD56D">=*!###*##**###**!***!;!=~</span>          <span style="color:#E58051">#########</span> 
-                            <span style="color:#FFD56D">=*!##**#***###*!!***==!:</span>       <span style="color:#E58051">#######..</span>    
-                             <span style="color:#FFD56D">!**##**#***###*!****;!!</span>    <span style="color:#E58051">########.</span>       
-                              <span style="color:#FFD56D">***##**##*###**!***!=</span>     <span style="color:#E58051">#####.</span>          
-                               <span style="color:#FFD56D">*!*##**#**###**!**</span>        <span style="color:#E58051">#..</span>            
-                                <span style="color:#FFD56D">*!*##*#***###*</span>                          
-                                  <span style="color:#FFD56D">!##**#</span>                                
+                         *<span class="o">***********</span>                                   
+                        **<span class="o">***********</span>                                   
+                         **<span class="o">********</span>                                     
+                          **<span class="o">*****</span>                                       
+                           **<span class="o">**</span>                                         
+                            **=     <span class="y">##;;=:</span>                              
+                            !*!~<span class="y">#*!=**!;;=:</span>                             
+                          <span class="y">##*******!=*!!;==</span>                             
+              <span class="g">!!!!!</span>  <span class="y">##*#**********!!!*!!:=;</span>                            
+            <span class="g">***!!!!</span> <span class="y">!*!*************!=**!=;=:</span>                <span class="o">#</span>          
+           <span class="g">*****..</span>  <span class="y">!**!*************!=**!=;=:</span>            <span class="o">####=</span>         
+          <span class="g">*****..</span>    <span class="y">!**!*************!=**!;==:</span>           <span class="o">##****=</span>       
+        <span class="g">******..</span>      <span class="y">!**!*************!=*!!;=;</span>            <span class="o">******=</span>      
+        <span class="g">**=**===</span>       <span class="y">!***************!!!*!=:=:</span>            <span class="o">******=</span>     
+          <span class="g">***=====</span>      <span class="y">!*!*************!=**!;;=:</span>             <span class="o">******=</span>   
+           <span class="g">***=====</span>      <span class="y">!*!*************!=**!;==-</span>             <span class="o">******=!</span> 
+             <span class="g">**======</span>     <span class="y">**!*************!=*!!;==</span>             <span class="o">********</span> 
+              <span class="g">***===</span>      <span class="y">=**!*************!=*!!:=:</span>         <span class="o">**********.</span> 
+                <span class="g">*</span>          <span class="y">!**!************!!!*!=;=:</span>      <span class="o">*********.</span>    
+                            <span class="y">=**!************!=**!;==</span>    <span class="o">********..</span>      
+                             <span class="y">!**!************!=**!;=</span>    <span class="o">******..</span>        
+                              <span class="y">=***************!=*!=</span>      <span class="o">***.</span>           
+                               <span class="y">!*!*************!!</span>                       
+                                <span class="y">!*!***********</span>                          
+                                 <span class="y">**!***</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3554,31 +3490,31 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          #<span style="color:#E58051">##########</span>                                   
-                         *#<span style="color:#E58051">##########</span>                                   
-                          #<span style="color:#E58051">########</span>                                     
-                           #<span style="color:#E58051">#####</span>                                       
-                           =#<span style="color:#E58051">##</span>                                         
-                            *#!     <span style="color:#FFD56D">#=;!!;</span>                              
-                             #<span style="color:#FFD56D">##*!!***==!=;</span>                             
-                  <span style="color:#88A077">!!</span>     <span style="color:#FFD56D">###*####*!!**!;=!;;</span>                            
-               <span style="color:#88A077">#!!!!</span><span style="color:#FFD56D">#**##*###*###**!***!;!!~</span>                            
-              <span style="color:#88A077">###!!!</span><span style="color:#FFD56D">!**##**##*####**!***=;!!;</span>                           
-             <span style="color:#88A077">#####..</span> <span style="color:#FFD56D">*!*##**##*####*!!***==!;;</span>             <span style="color:#E58051">**==</span>         
-            <span style="color:#88A077">#####..</span>   <span style="color:#FFD56D">*!*##*###*####*!!**!;!!::</span>          <span style="color:#E58051">***##==</span>        
-           <span style="color:#88A077">####..=</span>     <span style="color:#FFD56D">*!###*###*###*!!***!;!!;</span>          <span style="color:#E58051">######==</span>       
-            <span style="color:#88A077">##======</span>   <span style="color:#FFD56D">=**###*##*####**!***==!=;</span>          <span style="color:#E58051">#######=</span>      
-             <span style="color:#88A077">##======</span>   <span style="color:#FFD56D">!**##**##*####*!!**!;=!;:</span>           <span style="color:#E58051">######==</span>    
-               <span style="color:#88A077">##=====</span>   <span style="color:#FFD56D">***##*###*####*!***!;!!~</span>            <span style="color:#E58051">######==</span>   
-                <span style="color:#88A077">##==.=.</span>   <span style="color:#FFD56D">*!###*###*###**!***!;!=;</span>            <span style="color:#E58051">######==!</span> 
-                 <span style="color:#88A077">##.</span>       <span style="color:#FFD56D">*!###*##*####*!!***==!;;</span>             <span style="color:#E58051">######!</span> 
-                           <span style="color:#FFD56D">!**##**##*####*!***!;!!:</span>           <span style="color:#E58051">########.</span> 
-                            <span style="color:#FFD56D">***##**##*###**!***!;!!;</span>       <span style="color:#E58051">########.</span>    
-                             <span style="color:#FFD56D">*!###*###*###**!***==!=</span>     <span style="color:#E58051">#######..</span>      
-                              <span style="color:#FFD56D">*!###*#######*!!***;!</span>    <span style="color:#E58051">#######.</span>         
-                              <span style="color:#FFD56D">=**##**##*####*!***</span>       <span style="color:#E58051">###.</span>            
-                               <span style="color:#FFD56D">!**##*###*####!</span>                          
-                                  <span style="color:#FFD56D">*##*##</span>                                
+                         *<span class="o">###########</span>                                   
+                         *<span class="o">###########</span>                                   
+                         **<span class="o">########</span>                                     
+                          **<span class="o">#####</span>                                       
+                           #*<span class="o">##</span>                                         
+                            #*!     <span class="y">##==!:</span>                              
+                            ;*!<span class="y">##*!!**!;==;</span>                             
+                          <span class="y">##**##**!!***!;!=:</span>                            
+              <span class="g">#!!!!!</span> <span class="y">#!##**#***###*!!**!=;!;</span>                            
+             <span class="g">###!!!!</span><span class="y">**!*##**#***##*!!!***;=!:</span>                           
+            <span class="g">#####..</span>  <span class="y">****##******##*!!!**!;==;</span>            <span class="o">####=</span>         
+           <span class="g">#####.</span>     <span class="y">*!*##**##**###*!!!**!;!=</span>            <span class="o">#####==</span>       
+         <span class="g">#####..</span>      <span class="y">=*!*##**#***##**!!***=;!;</span>           <span class="o">#######=</span>      
+         <span class="g">####====</span>      <span class="y">!*!*##**#***##**!!***==!-</span>            <span class="o">######=</span>     
+           <span class="g">##======</span>     <span class="y">!*!*##**#***##*!!!**!;==;</span>            <span class="o">######==</span>   
+            <span class="g">###=====</span>     <span class="y">**!*##**#**###*!!!**!;!=</span>              <span class="o">######=</span>  
+              <span class="g">##=====</span>     <span class="y">**!*##*#***##**!!***=;!;</span>              <span class="o">######!</span> 
+               <span class="g">###==</span>       <span class="y">***###*#***##**!!***==!;</span>             <span class="o">######.</span> 
+                           <span class="y">=*!*##**#***##**!!**!;==;</span>         <span class="o">#########</span>  
+                            <span class="y">=*!*##**#***##*!!!**!;!;</span>       <span class="o">#######.</span>     
+                             <span class="y">!*!*##**#***##*!!***=;!</span>    <span class="o">#######.</span>        
+                              <span class="y">**!*##*##**###*!!***;</span>     <span class="o">#####.</span>          
+                               <span class="y">**!*##*#***##**!!*</span>         <span class="o">.</span>             
+                                <span class="y">**!##**#***##*</span>                          
+                                  <span class="y">!*##*</span>                                 
                                                                         
                                                                         
                                                                         
@@ -3586,31 +3522,95 @@ export const FRAMES = [
 `\
                                                                         
                                                                         
-                          #<span style="color:#E58051">##########</span>                                   
-                          #<span style="color:#E58051">##########</span>                                   
-                          !#<span style="color:#E58051">#######</span>                                     
-                           #<span style="color:#E58051">#####</span>                                       
-                            #<span style="color:#E58051">##</span>                                         
-                            !#!:   <span style="color:#FFD56D">##==!!;:</span>                             
-                             *<span style="color:#FFD56D">##*!*#**=!!=;</span>                             
-                  <span style="color:#88A077">***</span>    <span style="color:#FFD56D">*######**!*#*!;!!:;</span>                            
-                <span style="color:#88A077">#****</span><span style="color:#FFD56D">*##**#######*!*##*==!!::</span>                           
-               <span style="color:#88A077">###**</span><span style="color:#FFD56D">!**##*#######**!*#**==!=;</span>                           
-              <span style="color:#88A077">####...</span><span style="color:#FFD56D">**###*#######**!*#*!;!!;;</span>              <span style="color:#E58051">*!</span>          
-             <span style="color:#88A077">####..</span>   <span style="color:#FFD56D">*!###*#######*!!##*=;!!::</span>          <span style="color:#E58051">**##!!</span>         
-            <span style="color:#88A077">####.!!!</span>   <span style="color:#FFD56D">*!##**#######*!*#**==!=;</span>         <span style="color:#E58051">*#####!!!</span>       
-             <span style="color:#88A077">##!!!!!!</span>  <span style="color:#FFD56D">!**##*#######**!*#**;!!;;</span>         <span style="color:#E58051">#######!!</span>      
-              <span style="color:#88A077">##!!!!!!</span>  <span style="color:#FFD56D">*!*##*#######**!##*=;!!::</span>          <span style="color:#E58051">######!!</span>     
-                <span style="color:#88A077">##!!!!!</span>  <span style="color:#FFD56D">*=###*#######*!*##*==!=;</span>           <span style="color:#E58051">######!!!</span>   
-                 <span style="color:#88A077">##!!!.</span>   <span style="color:#FFD56D">*!##**#######*!*#**;!!;;</span>           <span style="color:#E58051">######!!!</span>  
-                  <span style="color:#88A077">#.</span>       <span style="color:#FFD56D">**##*#######**!*#*!;!!~;</span>            <span style="color:#E58051">######**</span> 
-                           <span style="color:#FFD56D">*!###*#######*!!##*==!=;</span>           <span style="color:#E58051">#######..</span> 
-                            <span style="color:#FFD56D">*=###*#######*!*#*!=!!;;</span>        <span style="color:#E58051">##########</span>  
-                             <span style="color:#FFD56D">*!##*#######**!*#*!;!!:</span>     <span style="color:#E58051">########.</span>      
-                             <span style="color:#FFD56D">!**##*#######**!##*==!</span>    <span style="color:#E58051">#######..</span>        
-                              <span style="color:#FFD56D">**###*#######*!*#*!</span>      <span style="color:#E58051">#####.</span>           
-                               <span style="color:#FFD56D">*!##**#######*</span>            <span style="color:#E58051">.</span>              
-                                 <span style="color:#FFD56D">!##*##</span>                                 
+                          <span class="o">###########</span>                                   
+                         #<span class="o">###########</span>                                   
+                          #<span class="o">########</span>                                     
+                          !#<span class="o">#####</span>                                       
+                           *#<span class="o">##</span>                                         
+                            ##!     <span class="y">#=;!!;</span>                              
+                             #*<span class="y">#**!***!;!=;</span>                             
+                          <span class="y">##**###*!!***=;!;:</span>                            
+               <span class="g">!!!!!!</span><span class="y">#*##*##**####*!!***;=!:</span>                            
+              <span class="g">###!!!</span><span class="y">!**###*#***###**!!**!;!!;</span>                           
+            <span class="g">#####..</span>  <span class="y">***##**##**###*!!***!;!=;</span>             <span class="o">**==</span>         
+           <span class="g">#####..</span>    <span class="y">*!*##**#***###*!!***==!;:</span>          <span class="o">***##==</span>        
+          <span class="g">#=###..</span>      <span class="y">*!*##**#**####*!!***;=!~</span>           <span class="o">######==</span>      
+          <span class="g">###======</span>    <span class="y">!*!###*##**###*!!!**!;!=;</span>           <span class="o">######==</span>     
+            <span class="g">##======</span>    <span class="y">!*!##**#***###**!***!;!=;</span>           <span class="o">#######=</span>    
+             <span class="g">###=====</span>    <span class="y">***##**#***###*!!***==!:</span>             <span class="o">######==</span>  
+               <span class="g">##===..</span>    <span class="y">*!*##**#***###*!!***;!!:</span>             <span class="o">######=!</span> 
+                <span class="g">##=.</span>       <span class="y">*!*##*##**###*!!***!;!=;</span>             <span class="o">######.</span> 
+                           <span class="y">=*!###*##**###**!***!;!=~</span>          <span class="o">#########</span> 
+                            <span class="y">=*!##**#***###*!!***==!:</span>       <span class="o">#######..</span>    
+                             <span class="y">!**##**#***###*!****;!!</span>    <span class="o">########.</span>       
+                              <span class="y">***##**##*###**!***!=</span>     <span class="o">#####.</span>          
+                               <span class="y">*!*##**#**###**!**</span>        <span class="o">#..</span>            
+                                <span class="y">*!*##*#***###*</span>                          
+                                  <span class="y">!##**#</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                          #<span class="o">##########</span>                                   
+                         *#<span class="o">##########</span>                                   
+                          #<span class="o">########</span>                                     
+                           #<span class="o">#####</span>                                       
+                           =#<span class="o">##</span>                                         
+                            *#!     <span class="y">#=;!!;</span>                              
+                             #<span class="y">##*!!***==!=;</span>                             
+                  <span class="g">!!</span>     <span class="y">###*####*!!**!;=!;;</span>                            
+               <span class="g">#!!!!</span><span class="y">#**##*###*###**!***!;!!~</span>                            
+              <span class="g">###!!!</span><span class="y">!**##**##*####**!***=;!!;</span>                           
+             <span class="g">#####..</span> <span class="y">*!*##**##*####*!!***==!;;</span>             <span class="o">**==</span>         
+            <span class="g">#####..</span>   <span class="y">*!*##*###*####*!!**!;!!::</span>          <span class="o">***##==</span>        
+           <span class="g">####..=</span>     <span class="y">*!###*###*###*!!***!;!!;</span>          <span class="o">######==</span>       
+            <span class="g">##======</span>   <span class="y">=**###*##*####**!***==!=;</span>          <span class="o">#######=</span>      
+             <span class="g">##======</span>   <span class="y">!**##**##*####*!!**!;=!;:</span>           <span class="o">######==</span>    
+               <span class="g">##=====</span>   <span class="y">***##*###*####*!***!;!!~</span>            <span class="o">######==</span>   
+                <span class="g">##==.=.</span>   <span class="y">*!###*###*###**!***!;!=;</span>            <span class="o">######==!</span> 
+                 <span class="g">##.</span>       <span class="y">*!###*##*####*!!***==!;;</span>             <span class="o">######!</span> 
+                           <span class="y">!**##**##*####*!***!;!!:</span>           <span class="o">########.</span> 
+                            <span class="y">***##**##*###**!***!;!!;</span>       <span class="o">########.</span>    
+                             <span class="y">*!###*###*###**!***==!=</span>     <span class="o">#######..</span>      
+                              <span class="y">*!###*#######*!!***;!</span>    <span class="o">#######.</span>         
+                              <span class="y">=**##**##*####*!***</span>       <span class="o">###.</span>            
+                               <span class="y">!**##*###*####!</span>                          
+                                  <span class="y">*##*##</span>                                
+                                                                        
+                                                                        
+                                                                        
+`,
+`\
+                                                                        
+                                                                        
+                          #<span class="o">##########</span>                                   
+                          #<span class="o">##########</span>                                   
+                          !#<span class="o">#######</span>                                     
+                           #<span class="o">#####</span>                                       
+                            #<span class="o">##</span>                                         
+                            !#!:   <span class="y">##==!!;:</span>                             
+                             *<span class="y">##*!*#**=!!=;</span>                             
+                  <span class="g">***</span>    <span class="y">*######**!*#*!;!!:;</span>                            
+                <span class="g">#****</span><span class="y">*##**#######*!*##*==!!::</span>                           
+               <span class="g">###**</span><span class="y">!**##*#######**!*#**==!=;</span>                           
+              <span class="g">####...</span><span class="y">**###*#######**!*#*!;!!;;</span>              <span class="o">*!</span>          
+             <span class="g">####..</span>   <span class="y">*!###*#######*!!##*=;!!::</span>          <span class="o">**##!!</span>         
+            <span class="g">####.!!!</span>   <span class="y">*!##**#######*!*#**==!=;</span>         <span class="o">*#####!!!</span>       
+             <span class="g">##!!!!!!</span>  <span class="y">!**##*#######**!*#**;!!;;</span>         <span class="o">#######!!</span>      
+              <span class="g">##!!!!!!</span>  <span class="y">*!*##*#######**!##*=;!!::</span>          <span class="o">######!!</span>     
+                <span class="g">##!!!!!</span>  <span class="y">*=###*#######*!*##*==!=;</span>           <span class="o">######!!!</span>   
+                 <span class="g">##!!!.</span>   <span class="y">*!##**#######*!*#**;!!;;</span>           <span class="o">######!!!</span>  
+                  <span class="g">#.</span>       <span class="y">**##*#######**!*#*!;!!~;</span>            <span class="o">######**</span> 
+                           <span class="y">*!###*#######*!!##*==!=;</span>           <span class="o">#######..</span> 
+                            <span class="y">*=###*#######*!*#*!=!!;;</span>        <span class="o">##########</span>  
+                             <span class="y">*!##*#######**!*#*!;!!:</span>     <span class="o">########.</span>      
+                             <span class="y">!**##*#######**!##*==!</span>    <span class="o">#######..</span>        
+                              <span class="y">**###*#######*!*#*!</span>      <span class="o">#####.</span>           
+                               <span class="y">*!##**#######*</span>            <span class="o">.</span>              
+                                 <span class="y">!##*##</span>                                 
                                                                         
                                                                         
                                                                         

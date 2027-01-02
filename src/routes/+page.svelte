@@ -13,7 +13,7 @@
   <p class='text-center text-lg font-semibold'>Registration opens soon at <a href='https://ctf.pastactf.org'>ctf.pastactf.org</a></p>
   <Sponsors />
   <div class='mx-auto flex w-full max-w-screen-md flex-col gap-8'>
-    <p>Online jeopardy CTF held by <a href='https://pasta-lab.github.io' rel='noopener noreferrer' target='_blank'>the PASTA Lab researchers</a> and CuCyber at Columbia University, Tufts University, and UCLA.</p>
+    <p>Online jeopardy CTF held by <a href='https://pasta-lab.github.io' rel='noopener noreferrer' target='_blank'>the PASTA Lab researchers</a> and <a href='https://cucyber.cs.columbia.edu/' rel='noopener noreferrer' target='_blank'>CuCyber</a> at Columbia University, Tufts University, and UCLA.</p>
     <p>Featuring challenges of all skill levels, from easy to hard topics that touch on research ideas!</p>
     <div>
       <h2 class='text-xl font-bold'>Format</h2>

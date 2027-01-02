@@ -4,6 +4,8 @@ import { site } from '$lib/config/site'
 
 const links = {
   dap: { icon: 'lucide:globe', link: 'https://daplab.cs.columbia.edu/', text: 'DAP Lab' },
+  discord: { icon: 'simple-icons:discord', link: 'https://discord.gg/4RKWKymjTZ', text: 'Discord' },
+  email: { icon: 'lucide:mail', link: 'mailto:jeffery.tian@cs.columbia.edu', text: 'jeffery.tian@cs.columbia.edu' },
   github: { icon: 'lucide:github', link: 'https://github.com/Pasta-Lab', text: 'Pasta-Lab' },
   lab: { icon: 'lucide:globe', link: 'https://pasta-lab.github.io', text: 'Pasta Lab' },
   tupl: { icon: 'lucide:globe', link: 'https://tupl.cs.tufts.edu/', text: 'TuPL' },
@@ -18,9 +20,10 @@ const logo = {
 export const head: HeadConfig = {}
 
 export const header: HeaderConfig = {
+  discord: links.discord.link,
   github: links.github.link,
   logo,
-  nav: [{ link: '/rules', text: 'Rules' }, { link: '/terms', text: 'Terms' }, { link: '/privacy', text: 'Privacy' }],
+  nav: [{ link: '/rules', text: 'Rules' }, { link: '/terms', text: 'Terms' }, { link: '/privacy', text: 'Privacy' }, { link: '/sponsors', text: 'Sponsors' }],
 }
 
 export const footer: FooterConfig = {
@@ -47,13 +50,13 @@ export const footer: FooterConfig = {
         { icon: links.tupl.icon, parts: [{ link: links.tupl.link, text: links.tupl.text }] },
       ],
     },
-  ],
-  credit: [
-    { text: 'Inspired by the ' },
-    { link: 'https://hexhive.epfl.ch', text: 'hexhive' },
-    { text: ' and ' },
-    { link: 'https://plum-umd.github.io', text: 'plum' },
-    { text: ' sites' },
+    {
+      heading: [{ text: 'Contact' }],
+      rows: [
+        { icon: links.email.icon, parts: [{ link: links.email.link, text: links.email.text }] },
+        { icon: links.discord.icon, parts: [{ link: links.discord.link, text: links.discord.text }] },
+      ],
+    },
   ],
   note: 'Columbia University, Tufts University, and UCLA',
   slogan: site.subtitle,

@@ -11,6 +11,7 @@ export interface HeaderConfig {
     src: string
     width: number
   }[]
+  discord?: string
   github?: string
   logo?: {
     height: number

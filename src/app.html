@@ -9,7 +9,7 @@
         var root = document.documentElement
         try {
           var saved = localStorage.getItem(key)
-          if (saved) root.setAttribute('data-theme', saved)
+          root.setAttribute('data-theme', saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))
         } catch (e) {}
         document.addEventListener('click', function (event) {
           if (!event.target.closest('[data-theme-toggle]')) return

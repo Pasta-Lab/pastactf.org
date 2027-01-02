@@ -33,6 +33,12 @@
           </a>
         {/each}
       {/if}
+      {#if headerConfig.discord}
+        <a class='btn btn-primary btn-sm mr-1' href={headerConfig.discord} rel='noopener noreferrer' target='_blank'>
+          <SvgIcon name='simple-icons:discord' />
+          <span class='hidden sm:inline'>Join Our Discord</span>
+        </a>
+      {/if}
       {#if headerConfig.github}
         <a aria-label='{site.title} on GitHub' class='btn btn-square btn-ghost' href={headerConfig.github} rel='noopener noreferrer' target='_blank'>
           <SvgIcon name='lucide:github' />

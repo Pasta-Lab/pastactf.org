@@ -7,7 +7,7 @@ import process from 'node:process'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-export const SETS = ['heroicons', 'lucide']
+export const SETS = ['heroicons', 'lucide', 'simple-icons']
 export const OUT = 'data/generated/icons.json'
 
 const require = createRequire(import.meta.url)

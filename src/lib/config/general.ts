@@ -20,6 +20,7 @@ export const head: HeadConfig = {}
 export const header: HeaderConfig = {
   github: links.github.link,
   logo,
+  nav: [{ link: '/rules', text: 'Rules' }, { link: '/terms', text: 'Terms' }, { link: '/privacy', text: 'Privacy' }],
 }
 
 export const footer: FooterConfig = {
